@@ -40,6 +40,34 @@ the lists, because they are anycast addresses shared by many sites.
 
 
 
+## ARTEX + CyberStrikeAI overlap
+
+`overlap.py` runs after the collector and lists hosts seen running both
+frameworks. Idea from a Hunt.io post (28 Dec 2026).
+
+| Side | Sources |
+|---|---|
+| ARTEX | active IPs from this tracker, ThreatDefence `consoles.csv` |
+| CyberStrikeAI | Maltrail `malicious/cyberstrikeai.txt`, ThreatDefence `consoles.csv` |
+| Both (optional) | Shodan `/shodan/host/count` with the `ip` facet, secret `SHODAN_API_KEY`. Uses no query credits |
+
+Output:
+
+- `overlap_cyberstrikeai.csv` full history with sources, ports and checks
+- `overlap_cyberstrikeai_ips.txt` active IPs, known honeypots removed
+
+Columns worth knowing:
+
+- `corroboration`: `high` = 2+ sources on each side, `medium` = 2+ on one side,
+  `low` = one source each. Sources may copy from each other.
+- `both_ports_open`: `yes` = InternetDB lists two different open ports, one known
+  for each framework. It checks ports, not what runs on them. `no` can also mean
+  the console moved to another port.
+
+Maltrail trails are cumulative, so the two consoles may have been on the IP at
+different times, under different owners. Use this list for hunting and
+enrichment, not for blocking.
+
 ## Limitations
 
 - The ThreatBook and Maltrail parsers were tested against the real format
