@@ -53,7 +53,10 @@ frameworks. Idea from a Hunt.io post (28 Dec 2026).
 
 Output:
 
-- `overlap_cyberstrikeai.csv` full history with sources, ports and checks
+- `artex_cyberstrikeai_all.csv` every IP from both frameworks in one file, one
+  row per IP. `framework` is `artex`, `cyberstrikeai` or `both`. Current state,
+  no history. Cloudflare IPs left out, known honeypots marked
+- `overlap_cyberstrikeai.csv` hosts with both, full history with sources, ports and checks
 - `overlap_cyberstrikeai_ips.txt` active IPs, known honeypots removed
 
 Columns worth knowing:

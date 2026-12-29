@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""IPs com ARTEX e CyberStrikeAI no mesmo host.
+"""Junta IPs ARTEX e CyberStrikeAI num só CSV e marca os que têm ambos.
 
 Corre depois do collect.py e usa o ips.txt/master.csv que ele escreve.
 
@@ -32,6 +32,9 @@ IDB_MAX = int(os.environ.get("IDB_MAX", "200"))  # consultas InternetDB por exec
 FACET_MAX = 1000
 OUT_CSV = DATA / "overlap_cyberstrikeai.csv"
 OUT_IPS = DATA / "overlap_cyberstrikeai_ips.txt"
+OUT_ALL = DATA / "artex_cyberstrikeai_all.csv"
+ALL_COLS = ["ip", "framework", "artex_ports", "cyberstrikeai_ports",
+            "artex_sources", "cyberstrikeai_sources", "honeypot"]
 COLS = ["ip", "artex_sources", "artex_ports", "cs_sources", "cs_ports",
         "corroboration", "both_ports_open", "honeypot", "first_seen",
         "last_seen", "idb_ports", "idb_tags", "idb_checked"]
@@ -193,6 +196,25 @@ def load_previous():
         return {r["ip"]: r for r in csv.DictReader(f)}
 
 
+def write_all(artex, cs, honeypots):
+    """Um só CSV com a união dos dois lados, uma linha por IP. Estado atual."""
+    ips = sorted((ip for ip in artex.src.keys() | cs.src.keys() if not is_cdn(ip)),
+                 key=_ipkey)
+    count = {"artex": 0, "cyberstrikeai": 0, "both": 0}
+    with OUT_ALL.open("w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(ALL_COLS)
+        for ip in ips:
+            a, c = artex.src.get(ip, set()), cs.src.get(ip, set())
+            fw = "both" if a and c else "artex" if a else "cyberstrikeai"
+            count[fw] += 1
+            w.writerow([ip, fw, join(artex.ports.get(ip, ())), join(cs.ports.get(ip, ())),
+                        "|".join(sorted(a)), "|".join(sorted(c)),
+                        "yes" if ip in honeypots else "no"])
+    log(f"csv único: {len(ips)} IPs ({count['artex']} só ARTEX, "
+        f"{count['cyberstrikeai']} só CyberStrikeAI, {count['both']} ambos)")
+
+
 def main():
     today = datetime.now(timezone.utc).date()
     artex, cs, honeypots = Side(), Side(), set()
@@ -203,10 +225,12 @@ def main():
     key = os.environ.get("SHODAN_API_KEY")
     if key:
         loaders["shodan"] = lambda: load_shodan(key, {"artex": artex, "cs": cs})
+    failed = set()
     for name, fn in loaders.items():
         try:
             fn()
         except Exception as e:  # noqa: BLE001
+            failed.add(name)
             log(f"::warning::overlap: {name} falhou: {e}")
     if not cs.src:
         log("::error::overlap: nenhuma fonte CyberStrikeAI respondeu")
@@ -233,6 +257,12 @@ def main():
     check_internetdb([r for r in rows.values() if r["last_seen"] >= cutoff], today)
     for r in rows.values():
         score(r, honeypots)
+
+    honeypots |= {r["ip"] for r in rows.values() if r["honeypot"] == "yes"}
+    if failed - {"shodan"} and OUT_ALL.exists():
+        log("::warning::csv único não atualizado: faltou uma fonte principal")
+    else:
+        write_all(artex, cs, honeypots)
 
     with OUT_CSV.open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=COLS, lineterminator="\n")
