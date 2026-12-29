@@ -85,7 +85,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 45.112.206.54,maltrail,55011,maltrail|shodan|threatdefence,55000,medium,no,no,2026-12-29,2026-12-29,22 80 55000,ai eol-product pqc self-signed,2026-12-29
 45.125.13.216,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
 45.128.210.45,maltrail,8890,maltrail,8080 8899,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
-45.128.220.137,shodan|threatbook|threatdefence,17000,maltrail,8001,medium,yes,no,2026-12-29,2026-12-29,8001 17000,ai aof pqc self-signed,2026-12-29
+45.128.220.137,shodan|threatbook|threatdefence,17000,maltrail|shodan,8001,high,yes,no,2026-12-29,2026-12-29,8001 17000,ai aof pqc self-signed,2026-12-29
 45.136.14.87,maltrail,443,maltrail,8080,low,no,no,2026-12-29,2026-12-29,80 443 8889,pqc,2026-12-29
 45.145.228.25,maltrail,49000 49123,maltrail,8080 48080 48888 49122,low,no,no,2026-12-29,2026-12-29,22 9000,,2026-12-29
 45.148.10.140,shodan,,shodan,,low,unknown,no,2026-12-29,2026-12-29,22 443 8080 8765 8787 9443 9444 9939,ai aof pqc,2026-12-29
@@ -199,206 +199,206 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 91.224.92.90,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,7777,,2026-12-29
 91.224.92.92,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
 91.224.92.93,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
-91.224.92.100,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.103,maltrail|threatbook,8787 9797,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.106,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.107,maltrail|threatbook,8787,maltrail,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.109,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.111,maltrail|threatbook,8787,maltrail,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.114,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.115,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.117,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.125,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.126,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.128,maltrail|threatdefence,8787,maltrail|shodan,8888,high,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.130,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.131,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.132,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.136,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.137,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.139,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.148,maltrail,8787,shodan,,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.150,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.151,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.152,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.154,maltrail|threatbook,8787,maltrail,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.155,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.156,maltrail|threatbook,80 443 8787,maltrail|shodan,8888,high,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.157,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.158,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.159,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.160,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.161,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.162,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.163,maltrail|shodan|threatbook,8787 8888 8899,maltrail,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.165,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.166,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.172,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.173,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.174,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.175,maltrail|threatbook,8787,maltrail,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.176,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.177,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.178,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.179,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.180,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.181,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.182,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.184,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.185,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.186,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.188,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.190,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.191,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.193,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.194,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.196,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.197,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.198,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.199,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.200,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.202,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.203,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.204,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.206,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.207,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.208,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.209,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.210,maltrail|threatbook,8787,maltrail,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.211,maltrail|threatbook,8787,maltrail|shodan,8888,high,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.212,maltrail|threatbook,8787,maltrail,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.213,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.214,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.215,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.216,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.217,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.218,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.219,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.220,maltrail|threatbook,8787,maltrail,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.221,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.222,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.223,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.224,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.225,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.226,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.227,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.228,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.229,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.230,maltrail|threatbook,8787,maltrail,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.231,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.232,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.233,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.234,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.235,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.236,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.237,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.238,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.239,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.240,maltrail|threatbook,8787,maltrail,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.241,maltrail|threatbook,8787,maltrail|shodan,8888,high,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.242,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.243,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.244,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.246,maltrail|threatdefence,8787,maltrail|shodan,8888,high,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.247,maltrail,8787,maltrail|shodan,8888,medium,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.248,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.249,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.250,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.251,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.252,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-91.224.92.253,maltrail,8787,maltrail,8888,low,unknown,no,2026-12-29,2026-12-29,,,
-92.112.53.133,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-93.177.76.154,maltrail,8080 8787,maltrail,8088,low,unknown,no,2026-12-29,2026-12-29,,,
-93.177.76.211,maltrail|threatdefence,8787,maltrail,1234 8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-94.154.32.24,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-94.154.32.171,maltrail|threatbook|threatdefence,8787,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-95.214.181.143,shodan|threatbook,443,shodan,,medium,unknown,no,2026-12-29,2026-12-29,,,
-96.44.157.146,maltrail,8787 47142,maltrail,38327,low,unknown,no,2026-12-29,2026-12-29,,,
-98.142.241.240,maltrail|threatdefence,82 8787 8877,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-100.42.230.112,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-101.32.185.93,maltrail,8787,maltrail,8080 9090,low,unknown,no,2026-12-29,2026-12-29,,,
-101.34.208.175,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-101.133.144.94,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-102.134.35.104,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.45.66.64,maltrail|shodan|threatbook,80 8080 8090,maltrail|shodan,8888,high,unknown,no,2026-12-29,2026-12-29,,,
-103.110.221.147,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-103.112.172.18,shodan,,maltrail,8443,low,unknown,no,2026-12-29,2026-12-29,,,
-103.112.172.100,maltrail|shodan,8787,shodan,,medium,unknown,no,2026-12-29,2026-12-29,,,
-103.112.175.192,shodan,,shodan,,low,unknown,no,2026-12-29,2026-12-29,,,
-103.114.163.19,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.114.163.188,threatdefence,80,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.118.244.28,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.118.244.142,shodan,,shodan,,low,unknown,no,2026-12-29,2026-12-29,,,
-103.118.247.231,maltrail,8787,shodan,,low,unknown,no,2026-12-29,2026-12-29,,,
-103.124.106.141,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.143.81.207,maltrail|shodan,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-103.146.230.66,maltrail|threatbook,8787 8902,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-103.163.47.128,maltrail,8787,maltrail|threatdefence,8080 8081,medium,unknown,no,2026-12-29,2026-12-29,,,
-103.185.249.199,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.194.104.141,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.194.104.142,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.194.104.235,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.194.104.236,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.194.104.237,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.194.106.229,maltrail,8812,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.207.68.88,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-103.217.253.21,shodan|threatdefence,443,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-103.233.255.116,shodan,,maltrail|shodan,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-103.233.255.206,shodan,,maltrail|shodan,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-103.236.97.123,maltrail,8787,maltrail,18080,low,unknown,no,2026-12-29,2026-12-29,,,
-104.207.65.196,maltrail,8787,maltrail,8899,low,unknown,no,2026-12-29,2026-12-29,,,
-104.233.154.144,maltrail,8787,maltrail,56788,low,unknown,no,2026-12-29,2026-12-29,,,
-104.248.89.83,maltrail|shodan|threatbook,443 8787,maltrail|shodan,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-104.250.149.210,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-104.250.149.211,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-104.250.149.212,maltrail|threatbook,80 443 8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-104.250.149.213,maltrail|threatbook|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-104.251.180.72,maltrail|threatbook,8787,maltrail,18080,medium,unknown,no,2026-12-29,2026-12-29,,,
-106.13.28.176,maltrail|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-106.13.223.100,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-106.52.66.225,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-106.52.90.190,maltrail|shodan|threatbook|threatdefence,8787 8899,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-106.53.28.109,maltrail|threatbook,8787,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-106.53.75.203,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-106.54.202.72,maltrail|shodan,443 8787 9999,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-106.55.34.199,maltrail|threatbook|threatdefence,8443 8787,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-106.75.209.40,maltrail,8787 18787,maltrail,58080,low,unknown,no,2026-12-29,2026-12-29,,,
-106.75.216.29,maltrail,8080,maltrail,45789,low,unknown,no,2026-12-29,2026-12-29,,,
-107.148.225.227,maltrail|shodan|threatbook,443 8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-107.149.104.208,maltrail|threatbook,443 9786 9787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-107.151.246.217,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-107.172.153.116,maltrail|threatbook|threatdefence,8787,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-107.174.144.145,maltrail|threatbook,8787,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-107.175.127.245,maltrail,8787,maltrail,3444,low,unknown,no,2026-12-29,2026-12-29,,,
-107.175.137.83,maltrail|threatbook,8787,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-108.165.100.155,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-108.165.147.226,maltrail|threatbook|threatdefence,8787,maltrail,12160 16367,medium,unknown,no,2026-12-29,2026-12-29,,,
-108.186.112.75,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-108.187.6.7,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-108.187.6.9,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-110.42.242.39,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-110.42.255.63,maltrail|shodan|threatbook,8787,maltrail|shodan,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-111.68.4.13,maltrail|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-111.228.45.87,maltrail|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-111.229.191.222,shodan|threatbook,80,maltrail,13237,medium,unknown,no,2026-12-29,2026-12-29,,,
-111.230.202.161,maltrail|shodan|threatbook|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-111.231.19.95,maltrail|shodan|threatbook|threatdefence,8787,maltrail|threatdefence,443,high,unknown,no,2026-12-29,2026-12-29,,,
-113.20.0.225,maltrail|shodan|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-113.44.7.112,maltrail|threatbook,8787,maltrail,8087,medium,unknown,no,2026-12-29,2026-12-29,,,
-114.66.23.31,maltrail|shodan|threatbook|threatdefence,8787,maltrail|shodan|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-115.159.62.89,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-115.159.72.181,maltrail|shodan|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-115.191.40.71,maltrail|shodan|threatbook|threatdefence,8787 18443,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-117.50.81.40,maltrail|threatbook,8787 9876,maltrail|shodan|threatdefence,9443,high,unknown,no,2026-12-29,2026-12-29,,,
-117.50.187.123,maltrail|threatbook|threatdefence,8787,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-117.50.196.50,maltrail|shodan,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-117.72.16.242,maltrail|shodan|threatbook|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-117.72.26.79,maltrail|shodan|threatbook|threatdefence,8787,maltrail|shodan,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-117.72.96.239,maltrail|threatbook|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-117.72.157.58,maltrail|shodan|threatbook|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-117.72.170.153,maltrail|shodan|threatbook,8787,maltrail|shodan,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-117.72.200.61,maltrail|shodan,8787,maltrail|shodan,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-117.78.2.10,maltrail|threatbook|threatdefence,8787,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
+91.224.92.100,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,111 9999,,2026-12-29
+91.224.92.103,maltrail|threatbook,8787 9797,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.106,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.107,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,22 80 111 445 4444 8787 18081,ai aof,2026-12-29
+91.224.92.109,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.111,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.114,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.115,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80 3389 5432 5985,database self-signed,2026-12-29
+91.224.92.117,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.125,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,22 80 443,ai aof eol-product,2026-12-29
+91.224.92.126,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.128,maltrail|threatdefence,8787,maltrail|shodan,8888,high,no,no,2026-12-29,2026-12-29,22 443 8100,ai,2026-12-29
+91.224.92.130,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.131,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.132,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22,pqc,2026-12-29
+91.224.92.136,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.137,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.139,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,139 3389 5985,eol-os self-signed,2026-12-29
+91.224.92.148,maltrail,8787,shodan,,low,unknown,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.150,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.151,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.152,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22,,2026-12-29
+91.224.92.154,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,22 80,,2026-12-29
+91.224.92.155,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22 443 8443,pqc,2026-12-29
+91.224.92.156,maltrail|threatbook,80 443 8787,maltrail|shodan,8888,high,no,no,2026-12-29,2026-12-29,80 443 3389 8787,ai aof eol-product,2026-12-29
+91.224.92.157,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22,,2026-12-29
+91.224.92.158,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.159,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.160,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.161,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.162,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.163,maltrail|shodan|threatbook,8787 8888 8899,maltrail,8888,medium,yes,no,2026-12-29,2026-12-29,22 80 631 1099 8000 8001 8080 8787 8888 8899 9100 9443 9999 18081 18084,ai aof eol-product open-dir pqc,2026-12-29
+91.224.92.165,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22 3389,,2026-12-29
+91.224.92.166,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.172,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.173,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22 80,,2026-12-29
+91.224.92.174,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.175,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.176,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.177,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.178,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.179,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22,,2026-12-29
+91.224.92.180,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.181,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.182,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.184,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,8099,,2026-12-29
+91.224.92.185,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.186,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.188,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.190,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.191,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,888,,2026-12-29
+91.224.92.193,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.194,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.196,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22 80 443,,2026-12-29
+91.224.92.197,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.198,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.199,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.200,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.202,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22 443,ai,2026-12-29
+91.224.92.203,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22,,2026-12-29
+91.224.92.204,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.206,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22 80,,2026-12-29
+91.224.92.207,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.208,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.209,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.210,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.211,maltrail|threatbook,8787,maltrail|shodan,8888,high,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.212,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.213,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.214,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.215,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.216,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.217,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.218,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.219,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.220,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.221,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.222,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,8099,,2026-12-29
+91.224.92.223,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.224,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.225,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.226,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.227,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.228,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.229,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.230,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.231,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.232,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.233,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22,,2026-12-29
+91.224.92.234,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.235,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.236,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.237,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.238,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.239,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.240,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.241,maltrail|threatbook,8787,maltrail|shodan,8888,high,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.242,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.243,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.244,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.246,maltrail|threatdefence,8787,maltrail|shodan,8888,high,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.247,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,22 80 443,ai,2026-12-29
+91.224.92.248,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.249,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+91.224.92.250,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+91.224.92.251,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
+91.224.92.252,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,8100,,2026-12-29
+91.224.92.253,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+92.112.53.133,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22,pqc,2026-12-29
+93.177.76.154,maltrail,8080 8787,maltrail,8088,low,no,no,2026-12-29,2026-12-29,22 80 443,ai pqc,2026-12-29
+93.177.76.211,maltrail|threatdefence,8787,maltrail,1234 8080,medium,no,no,2026-12-29,2026-12-29,80 443,eol-product,2026-12-29
+94.154.32.24,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+94.154.32.171,maltrail|threatbook|threatdefence,8787,maltrail|threatdefence,8080,high,no,no,2026-12-29,2026-12-29,135 139 443 445 3389 5985,self-signed,2026-12-29
+95.214.181.143,shodan|threatbook,443,shodan,,medium,unknown,no,2026-12-29,2026-12-29,22 80 443 445 3100 3306 5000 6000 6020 7000 7011 7788 8000 8001 8080 8081 8083 8099 8123 8443 8888 8899 9001 9004 9013 9100,database open-dir pqc proxy self-signed,2026-12-29
+96.44.157.146,maltrail,8787 47142,maltrail,38327,low,no,no,2026-12-29,2026-12-29,22 443 5010 8123,pqc,2026-12-29
+98.142.241.240,maltrail|threatdefence,82 8787 8877,maltrail|threatdefence,8080,high,no,no,2026-12-29,2026-12-29,,,2026-12-29
+100.42.230.112,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+101.32.185.93,maltrail,8787,maltrail,8080 9090,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+101.34.208.175,maltrail|threatbook,8787,maltrail,8080,medium,yes,no,2026-12-29,2026-12-29,5080 8080 8081 8317 8787,ai cloud pqc self-signed,2026-12-29
+101.133.144.94,maltrail|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+102.134.35.104,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+103.45.66.64,maltrail|shodan|threatbook,80 8080 8090,maltrail|shodan,8888,high,yes,no,2026-12-29,2026-12-29,22 80 443 8080 8090 8888 9000 9001 9090 9091 9092 9093,ai aof pqc self-signed,2026-12-29
+103.110.221.147,maltrail|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+103.112.172.18,shodan,,maltrail,8443,low,unknown,no,2026-12-29,2026-12-29,22 80,,2026-12-29
+103.112.172.100,maltrail|shodan,8787,shodan,,medium,unknown,no,2026-12-29,2026-12-29,22 8080 8787,ai pqc self-signed,2026-12-29
+103.112.175.192,shodan,,shodan,,low,unknown,no,2026-12-29,2026-12-29,8080 8787 8788,ai aof proxy,2026-12-29
+103.114.163.19,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,3389,self-signed,2026-12-29
+103.114.163.188,threatdefence,80,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22 80 443 4444,eol-product pqc,2026-12-29
+103.118.244.28,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,21 22 80 443,pqc self-signed starttls,2026-12-29
+103.118.244.142,shodan,,shodan,,low,unknown,no,2026-12-29,2026-12-29,8080 8787,ai aof,2026-12-29
+103.118.247.231,maltrail,8787,shodan,,low,unknown,no,2026-12-29,2026-12-29,8080,,2026-12-29
+103.124.106.141,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22 2053,pqc,2026-12-29
+103.143.81.207,maltrail|shodan,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,631 8787,ai aof,2026-12-29
+103.146.230.66,maltrail|threatbook,8787 8902,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 443 500 992 1194 1701 4500 5555,pqc vpn,2026-12-29
+103.163.47.128,maltrail,8787,maltrail|threatdefence,8080 8081,medium,no,no,2026-12-29,2026-12-29,22 6379 10250,devops pqc,2026-12-29
+103.185.249.199,maltrail,8787,maltrail,8080,low,yes,no,2026-12-29,2026-12-29,80 443 8080 8787 9100,eol-product self-signed,2026-12-29
+103.194.104.141,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+103.194.104.142,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,5400 5432 8089 8099,database,2026-12-29
+103.194.104.235,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,3306 5000 5432 8089 8099,database,2026-12-29
+103.194.104.236,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,3306 5000 8080 8089,,2026-12-29
+103.194.104.237,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,3306 5432 8080 8099 28080,database,2026-12-29
+103.194.106.229,maltrail,8812,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22 2222,pqc,2026-12-29
+103.207.68.88,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22 443,pqc,2026-12-29
+103.217.253.21,shodan|threatdefence,443,maltrail|threatdefence,8080,high,yes,no,2026-12-29,2026-12-29,22 80 443 631 8080 18443,ai eol-product self-signed,2026-12-29
+103.233.255.116,shodan,,maltrail|shodan,8080,medium,unknown,no,2026-12-29,2026-12-29,8080 8787,ai aof,2026-12-29
+103.233.255.206,shodan,,maltrail|shodan,8080,medium,unknown,no,2026-12-29,2026-12-29,8080 8787,ai aof,2026-12-29
+103.236.97.123,maltrail,8787,maltrail,18080,low,no,no,2026-12-29,2026-12-29,22 500 4500 8787 8788,pqc vpn,2026-12-29
+104.207.65.196,maltrail,8787,maltrail,8899,low,no,no,2026-12-29,2026-12-29,80 443,,2026-12-29
+104.233.154.144,maltrail,8787,maltrail,56788,low,no,no,2026-12-29,2026-12-29,8080,,2026-12-29
+104.248.89.83,maltrail|shodan|threatbook,443 8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,22 81 88 443 1080 8000 8080 8317 8787,ai aof cloud mptcp open-dir pqc self-signed,2026-12-29
+104.250.149.210,maltrail|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 443,pqc,2026-12-29
+104.250.149.211,maltrail|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 443,pqc,2026-12-29
+104.250.149.212,maltrail|threatbook,80 443 8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,80 443,,2026-12-29
+104.250.149.213,maltrail|threatbook|threatdefence,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 443,pqc,2026-12-29
+104.251.180.72,maltrail|threatbook,8787,maltrail,18080,medium,no,no,2026-12-29,2026-12-29,22,,2026-12-29
+106.13.28.176,maltrail|threatdefence,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 8000 8787 8789,pqc,2026-12-29
+106.13.223.100,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22 53 443 8787,pqc,2026-12-29
+106.52.66.225,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,80 443,cloud,2026-12-29
+106.52.90.190,maltrail|shodan|threatbook|threatdefence,8787 8899,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 443 8787 8899,ai aof cloud mptcp pqc,2026-12-29
+106.53.28.109,maltrail|threatbook,8787,maltrail|threatdefence,8080,high,no,no,2026-12-29,2026-12-29,,,2026-12-29
+106.53.75.203,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+106.54.202.72,maltrail|shodan,443 8787 9999,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 443 8001 8787 8899,ai aof cloud pqc self-signed,2026-12-29
+106.55.34.199,maltrail|threatbook|threatdefence,8443 8787,maltrail|threatdefence,8080,high,no,no,2026-12-29,2026-12-29,22 80 8000 8443 8899 9100 9443 9444 9999 10443,ai aof cloud,2026-12-29
+106.75.209.40,maltrail,8787 18787,maltrail,58080,low,no,no,2026-12-29,2026-12-29,22 443 8082,pqc,2026-12-29
+106.75.216.29,maltrail,8080,maltrail,45789,low,no,no,2026-12-29,2026-12-29,22 8080 9090,ai pqc,2026-12-29
+107.148.225.227,maltrail|shodan|threatbook,443 8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,81 88 443 8000 8317 8787,ai mptcp open-dir pqc self-signed,2026-12-29
+107.149.104.208,maltrail|threatbook,443 9786 9787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,80 443,pqc,2026-12-29
+107.151.246.217,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22 443,,2026-12-29
+107.172.153.116,maltrail|threatbook|threatdefence,8787,maltrail|threatdefence,8080,high,no,no,2026-12-29,2026-12-29,,,2026-12-29
+107.174.144.145,maltrail|threatbook,8787,maltrail|threatdefence,8080,high,no,no,2026-12-29,2026-12-29,22 80 443 8098 8101,open-dir pqc,2026-12-29
+107.175.127.245,maltrail,8787,maltrail,3444,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+107.175.137.83,maltrail|threatbook,8787,maltrail|threatdefence,8080,high,no,no,2026-12-29,2026-12-29,,,2026-12-29
+108.165.100.155,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22 80 443,eol-product pqc,2026-12-29
+108.165.147.226,maltrail|threatbook|threatdefence,8787,maltrail,12160 16367,medium,no,no,2026-12-29,2026-12-29,22 3389 5985 9089 60010,self-signed,2026-12-29
+108.186.112.75,maltrail|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,443 3000,,2026-12-29
+108.187.6.7,maltrail|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+108.187.6.9,maltrail|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,,,2026-12-29
+110.42.242.39,maltrail|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,80,,2026-12-29
+110.42.255.63,maltrail|shodan|threatbook,8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,22 80 443 8080 8081 8083 8787 18093 19000,ai aof eol-product pqc self-signed,2026-12-29
+111.68.4.13,maltrail|threatdefence,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 111 443 2222 2223 3000 3306 8443 8789 33060,database eol-product,2026-12-29
+111.228.45.87,maltrail|threatdefence,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 443 8787 18002 18003 18030 18040 18060 18070,eol-product pqc,2026-12-29
+111.229.191.222,shodan|threatbook,80,maltrail,13237,medium,no,no,2026-12-29,2026-12-29,22 80,ai aof cloud pqc,2026-12-29
+111.230.202.161,maltrail|shodan|threatbook|threatdefence,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 8787 8788 18800,pqc,2026-12-29
+111.231.19.95,maltrail|shodan|threatbook|threatdefence,8787,maltrail|threatdefence,443,high,no,no,2026-12-29,2026-12-29,22 80 1099 6379 8083 8787 8899 18081 27017 50050,ai database eol-product,2026-12-29
+113.20.0.225,maltrail|shodan|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 8787,ai aof pqc,2026-12-29
+113.44.7.112,maltrail|threatbook,8787,maltrail,8087,medium,no,no,2026-12-29,2026-12-29,80 5010 8000 8181,open-dir,2026-12-29
+114.66.23.31,maltrail|shodan|threatbook|threatdefence,8787,maltrail|shodan|threatdefence,8080,high,yes,no,2026-12-29,2026-12-29,22 111 3389 8000 8080 8787 8899 9090,ai aof self-signed,2026-12-29
+115.159.62.89,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
+115.159.72.181,maltrail|shodan|threatbook,8787,maltrail,8080,medium,yes,no,2026-12-29,2026-12-29,22 8080 8787,ai aof cloud pqc self-signed,2026-12-29
+115.191.40.71,maltrail|shodan|threatbook|threatdefence,8787 18443,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 8787 18443,ai aof pqc,2026-12-29
+117.50.81.40,maltrail|threatbook,8787 9876,maltrail|shodan|threatdefence,9443,high,no,no,2026-12-29,2026-12-29,22 9999,pqc,2026-12-29
+117.50.187.123,maltrail|threatbook|threatdefence,8787,maltrail|threatdefence,8080,high,no,no,2026-12-29,2026-12-29,,,2026-12-29
+117.50.196.50,maltrail|shodan,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 53 7777 8088 8090 8789 8888,pqc,2026-12-29
+117.72.16.242,maltrail|shodan|threatbook|threatdefence,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 8787,ai aof pqc,2026-12-29
+117.72.26.79,maltrail|shodan|threatbook|threatdefence,8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,22 8080 8787,ai aof pqc self-signed,2026-12-29
+117.72.96.239,maltrail|threatbook|threatdefence,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 4000 8080,pqc,2026-12-29
+117.72.157.58,maltrail|shodan|threatbook|threatdefence,8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,22 80 443 8000 8001 8080 8081 8443 8444 8787 8899,ai aof open-dir pqc,2026-12-29
+117.72.170.153,maltrail|shodan|threatbook,8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,22 5003 8080 8787,ai aof eol-product pqc self-signed,2026-12-29
+117.72.200.61,maltrail|shodan,8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,22 80 8080 8787 8791,pqc,2026-12-29
+117.78.2.10,maltrail|threatbook|threatdefence,8787,maltrail|threatdefence,8080,high,no,no,2026-12-29,2026-12-29,,,2026-12-29
 118.24.71.113,maltrail|shodan|threatbook|threatdefence,8787,maltrail|shodan|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
 118.25.154.11,maltrail|shodan|threatbook|threatdefence,8787,maltrail,8090,medium,unknown,no,2026-12-29,2026-12-29,,,
 118.99.55.153,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
@@ -481,7 +481,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 154.9.26.131,maltrail|shodan|threatbook,8787 8888,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
 154.12.16.179,maltrail|shodan,8899,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
 154.12.18.184,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
-154.12.30.12,maltrail|shodan|threatbook|threatdefence,8888,maltrail|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
+154.12.30.12,maltrail|shodan|threatbook|threatdefence,8888,maltrail|shodan|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
 154.12.94.161,maltrail|threatdefence,8790,maltrail,7878 8078,medium,unknown,no,2026-12-29,2026-12-29,,,
 154.12.94.223,maltrail,8787,maltrail,8080 12803,low,unknown,no,2026-12-29,2026-12-29,,,
 154.13.7.189,threatdefence,443,shodan,,low,unknown,no,2026-12-29,2026-12-29,,,
@@ -547,9 +547,9 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 180.178.58.78,maltrail|shodan|threatbook|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
 182.16.28.93,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
 182.16.28.94,maltrail|threatbook,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
-182.16.61.90,maltrail|threatbook|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
+182.16.61.90,maltrail|threatbook|threatdefence,8787,maltrail|shodan,8080,high,unknown,no,2026-12-29,2026-12-29,,,
 182.16.61.91,maltrail|threatbook|threatdefence,8787,maltrail|shodan|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
-182.16.61.92,maltrail|threatdefence,8787,maltrail,8080,medium,unknown,no,2026-12-29,2026-12-29,,,
+182.16.61.92,maltrail|threatdefence,8787,maltrail|shodan,8080,high,unknown,no,2026-12-29,2026-12-29,,,
 182.16.61.93,maltrail|threatbook|threatdefence,8787,maltrail|shodan|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
 182.16.61.94,maltrail|threatdefence,8787,maltrail|shodan|threatdefence,8080,high,unknown,no,2026-12-29,2026-12-29,,,
 182.16.69.132,maltrail,8787,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
@@ -563,6 +563,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 185.139.214.215,maltrail,8081,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,,,
 185.202.103.21,maltrail|shodan,8787,shodan,,medium,unknown,no,2026-12-29,2026-12-29,,,
 185.202.103.22,maltrail|shodan|threatbook,80 8787,shodan,,medium,unknown,no,2026-12-29,2026-12-29,,,
+185.202.103.23,shodan|threatbook,80,shodan,,medium,unknown,no,2026-12-29,2026-12-29,,,
 185.202.103.24,maltrail|shodan|threatbook,80 8787,shodan,,medium,unknown,no,2026-12-29,2026-12-29,,,
 185.202.103.25,maltrail|shodan,8787,shodan,,medium,unknown,no,2026-12-29,2026-12-29,,,
 185.202.103.28,maltrail|shodan|threatbook,80 8787,shodan,,medium,unknown,no,2026-12-29,2026-12-29,,,
