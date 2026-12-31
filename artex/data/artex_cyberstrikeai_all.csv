@@ -208,6 +208,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 2.27.20.89,artex,8080,,maltrail,,no
 2.27.60.36,both,8787,8080,maltrail|shodan|threatdefence,maltrail|shodan,no
 2.27.62.32,artex,,,shodan,,no
+2.27.62.44,artex,,,shodan,,no
 2.27.106.64,artex,,,shodan,,no
 2.27.106.192,artex,8080,,maltrail,,no
 2.27.118.31,artex,,,shodan,,no
@@ -220,7 +221,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 2.29.7.26,artex,8787,,maltrail,,no
 2.29.99.112,cyberstrikeai,,443 8080,,maltrail,no
 2.29.117.100,artex,8990,,maltrail,,no
-2.29.118.124,artex,8787,,maltrail|shodan|threatdefence,,no
+2.29.118.124,artex,8787,,maltrail|threatdefence,,no
 2.29.159.16,artex,443,,maltrail,,no
 2.29.159.82,artex,,,shodan,,no
 2.29.163.163,artex,,,shodan,,no
@@ -252,6 +253,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 2.59.152.24,artex,,,shodan,,no
 2.59.152.25,artex,,,shodan,,no
 2.59.152.55,artex,,,shodan,,no
+2.59.152.56,artex,,,shodan,,no
 2.59.152.57,artex,,,shodan,,no
 2.59.152.58,artex,,,shodan,,no
 2.59.152.77,artex,,,shodan,,no
@@ -384,6 +386,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 4.193.202.128,artex,8787,,maltrail,,no
 4.193.225.101,artex,8787,,maltrail,,no
 4.193.230.39,artex,8080,,maltrail,,no
+4.194.3.170,artex,,,shodan,,no
 4.194.44.125,artex,8787,,maltrail,,no
 4.216.184.139,artex,8080,,maltrail,,no
 4.222.217.13,artex,8787,,maltrail|shodan,,no
@@ -513,6 +516,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 5.230.41.207,artex,8787,,maltrail|shodan,,no
 5.230.75.143,artex,8787,,maltrail,,no
 5.230.84.6,artex,,,shodan,,no
+5.230.106.14,artex,,,shodan,,no
 5.230.154.12,artex,8787,,maltrail,,no
 5.230.194.132,artex,8787,,maltrail,,no
 5.230.201.31,artex,8787,,maltrail,,no
@@ -667,7 +671,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.137.16.165,artex,8787,,maltrail|shodan,,no
 8.137.20.236,artex,8081,,maltrail,,no
 8.137.38.48,cyberstrikeai,,7443 8080,,maltrail,no
-8.137.62.53,cyberstrikeai,,8047 8049 8080,,maltrail|shodan,no
+8.137.62.53,cyberstrikeai,,8047 8049 8080,,maltrail,no
 8.137.86.64,artex,443,,maltrail|threatbook,,no
 8.137.89.119,artex,8081,,maltrail,,no
 8.137.95.64,cyberstrikeai,,8080,,maltrail,no
@@ -708,7 +712,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.138.125.130,cyberstrikeai,,8080 8899,,maltrail,no
 8.138.130.10,artex,8787,,maltrail,,no
 8.138.131.110,cyberstrikeai,,3333,,maltrail,no
-8.138.133.207,cyberstrikeai,,1177 8080 11000,,maltrail,yes
+8.138.133.207,cyberstrikeai,,1177 8080 11000,,maltrail|shodan,yes
 8.138.141.125,artex,8080,,maltrail,,no
 8.138.148.146,cyberstrikeai,,8080 13000 15000,,maltrail,no
 8.138.149.37,cyberstrikeai,,81 1443 1911 8040 8080 8808 8899,,maltrail,no
@@ -967,7 +971,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.208.117.89,artex,,,shodan,,no
 8.208.117.243,artex,8787,,maltrail,,no
 8.208.121.135,artex,,,shodan,,no
-8.208.127.129,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+8.208.127.129,artex,8787,,maltrail|threatbook|threatdefence,,no
 8.208.192.187,artex,,,shodan,,no
 8.208.192.213,artex,,,shodan,,no
 8.208.193.22,artex,,,shodan,,no
@@ -1002,7 +1006,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.209.96.245,cyberstrikeai,,1337,,maltrail|shodan,no
 8.209.99.30,artex,,,shodan,,no
 8.209.99.111,cyberstrikeai,,8080 8090,,maltrail|shodan,no
-8.209.100.51,artex,,,shodan,,no
 8.209.105.18,artex,8080,,maltrail,,no
 8.209.126.36,artex,,,shodan,,no
 8.209.199.63,artex,443,,maltrail|threatdefence,,no
@@ -1196,8 +1199,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.211.253.228,artex,,,shodan,,no
 8.211.254.60,artex,,,shodan,,no
 8.212.128.145,cyberstrikeai,,1244 2443 4782 8080 8086 33333,,maltrail|shodan,no
-8.212.128.156,cyberstrikeai,,5003 8080 31337,,maltrail,yes
-8.212.146.1,cyberstrikeai,,8080 10000 50050,,maltrail|shodan,no
+8.212.128.156,cyberstrikeai,,5003 8080 31337,,maltrail|shodan,yes
+8.212.146.1,cyberstrikeai,,8080 10000 50050,,maltrail,no
 8.212.146.100,artex,8787,,maltrail,,no
 8.212.151.166,cyberstrikeai,,1912 8080 8087,,maltrail,yes
 8.212.154.184,cyberstrikeai,,1000,,maltrail,no
@@ -1205,7 +1208,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.212.159.16,artex,3000,,maltrail,,no
 8.212.160.59,cyberstrikeai,,5552 8080 8848,,maltrail,no
 8.212.165.164,cyberstrikeai,,1224 3790 5678 8080 14000,,maltrail,no
-8.212.168.170,cyberstrikeai,,,,shodan,no
 8.212.179.12,cyberstrikeai,,1883 5173 8080,,maltrail,yes
 8.213.128.6,cyberstrikeai,,1133 3443 8083 8087,,maltrail,no
 8.213.128.146,artex,,,shodan,,no
@@ -1229,7 +1231,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.213.195.157,cyberstrikeai,,6443,,maltrail,no
 8.213.195.191,cyberstrikeai,,445 6939 8080,,maltrail,no
 8.213.196.127,artex,,,shodan,,no
-8.213.196.214,cyberstrikeai,,3790 8080 55555,,maltrail|shodan,no
+8.213.196.214,cyberstrikeai,,3790 8080 55555,,maltrail,no
 8.213.197.117,artex,,,shodan,,no
 8.213.197.215,artex,,,shodan,,no
 8.213.197.246,artex,,,shodan,,no
@@ -1238,17 +1240,15 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.213.205.96,artex,,,shodan,,no
 8.213.207.252,artex,,,shodan,,no
 8.213.209.3,artex,,,shodan,,no
-8.213.209.5,artex,,,shodan,,no
 8.213.209.100,artex,,,shodan,,no
 8.213.209.166,artex,,,shodan,,no
-8.213.211.39,cyberstrikeai,,4000 7707 8080 8181,,maltrail,no
+8.213.211.39,cyberstrikeai,,4000 7707 8080 8181,,maltrail|shodan,no
 8.213.211.55,cyberstrikeai,,,,shodan,no
 8.213.211.64,cyberstrikeai,,8765 11000,,maltrail,yes
 8.213.214.109,cyberstrikeai,,6939 7707 8080,,maltrail|shodan,yes
 8.213.214.189,cyberstrikeai,,8050,,maltrail|shodan,yes
 8.213.214.230,artex,8080,,maltrail,,no
 8.213.215.48,artex,,,shodan,,no
-8.213.215.166,cyberstrikeai,,,,shodan,no
 8.213.215.187,cyberstrikeai,,85 6606 8080 8083,,maltrail,no
 8.213.215.230,artex,8080,,maltrail,,no
 8.213.216.81,cyberstrikeai,,1337 1911 6931 8080,,maltrail|shodan,no
@@ -1281,7 +1281,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.215.8.133,artex,443,,maltrail,,no
 8.215.11.74,artex,443,,maltrail,,no
 8.215.12.20,artex,,,shodan,,no
-8.215.12.103,cyberstrikeai,,7654,,maltrail|shodan,yes
+8.215.12.103,cyberstrikeai,,7654,,maltrail,yes
 8.215.12.116,artex,443,,maltrail,,no
 8.215.13.15,artex,443,,maltrail|threatdefence,,no
 8.215.13.39,artex,443,,maltrail,,no
@@ -1354,7 +1354,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.215.110.181,artex,8787,,maltrail,,no
 8.215.195.140,cyberstrikeai,,8080 8899 11000,,maltrail,yes
 8.215.196.154,cyberstrikeai,,6789 8046,,maltrail,yes
-8.215.198.154,cyberstrikeai,,1177 5443 8080 8089 8808 8899,,maltrail|shodan,yes
+8.215.198.154,cyberstrikeai,,1177 5443 8080 8089 8808 8899,,maltrail,yes
 8.215.202.243,cyberstrikeai,,1337 6789 8080,,maltrail|shodan,no
 8.215.204.59,cyberstrikeai,,1111 1133 8080 8881,,maltrail,yes
 8.215.204.122,cyberstrikeai,,,,shodan,no
@@ -1541,7 +1541,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.219.208.124,artex,8088,,maltrail,,no
 8.219.210.11,artex,80 443,,threatbook,,no
 8.219.221.236,artex,8090,,maltrail,,no
-8.219.233.204,artex,,,shodan,,no
 8.219.236.62,artex,,,shodan,,no
 8.219.237.8,artex,,,shodan,,no
 8.219.238.64,artex,8080,,maltrail,,no
@@ -1576,7 +1575,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.220.93.132,artex,,,shodan,,no
 8.220.93.219,artex,,,shodan,,no
 8.220.94.90,artex,,,shodan,,no
-8.220.94.138,artex,80,,threatbook,,no
+8.220.94.138,artex,80,,shodan|threatbook,,no
 8.220.95.163,artex,,,shodan,,no
 8.220.95.202,artex,,,shodan,,no
 8.220.100.158,artex,,,shodan,,no
@@ -1602,7 +1601,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 8.220.201.59,artex,8080,,maltrail,,no
 8.220.202.18,artex,,,shodan,,no
 8.220.203.54,artex,,,shodan,,no
-8.220.204.92,cyberstrikeai,,5173,,maltrail,no
+8.220.204.92,cyberstrikeai,,5173,,maltrail|shodan,no
 8.220.204.215,cyberstrikeai,,8043 8080 9455 13000,,maltrail|threatdefence,yes
 8.220.205.107,artex,,,shodan,,no
 8.220.206.18,artex,8080,,maltrail,,no
@@ -1870,7 +1869,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 14.33.129.144,artex,8787,,maltrail,,no
 14.36.37.199,cyberstrikeai,,8080,,maltrail,no
 14.36.37.230,cyberstrikeai,,8080,,maltrail,no
-14.36.38.52,cyberstrikeai,,8080,,maltrail|shodan|threatdefence,no
+14.36.38.52,cyberstrikeai,,8080,,maltrail|threatdefence,no
 14.36.38.152,cyberstrikeai,,8080,,maltrail,no
 14.36.38.214,cyberstrikeai,,8080,,maltrail|shodan,no
 14.36.39.60,cyberstrikeai,,8080,,maltrail,no
@@ -2611,7 +2610,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 23.26.201.74,artex,8787,,maltrail,,no
 23.26.204.107,cyberstrikeai,,8080,,maltrail|shodan,no
 23.26.204.126,artex,8080,,maltrail,,no
-23.26.237.186,artex,,,shodan,,no
+23.26.237.186,artex,80,,shodan|threatbook,,no
 23.26.251.21,artex,8080,,maltrail,,no
 23.26.251.92,artex,80,,shodan|threatbook,,no
 23.26.251.206,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
@@ -2623,7 +2622,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 23.27.13.129,artex,8787,,maltrail,,no
 23.27.13.179,artex,8787,,maltrail|shodan,,no
 23.27.24.113,artex,8787,,maltrail,,no
-23.27.24.214,cyberstrikeai,,,,shodan,no
 23.27.28.61,artex,80,,shodan|threatbook,,no
 23.27.28.212,artex,8080,,maltrail,,no
 23.27.52.46,both,8426 8732 14321 14876 16605 18787,8668 11690,maltrail,maltrail,no
@@ -2770,7 +2768,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 23.95.122.61,artex,5918,,maltrail,,no
 23.95.123.68,artex,8787,,maltrail|threatbook|threatdefence,,no
 23.95.128.41,artex,8081,,maltrail,,no
-23.95.130.34,cyberstrikeai,,8080,,maltrail|shodan,no
+23.95.130.34,cyberstrikeai,,8080,,maltrail,no
 23.95.130.140,cyberstrikeai,,8080,,maltrail|threatdefence,no
 23.95.140.120,artex,8080,,maltrail,,no
 23.95.140.199,artex,8080,,maltrail,,no
@@ -2940,7 +2938,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 23.153.36.167,cyberstrikeai,,18080,,maltrail,no
 23.153.36.228,artex,,,shodan,,no
 23.153.36.230,cyberstrikeai,,18080,,maltrail,no
-23.153.36.247,artex,,,shodan,,no
+23.153.36.247,artex,443,,shodan|threatbook,,no
 23.155.44.58,artex,8787,,maltrail,,no
 23.155.44.118,artex,80 8899,,maltrail|threatdefence,,no
 23.155.44.197,cyberstrikeai,,18080,,maltrail,no
@@ -3079,7 +3077,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 23.224.79.106,artex,80 443 8080 8787,,maltrail|threatbook|threatdefence,,no
 23.224.79.107,artex,80 443 8080 8787,,maltrail|threatbook|threatdefence,,no
 23.224.79.108,artex,80 443 8080 8787,,maltrail|threatbook|threatdefence,,no
-23.224.79.109,artex,80 443 8080 8787,,maltrail|shodan|threatbook|threatdefence,,no
+23.224.79.109,artex,80 443 8080 8787,,maltrail|threatbook|threatdefence,,no
 23.224.79.110,artex,80 443 8080 8787,,maltrail|threatbook|threatdefence,,no
 23.224.122.34,artex,8787,,maltrail,,no
 23.224.122.35,artex,8787,,maltrail|shodan,,no
@@ -3187,9 +3185,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 23.248.192.206,artex,,,shodan,,no
 23.248.203.122,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 23.248.203.123,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-23.248.203.124,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+23.248.203.124,artex,8787,,maltrail|threatbook|threatdefence,,no
 23.248.203.125,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-23.248.203.126,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+23.248.203.126,artex,8787,,maltrail|threatbook|threatdefence,,no
 23.248.211.50,artex,8080,,maltrail,,no
 23.248.211.52,artex,8080,,maltrail,,no
 23.248.211.53,artex,8080,,maltrail,,no
@@ -3200,7 +3198,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 23.248.222.165,cyberstrikeai,,8080,,maltrail|shodan|threatdefence,no
 23.248.222.166,cyberstrikeai,,8080,,maltrail|shodan|threatdefence,no
 23.248.222.212,artex,,,shodan,,no
-23.248.226.186,artex,,,shodan,,no
 23.248.226.188,artex,,,shodan,,no
 23.248.226.189,artex,,,shodan,,no
 23.248.226.250,artex,8001,,maltrail,,no
@@ -3334,6 +3331,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 27.102.132.72,artex,8787,,maltrail,,no
 27.102.132.210,artex,8787,,maltrail,,no
 27.102.134.99,artex,8787,,maltrail|shodan,,no
+27.102.134.209,artex,,,shodan,,no
 27.106.107.180,artex,8787,,maltrail,,no
 27.106.127.12,artex,8080,,maltrail,,no
 27.123.224.70,artex,8787,,maltrail,,no
@@ -3746,7 +3744,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 35.215.144.194,artex,8080,,maltrail,,no
 35.217.149.63,cyberstrikeai,,8080,,maltrail,no
 35.220.188.171,artex,8787,,maltrail,,no
-35.220.201.149,artex,18789,,maltrail|shodan|threatbook,,no
+35.220.201.149,artex,18789,,maltrail|threatbook,,no
 35.220.204.57,artex,80 443,,maltrail|shodan|threatbook|threatdefence,,no
 35.221.147.129,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 35.223.97.161,artex,,,shodan,,no
@@ -3757,6 +3755,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 35.230.156.8,artex,,,shodan,,no
 35.234.30.77,artex,8080,,maltrail,,no
 35.234.47.253,artex,8880,,maltrail,,no
+35.234.220.250,artex,,,shodan,,no
 35.236.135.150,artex,,,shodan,,no
 35.239.74.156,artex,8080,,maltrail,,no
 35.240.137.69,artex,8081,,maltrail,,no
@@ -4899,6 +4898,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 38.43.89.158,artex,8787,,maltrail|shodan,,no
 38.43.93.88,both,8787,8080,maltrail|shodan|threatbook,maltrail,no
 38.43.93.183,artex,8787,,maltrail,,no
+38.45.65.196,artex,,,shodan,,no
 38.45.66.190,artex,8080,,maltrail,,no
 38.45.71.88,artex,8080,,maltrail,,no
 38.45.71.104,artex,,,shodan,,no
@@ -5009,7 +5009,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 38.54.101.14,artex,8080,,maltrail,,no
 38.54.101.250,artex,8080,,maltrail,,no
 38.54.119.76,cyberstrikeai,,8080 31142,,maltrail,no
-38.55.29.85,cyberstrikeai,,8080,,maltrail|shodan,no
+38.55.29.85,cyberstrikeai,,8080,,maltrail,no
 38.55.97.105,artex,,,shodan,,no
 38.55.99.6,artex,8787,,maltrail|shodan,,no
 38.55.99.30,artex,8787,,maltrail|shodan|threatbook,,no
@@ -5035,14 +5035,14 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 38.55.131.199,artex,8787,,maltrail,,no
 38.55.131.203,artex,8787,,maltrail,,no
 38.55.131.204,artex,8080,,maltrail,,no
-38.55.131.206,artex,80 8787,,maltrail|shodan|threatbook,,no
+38.55.131.206,artex,80 8787,,maltrail|threatbook,,no
 38.55.131.212,artex,8080,,maltrail,,no
 38.55.132.121,artex,8080,,maltrail,,no
 38.55.132.229,cyberstrikeai,,8080,,maltrail,no
 38.55.133.53,artex,8787,,maltrail,,no
 38.55.133.105,artex,3000,,maltrail,,no
 38.55.133.150,artex,8080,,maltrail,,no
-38.55.133.241,artex,18787,,maltrail|shodan,,no
+38.55.133.241,artex,18787,,maltrail,,no
 38.55.134.5,artex,8080,,maltrail,,no
 38.55.134.13,artex,8080,,maltrail,,no
 38.55.134.42,artex,8080,,maltrail,,no
@@ -5104,7 +5104,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 38.55.254.183,artex,8080,,maltrail,,no
 38.55.254.192,artex,6543,,maltrail,,no
 38.57.128.242,cyberstrikeai,,,,shodan,no
-38.57.128.245,cyberstrikeai,,,,shodan,no
 38.58.56.35,cyberstrikeai,,8080 8443,,maltrail,no
 38.58.57.48,artex,8080,,maltrail,,no
 38.58.57.230,artex,8080,,maltrail,,no
@@ -5343,7 +5342,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 38.76.196.48,artex,8787,,maltrail,,no
 38.76.196.61,artex,8787,,maltrail|shodan|threatbook,,no
 38.76.196.75,cyberstrikeai,,8080,,maltrail,no
-38.76.196.102,artex,8787,,maltrail|shodan|threatdefence,,no
+38.76.196.102,artex,8787,,maltrail|threatdefence,,no
 38.76.196.115,artex,8080,,maltrail,,no
 38.76.196.184,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 38.76.196.229,artex,8081,,maltrail,,no
@@ -5597,7 +5596,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 38.186.163.12,cyberstrikeai,,8080,,maltrail,no
 38.186.188.111,artex,8787,,maltrail,,no
 38.189.48.60,artex,443,,threatdefence,,no
-38.189.48.193,artex,,,shodan,,no
+38.189.48.193,artex,80 443,,shodan|threatbook,,no
 38.189.57.71,artex,8787,,maltrail,,no
 38.189.57.239,artex,8787,,maltrail,,no
 38.189.62.3,artex,8080,,maltrail,,no
@@ -5879,6 +5878,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 39.104.202.54,artex,8787,,maltrail|threatbook,,no
 39.104.203.12,artex,8080,,maltrail,,no
 39.105.33.106,artex,8080,,maltrail,,no
+39.105.50.95,artex,80 443,,threatbook,,no
 39.105.62.199,artex,8080,,maltrail,,no
 39.105.72.2,artex,8080,,maltrail,,no
 39.105.74.255,artex,8787,,maltrail,,no
@@ -5923,7 +5923,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 39.106.229.209,cyberstrikeai,,1912 8080 8085,,maltrail,yes
 39.106.248.156,artex,8787,,maltrail,,no
 39.107.14.110,artex,8787,,maltrail,,no
-39.107.47.191,artex,80,,shodan|threatdefence,,no
+39.107.47.191,artex,80,,threatdefence,,no
 39.107.51.91,artex,9000,,maltrail,,no
 39.107.51.192,artex,8080,,maltrail,,no
 39.107.65.205,both,8787,8080,maltrail|shodan|threatbook,maltrail|shodan,no
@@ -6388,7 +6388,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.98.196.73,artex,80 8080,,maltrail|threatdefence,,no
 43.98.196.98,artex,8080,,maltrail,,no
 43.99.37.69,cyberstrikeai,,8080,,maltrail,no
-43.103.2.162,artex,9527,,threatbook,,no
 43.103.2.249,artex,8787,,maltrail,,no
 43.103.7.240,artex,9527,,threatbook,,no
 43.103.52.10,artex,9527,,threatbook,,no
@@ -6514,6 +6513,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.108.91.158,artex,,,shodan,,no
 43.108.91.216,artex,,,shodan,,no
 43.108.92.178,artex,8080,,maltrail,,no
+43.108.96.34,artex,,,shodan,,no
 43.108.100.58,artex,8080,,maltrail,,no
 43.108.100.62,artex,,,shodan,,no
 43.108.100.63,artex,,,shodan,,no
@@ -6712,6 +6712,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.128.92.178,artex,8080,,maltrail,,no
 43.128.97.2,artex,8080,,maltrail,,no
 43.128.97.120,artex,8080,,maltrail,,no
+43.128.104.248,artex,,,shodan,,no
 43.128.106.206,artex,8080,,maltrail,,no
 43.128.108.9,artex,80 443 8787,,maltrail|threatbook|threatdefence,,no
 43.128.120.73,artex,8080,,maltrail,,no
@@ -6738,7 +6739,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.128.156.241,artex,8181,,maltrail,,no
 43.128.199.50,artex,443,,threatdefence,,no
 43.128.202.102,artex,,,shodan,,no
-43.128.204.48,artex,,,shodan,,no
 43.128.205.177,artex,443,,threatdefence,,no
 43.128.205.244,artex,,,shodan,,no
 43.128.206.89,artex,,,shodan,,no
@@ -6873,7 +6873,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.130.59.138,artex,8080,,maltrail,,no
 43.130.60.6,artex,8080,,maltrail,,no
 43.130.64.75,artex,443,,threatdefence,,no
-43.130.69.101,artex,,,shodan,,no
 43.130.73.100,artex,8080,,maltrail,,no
 43.130.78.82,artex,443,,threatdefence,,no
 43.130.79.8,artex,8080,,maltrail,,no
@@ -6921,7 +6920,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.131.29.155,artex,,,shodan,,no
 43.131.39.64,artex,,,shodan,,no
 43.131.39.124,artex,8080,,maltrail,,no
-43.131.42.5,artex,,,shodan,,no
 43.131.45.98,artex,,,shodan,,no
 43.131.47.84,artex,8787,,maltrail,,no
 43.131.51.162,artex,443,,threatdefence,,no
@@ -7047,7 +7045,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.133.99.39,artex,,,shodan,,no
 43.133.99.46,artex,,,shodan,,no
 43.133.99.245,artex,,,shodan,,no
-43.133.102.67,artex,,,shodan,,no
 43.133.102.116,artex,443,,threatdefence,,no
 43.133.103.198,artex,443,,threatdefence,,no
 43.133.105.118,artex,443,,threatdefence,,no
@@ -7055,7 +7052,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.133.106.118,artex,,,shodan,,no
 43.133.108.126,artex,,,shodan,,no
 43.133.108.138,artex,,,shodan,,no
-43.133.108.210,artex,,,shodan,,no
 43.133.110.37,artex,,,shodan,,no
 43.133.110.66,artex,,,shodan,,no
 43.133.114.155,artex,,,shodan,,no
@@ -7397,6 +7393,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.139.124.124,artex,8787,,shodan|threatbook,,no
 43.139.129.19,artex,,,shodan,,no
 43.139.147.190,artex,8080,,maltrail,,no
+43.139.153.10,artex,8181,,threatbook,,no
 43.139.157.131,artex,18080,,threatbook,,no
 43.139.167.165,artex,8787,,maltrail,,no
 43.139.170.148,artex,8080,,maltrail,,no
@@ -7952,7 +7949,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.157.65.65,artex,8787,,maltrail,,no
 43.157.66.222,artex,,,shodan,,no
 43.157.79.37,artex,8080,,maltrail,,no
-43.157.88.89,artex,,,shodan,,no
 43.157.88.191,artex,8080,,maltrail,,no
 43.157.89.199,artex,8080,,maltrail,,no
 43.157.89.216,artex,443,,threatdefence,,no
@@ -7970,7 +7966,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.157.130.242,artex,,,shodan,,no
 43.157.136.208,artex,,,shodan,,no
 43.157.138.35,artex,443,,threatdefence,,no
-43.157.139.54,artex,,,shodan,,no
 43.157.139.145,artex,,,shodan,,no
 43.157.139.187,artex,443,,threatdefence,,no
 43.157.140.222,artex,443,,threatdefence,,no
@@ -7986,7 +7981,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.157.156.238,artex,,,shodan,,no
 43.157.157.156,artex,,,shodan,,no
 43.157.157.163,artex,,,shodan,,no
-43.157.158.55,artex,,,shodan,,no
 43.157.159.101,artex,443,,threatdefence,,no
 43.157.160.37,artex,,,shodan,,no
 43.157.160.208,artex,,,shodan,,no
@@ -8309,6 +8303,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.163.213.98,artex,,,shodan,,no
 43.163.214.27,artex,8080,,maltrail,,no
 43.163.216.125,artex,8081,,maltrail,,no
+43.163.216.150,artex,,,shodan,,no
 43.163.219.28,artex,8787,,maltrail,,no
 43.163.219.189,artex,,,shodan,,no
 43.163.223.96,artex,,,shodan,,no
@@ -8437,10 +8432,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.166.13.217,artex,8080,,maltrail,,no
 43.166.14.91,artex,,,shodan,,no
 43.166.15.217,artex,,,shodan,,no
-43.166.15.235,artex,,,shodan,,no
 43.166.16.16,artex,8080,,maltrail,,no
 43.166.16.146,artex,443,,threatdefence,,no
-43.166.17.6,artex,,,shodan,,no
 43.166.17.91,artex,443,,threatdefence,,no
 43.166.17.149,artex,443,,threatdefence,,no
 43.166.17.156,artex,443,,threatdefence,,no
@@ -8478,10 +8471,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.166.69.176,artex,,,shodan,,no
 43.166.70.167,artex,,,shodan,,no
 43.166.70.253,artex,,,shodan,,no
-43.166.72.102,artex,,,shodan,,no
 43.166.73.25,artex,,,shodan,,no
-43.166.73.61,artex,,,shodan,,no
-43.166.73.183,artex,,,shodan,,no
 43.166.74.33,artex,443,,threatdefence,,no
 43.166.75.106,artex,,,shodan,,no
 43.166.75.180,artex,9999,,maltrail,,no
@@ -8537,7 +8527,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.166.210.23,artex,8080,,maltrail,,no
 43.166.211.120,artex,443,,threatdefence,,no
 43.166.215.3,artex,443,,threatdefence,,no
-43.166.215.117,artex,,,shodan,,no
 43.166.215.200,artex,443,,threatdefence,,no
 43.166.216.200,artex,,,shodan,,no
 43.166.216.238,artex,8081,,maltrail,,no
@@ -8570,10 +8559,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.167.16.48,artex,8787,,maltrail,,no
 43.167.16.248,artex,8080,,maltrail,,no
 43.167.18.118,artex,8080,,maltrail,,no
-43.167.19.201,artex,,,shodan,,no
 43.167.20.217,artex,443,,threatdefence,,no
 43.167.21.14,artex,443,,threatdefence,,no
-43.167.21.48,artex,,,shodan,,no
 43.167.22.112,artex,80 443,,maltrail|threatbook,,no
 43.167.23.55,artex,8787,,maltrail|threatbook|threatdefence,,no
 43.167.24.95,artex,80 8080,,threatdefence,,no
@@ -8583,7 +8570,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.167.38.247,artex,,,shodan,,no
 43.167.39.216,artex,,,shodan,,no
 43.167.39.246,artex,,,shodan,,no
-43.167.41.148,artex,,,shodan,,no
 43.167.41.198,artex,443,,threatdefence,,no
 43.167.41.216,artex,443,,threatdefence,,no
 43.167.42.120,artex,443,,threatdefence,,no
@@ -8615,7 +8601,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.167.160.168,artex,443,,maltrail,,no
 43.167.160.204,artex,8080,,maltrail,,no
 43.167.160.223,artex,3000,,maltrail,,no
-43.167.161.201,artex,,,shodan,,no
 43.167.163.197,cyberstrikeai,,8080 8081 8085 8088 8089,,maltrail,no
 43.167.165.93,artex,8080,,maltrail,,no
 43.167.165.204,artex,8080,,maltrail,,no
@@ -8802,7 +8787,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.173.7.182,artex,443,,threatdefence,,no
 43.173.9.197,artex,,,shodan,,no
 43.173.11.107,artex,8787,,maltrail|shodan,,no
-43.173.12.149,artex,,,shodan,,no
 43.173.15.62,artex,,,shodan,,no
 43.173.15.118,artex,,,shodan,,no
 43.173.19.98,artex,443,,threatdefence,,no
@@ -8936,7 +8920,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.173.246.148,artex,,,shodan,,no
 43.173.249.24,artex,,,shodan,,no
 43.173.251.49,artex,8787,,maltrail|shodan|threatbook,,no
-43.173.251.151,artex,,,shodan,,no
 43.173.251.152,artex,,,shodan,,no
 43.173.252.120,artex,,,shodan,,no
 43.173.254.168,artex,,,shodan,,no
@@ -8978,6 +8961,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.224.33.141,artex,8080,,maltrail,,no
 43.224.224.197,artex,,,shodan,,no
 43.224.224.216,artex,8787,,maltrail|threatdefence,,no
+43.224.224.238,artex,,,shodan,,no
 43.224.248.113,artex,8080,,maltrail,,no
 43.224.249.73,artex,8090,,maltrail,,no
 43.224.249.112,artex,8080,,maltrail,,no
@@ -9013,6 +8997,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.226.47.223,artex,8787,,maltrail|threatbook,,no
 43.226.58.187,artex,,,shodan,,no
 43.228.157.90,artex,8787,,maltrail,,no
+43.229.112.126,artex,,,shodan,,no
 43.229.114.206,artex,,,shodan,,no
 43.229.213.122,artex,8787,,maltrail|threatbook,,no
 43.229.213.123,artex,8787,,maltrail,,no
@@ -9047,6 +9032,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.242.203.96,artex,8787,,maltrail|threatbook|threatdefence,,no
 43.242.203.133,cyberstrikeai,,8080,,maltrail,no
 43.243.71.44,artex,,,shodan,,no
+43.243.71.45,artex,,,shodan,,no
 43.245.199.88,artex,8787,,maltrail,,no
 43.246.199.45,artex,,,shodan,,no
 43.246.218.125,artex,8080,,maltrail,,no
@@ -9082,7 +9068,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.251.224.34,artex,8080,,maltrail|shodan|threatbook|threatdefence,,no
 43.251.224.117,artex,80 443,,shodan|threatbook,,no
 43.251.224.148,artex,80 443,,shodan|threatbook|threatdefence,,no
-43.251.224.195,artex,,,shodan,,no
+43.251.224.195,artex,443,,shodan|threatbook,,no
 43.251.224.234,artex,443,,shodan|threatbook,,no
 43.251.225.152,artex,80,,threatdefence,,no
 43.251.225.160,artex,8787,,maltrail,,no
@@ -9092,6 +9078,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 43.251.227.251,artex,443,,maltrail|threatdefence,,no
 43.252.41.230,artex,8080,,maltrail,,no
 43.254.164.21,artex,8787,,maltrail|shodan,,no
+43.254.164.30,artex,,,shodan,,no
 43.254.164.53,artex,,,shodan,,no
 43.254.164.56,artex,8787,,maltrail|threatdefence,,no
 43.254.164.168,artex,8787,,maltrail|shodan,,no
@@ -9200,7 +9187,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.32.140.251,artex,8080,,maltrail,,no
 45.32.144.170,artex,8787,,maltrail,,no
 45.32.145.4,artex,8787,,maltrail,,no
-45.32.176.205,artex,9001,,maltrail|shodan,,no
+45.32.176.205,artex,9001,,maltrail,,no
 45.32.217.35,artex,,,shodan,,no
 45.32.220.58,artex,80 8787,,maltrail|threatbook,,no
 45.32.230.106,artex,3000,,maltrail,,no
@@ -9210,7 +9197,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.33.2.77,cyberstrikeai,,1234 8882 9080 50050,,maltrail,no
 45.33.2.200,cyberstrikeai,,3333 3790 8080 50050,,maltrail,no
 45.33.17.6,cyberstrikeai,,7777 8048 8080 8090 27017,,maltrail,yes
-45.33.27.196,cyberstrikeai,,3443 8080 11111,,maltrail,no
+45.33.27.196,cyberstrikeai,,3443 8080 11111,,maltrail|shodan,no
 45.33.67.200,cyberstrikeai,,81 444 6936 8080 8087 8808,,maltrail,yes
 45.33.88.165,cyberstrikeai,,,,shodan,no
 45.33.90.14,cyberstrikeai,,1911 4567 8040 8080 8087 12000 18789,,maltrail,yes
@@ -9240,7 +9227,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.43.60.9,artex,5918,,maltrail,,no
 45.45.218.210,artex,58172,,maltrail,,no
 45.56.67.65,cyberstrikeai,,2404 5173 8080,,maltrail,no
-45.56.71.80,cyberstrikeai,,1000 9000,,maltrail,yes
+45.56.71.80,cyberstrikeai,,1000 9000,,maltrail|shodan,yes
 45.56.71.92,cyberstrikeai,,1133 1244 1443 5231 8080,,maltrail|shodan|threatdefence,yes
 45.56.71.128,cyberstrikeai,,6931 8080 9000,,maltrail,no
 45.56.71.129,cyberstrikeai,,1911 8080,,maltrail,no
@@ -9252,7 +9239,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.56.76.15,cyberstrikeai,,5003 6543 8080 8888,,maltrail,no
 45.56.76.26,cyberstrikeai,,4437 8080 8880 8881,,maltrail|shodan,no
 45.56.76.53,cyberstrikeai,,1245 5555 8080 55555,,maltrail,yes
-45.56.79.78,cyberstrikeai,,3333 4567 8080,,maltrail,yes
+45.56.79.78,cyberstrikeai,,3333 4567 8080,,maltrail|shodan,yes
 45.56.114.140,cyberstrikeai,,3333 8080 8880 27017,,maltrail,yes
 45.56.126.22,cyberstrikeai,,445 1000 8765,,maltrail,no
 45.56.126.27,cyberstrikeai,,1177 1443 8080,,maltrail|shodan,no
@@ -9345,6 +9332,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.63.121.217,artex,8787,,maltrail|shodan|threatdefence,,no
 45.64.52.55,artex,8787,,maltrail|shodan|threatbook,,no
 45.64.52.67,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+45.64.52.229,artex,,,shodan,,no
 45.64.52.250,artex,,,shodan,,no
 45.66.129.199,artex,8080,,maltrail,,no
 45.66.137.177,artex,,,shodan,,no
@@ -9406,7 +9394,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.77.18.162,artex,443 8787,,maltrail|shodan|threatbook,,no
 45.77.20.217,artex,8080,,maltrail,,no
 45.77.24.71,artex,443 8443 8787,,maltrail|threatbook|threatdefence,,no
-45.77.27.153,artex,8787,,maltrail|shodan,,no
+45.77.27.153,artex,8787,,maltrail,,no
 45.77.33.136,artex,8787,,maltrail,,no
 45.77.40.17,artex,8787,,maltrail|threatbook|threatdefence,,no
 45.77.42.33,artex,8080,,maltrail,,no
@@ -9443,7 +9431,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.77.244.104,artex,8888,,shodan|threatbook,,no
 45.77.248.100,artex,80 443,,threatbook,,no
 45.77.249.89,artex,8787,,maltrail,,no
-45.77.252.168,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+45.77.252.168,artex,8787,,maltrail|threatbook|threatdefence,,no
 45.78.23.41,artex,8080,,maltrail,,no
 45.78.55.236,artex,8080,,maltrail,,no
 45.78.65.30,artex,,,shodan,,no
@@ -9466,10 +9454,10 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.79.44.30,cyberstrikeai,,6606 7777 18789,,maltrail,no
 45.79.46.104,cyberstrikeai,,2404 8080 44444,,maltrail|shodan,no
 45.79.90.54,cyberstrikeai,,4443 8080,,maltrail|shodan,yes
-45.79.95.198,cyberstrikeai,,119 4567 5000 7654 7707 8080 9000,,maltrail|shodan|threatdefence,no
+45.79.95.198,cyberstrikeai,,119 4567 5000 7654 7707 8080 9000,,maltrail|threatdefence,no
 45.79.103.215,artex,,,shodan,,no
 45.79.120.243,artex,,,shodan,,no
-45.79.163.184,cyberstrikeai,,1133 3456 8080 50050,,maltrail,yes
+45.79.163.184,cyberstrikeai,,1133 3456 8080 50050,,maltrail|shodan,yes
 45.79.180.14,cyberstrikeai,,3000 8080 8104 55555,,maltrail|shodan,yes
 45.79.180.44,cyberstrikeai,,1912 4449 8080,,maltrail,no
 45.79.180.119,cyberstrikeai,,85 2232 6936 8040 8047 8080 9999,,maltrail|shodan|threatdefence,yes
@@ -9485,10 +9473,10 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.79.218.183,artex,,,shodan,,no
 45.79.220.46,artex,8787,,maltrail,,no
 45.79.220.153,artex,1234,,maltrail,,no
-45.79.221.11,cyberstrikeai,,8050 8080 11111,,maltrail|shodan,yes
+45.79.221.11,cyberstrikeai,,8050 8080 11111,,maltrail,yes
 45.79.221.36,cyberstrikeai,,1912 5555 5918 8080 60000,,maltrail,yes
-45.79.221.72,cyberstrikeai,,2345 3443 7654 8080 8181,,maltrail|shodan,yes
-45.79.221.94,cyberstrikeai,,1000 8080,,maltrail|shodan,yes
+45.79.221.72,cyberstrikeai,,2345 3443 7654 8080 8181,,maltrail,yes
+45.79.221.94,cyberstrikeai,,1000 8080,,maltrail,yes
 45.79.221.99,cyberstrikeai,,1337,,maltrail|shodan,no
 45.79.221.107,cyberstrikeai,,1337 6666 8080 8881 13000,,maltrail|shodan,yes
 45.79.221.250,cyberstrikeai,,7890 8080,,maltrail|shodan,no
@@ -9508,7 +9496,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.83.87.110,artex,80 443,,shodan|threatbook,,no
 45.83.179.100,artex,8787,,maltrail|shodan,,no
 45.85.76.13,cyberstrikeai,,8080,,maltrail,no
-45.85.76.88,cyberstrikeai,,8080,,maltrail|shodan|threatdefence,no
+45.85.76.88,cyberstrikeai,,8080,,maltrail|threatdefence,no
 45.85.249.6,artex,62661,,maltrail,,no
 45.86.61.101,artex,8787,,maltrail,,no
 45.86.61.212,artex,8787,,maltrail,,no
@@ -9751,7 +9739,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.138.12.97,artex,8787,,maltrail,,no
 45.138.12.185,artex,8787,,maltrail,,no
 45.138.12.250,artex,8787,,maltrail,,no
-45.138.16.140,artex,,,shodan,,no
 45.138.16.176,artex,8787,,maltrail,,no
 45.138.70.116,artex,8787,,maltrail|threatbook|threatdefence,,no
 45.139.84.147,artex,,,shodan,,no
@@ -9808,7 +9795,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.147.253.14,cyberstrikeai,,8080,,maltrail,no
 45.147.253.15,cyberstrikeai,,8080,,maltrail,no
 45.148.10.79,artex,,,shodan,,no
-45.148.10.140,artex,,,shodan,,no
+45.148.10.122,artex,,,shodan,,no
+45.148.10.140,both,,,shodan,shodan,no
 45.148.10.165,cyberstrikeai,,8080,,maltrail,no
 45.148.10.183,artex,8787,,maltrail|shodan|threatdefence,,no
 45.148.10.201,artex,,,shodan,,no
@@ -9924,7 +9912,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.192.109.92,artex,8787,,maltrail,,no
 45.192.109.192,cyberstrikeai,,8080,,maltrail,no
 45.192.109.244,artex,8787,,maltrail,,no
-45.192.110.116,both,8787,8080,maltrail,maltrail|shodan|threatdefence,no
+45.192.110.116,both,8787,8080,maltrail,maltrail|threatdefence,no
 45.192.110.149,artex,8787,,maltrail,,no
 45.192.110.245,artex,8787,,maltrail,,no
 45.192.197.161,artex,8080,,maltrail,,no
@@ -10179,7 +10167,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 45.205.6.178,both,8787,8080 8081,maltrail,maltrail|threatdefence,no
 45.205.18.5,artex,8080,,maltrail,,no
 45.205.18.57,artex,80 443 8443,,threatbook|threatdefence,,no
-45.205.18.58,artex,80 443 8443,,shodan|threatbook|threatdefence,,no
+45.205.18.58,artex,443 8443,,shodan|threatdefence,,no
 45.205.18.96,artex,8443,,shodan|threatbook,,no
 45.205.18.109,artex,8787,,maltrail,,no
 45.205.18.161,artex,443,,maltrail|threatbook|threatdefence,,no
@@ -10755,7 +10743,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.81.38.46,artex,,,shodan,,no
 47.81.39.185,artex,,,shodan,,no
 47.81.56.77,artex,8787,,maltrail|threatbook,,no
-47.81.56.181,cyberstrikeai,,6000 8080 9999,,maltrail|shodan,yes
+47.81.56.181,cyberstrikeai,,6000 8080 9999,,maltrail,yes
 47.81.57.101,artex,8080,,maltrail,,no
 47.81.58.143,artex,,,shodan,,no
 47.81.58.215,artex,,,shodan,,no
@@ -10772,7 +10760,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.82.5.190,artex,443,,maltrail,,no
 47.82.5.204,artex,9527,,threatbook,,no
 47.82.85.91,artex,8787,,maltrail,,no
-47.82.95.7,artex,,,shodan,,no
 47.82.95.230,artex,8443,,maltrail|threatbook,,no
 47.82.96.233,artex,9527,,threatbook,,no
 47.82.104.81,artex,80 8787,,shodan|threatdefence,,no
@@ -11151,11 +11138,11 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.87.96.167,artex,,,shodan,,no
 47.87.131.3,artex,8080,,maltrail,,no
 47.87.131.192,cyberstrikeai,,5003 8080 8082 13000,,maltrail,no
-47.87.138.30,cyberstrikeai,,81 2054 4000 8080 8848 8888,,maltrail|shodan|threatdefence,yes
+47.87.138.30,cyberstrikeai,,81 2054 4000 8080 8848 8888,,maltrail|threatdefence,yes
 47.87.138.138,cyberstrikeai,,8081,,maltrail,no
 47.87.138.159,cyberstrikeai,,2126 5003 8080 8082 8089,,maltrail|shodan|threatdefence,no
 47.87.138.201,cyberstrikeai,,8080 15000,,maltrail|shodan,yes
-47.87.138.202,cyberstrikeai,,8041 8080 8808,,maltrail,yes
+47.87.138.202,cyberstrikeai,,8041 8080 8808,,maltrail|shodan,yes
 47.88.1.162,artex,3000,,maltrail,,no
 47.88.5.5,artex,8787,,maltrail|threatbook|threatdefence,,no
 47.88.5.111,artex,8080,,maltrail,,no
@@ -11279,7 +11266,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.91.24.135,artex,8080,,maltrail,,no
 47.91.25.42,artex,,,shodan,,no
 47.91.28.192,artex,,,shodan,,no
-47.91.29.151,cyberstrikeai,,4000 5918 8080 8899,,maltrail,no
+47.91.29.151,cyberstrikeai,,4000 5918 8080 8899,,maltrail|shodan,no
 47.91.30.146,artex,,,shodan,,no
 47.91.31.32,artex,8080,,maltrail,,no
 47.91.39.13,artex,8080,,maltrail,,no
@@ -11482,6 +11469,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.100.254.114,artex,8787,,maltrail,,no
 47.101.36.195,artex,8787,,maltrail,,no
 47.101.42.19,artex,3000,,maltrail,,no
+47.101.43.151,artex,,,shodan,,no
 47.101.66.101,artex,8787,,maltrail,,no
 47.101.134.114,artex,8080,,maltrail,,no
 47.101.150.91,artex,8083,,maltrail,,no
@@ -11923,7 +11911,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.237.89.36,artex,8080,,maltrail,,no
 47.237.89.217,artex,8080,,maltrail,,no
 47.237.90.31,artex,8787,,maltrail,,no
-47.237.92.86,cyberstrikeai,,,,shodan,no
 47.237.93.77,artex,8080,,maltrail,,no
 47.237.96.97,artex,,,shodan,,no
 47.237.105.133,cyberstrikeai,,3790 7000 8080 8089 8444,,maltrail,no
@@ -11950,7 +11937,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.237.191.103,artex,443,,maltrail|threatdefence,,no
 47.237.192.223,cyberstrikeai,,85 8080,,maltrail|shodan,no
 47.237.198.2,cyberstrikeai,,4437 7861 8041 8080 9999,,maltrail|threatdefence,no
-47.237.198.16,cyberstrikeai,,3115 3210 4000 8881,,maltrail|threatdefence,no
+47.237.198.16,cyberstrikeai,,3115 3210 4000 8881,,maltrail|shodan|threatdefence,no
 47.237.198.216,artex,8090,,maltrail,,no
 47.237.200.37,cyberstrikeai,,1245 1443 3210 8080 50050,,maltrail|shodan,yes
 47.237.201.147,artex,8787,,maltrail,,no
@@ -11963,7 +11950,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.237.202.230,cyberstrikeai,,8080 8086 9999 15000,,maltrail|shodan,no
 47.237.203.6,cyberstrikeai,,1088 3032 5555 8080 55555,,maltrail|shodan,no
 47.237.203.27,cyberstrikeai,,1177 8080 9080 11111,,maltrail,yes
-47.237.203.57,cyberstrikeai,,8080 8084 9000,,maltrail|shodan,yes
+47.237.203.57,cyberstrikeai,,8080 8084 9000,,maltrail,yes
 47.237.203.162,cyberstrikeai,,445 4449,,maltrail|shodan,no
 47.237.203.177,cyberstrikeai,,8080 8083 8882 11000,,maltrail,yes
 47.237.203.202,cyberstrikeai,,5678,,maltrail|shodan,yes
@@ -11973,9 +11960,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.237.204.58,cyberstrikeai,,1911,,maltrail,no
 47.237.204.72,cyberstrikeai,,85 1912 2000 6688 7173 8080 13000,,maltrail,yes
 47.237.204.76,cyberstrikeai,,5678,,maltrail|shodan,no
-47.237.204.83,cyberstrikeai,,3333 6936 8048 8080 8848,,maltrail,no
+47.237.204.83,cyberstrikeai,,3333 6936 8048 8080 8848,,maltrail|shodan,no
 47.237.204.84,cyberstrikeai,,4782 8080,,maltrail,no
-47.237.204.99,cyberstrikeai,,85 5918 8080 9443 27017,,maltrail|shodan,no
+47.237.204.99,cyberstrikeai,,85 5918 8080 9443 27017,,maltrail,no
 47.237.204.183,cyberstrikeai,,1234 1244 1883 8080,,maltrail,no
 47.237.204.208,cyberstrikeai,,8080 8765 9876,,maltrail,no
 47.237.204.231,cyberstrikeai,,445 6000 8080,,maltrail,no
@@ -11992,10 +11979,10 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.237.205.215,cyberstrikeai,,1177 8080,,maltrail,yes
 47.237.205.226,cyberstrikeai,,2000,,maltrail,no
 47.237.206.12,cyberstrikeai,,8080 8082 27017,,maltrail,no
-47.237.206.15,cyberstrikeai,,7777 8080 44444,,maltrail,no
+47.237.206.15,cyberstrikeai,,7777 8080 44444,,maltrail|shodan,no
 47.237.206.16,cyberstrikeai,,8047 8080 18789,,maltrail,yes
 47.237.206.53,artex,8080,,maltrail,,no
-47.237.206.111,cyberstrikeai,,1177 8080 8101,,maltrail|shodan,no
+47.237.206.111,cyberstrikeai,,1177 8080 8101,,maltrail,no
 47.237.206.119,cyberstrikeai,,8443 9000,,maltrail,yes
 47.237.206.124,cyberstrikeai,,9999,,maltrail|shodan,no
 47.237.206.125,cyberstrikeai,,1224,,maltrail,no
@@ -12221,7 +12208,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.250.122.222,artex,,,shodan,,no
 47.250.123.77,artex,8080,,maltrail,,no
 47.250.125.197,artex,443,,maltrail|threatdefence,,no
-47.250.126.126,artex,,,shodan,,no
 47.250.126.137,artex,8080,,maltrail,,no
 47.250.127.165,artex,8080,,maltrail,,no
 47.250.127.217,artex,,,shodan,,no
@@ -12243,9 +12229,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.250.156.29,cyberstrikeai,,1245 4782 5555 8049 8080,,maltrail,yes
 47.250.157.38,artex,8081,,maltrail,,no
 47.250.157.134,artex,,,shodan,,no
-47.250.157.145,cyberstrikeai,,7707 8080 8765,,maltrail|shodan,no
+47.250.157.145,cyberstrikeai,,7707 8080 8765,,maltrail,no
 47.250.159.33,artex,,,shodan,,no
-47.250.159.65,cyberstrikeai,,3790 8080 55555,,maltrail|shodan,yes
+47.250.159.65,cyberstrikeai,,3790 8080 55555,,maltrail,yes
 47.250.159.104,artex,7777,,maltrail,,no
 47.250.160.20,artex,,,shodan,,no
 47.250.160.114,artex,,,shodan,,no
@@ -12297,6 +12283,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.250.224.225,artex,,,shodan,,no
 47.250.225.111,artex,,,shodan,,no
 47.250.229.193,artex,8787,,maltrail|shodan,,no
+47.250.237.163,artex,,,shodan,,no
 47.251.1.2,artex,8443,,maltrail,,no
 47.251.1.90,artex,8080,,maltrail,,no
 47.251.3.182,artex,8080,,maltrail,,no
@@ -12404,7 +12391,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.251.241.18,artex,8080,,maltrail,,no
 47.251.243.201,artex,8080,,maltrail,,no
 47.251.246.30,artex,8080,,maltrail,,no
-47.251.246.60,artex,,,shodan,,no
 47.251.247.53,artex,8080,,maltrail,,no
 47.251.250.187,artex,8080,,maltrail,,no
 47.251.251.250,artex,8080,,maltrail,,no
@@ -12414,7 +12400,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.251.254.131,artex,8080,,maltrail,,no
 47.251.254.186,artex,3000,,maltrail,,no
 47.251.255.252,artex,443,,maltrail,,no
-47.252.1.180,cyberstrikeai,,8089,,maltrail|shodan,no
+47.252.1.180,cyberstrikeai,,8089,,maltrail,no
 47.252.3.24,cyberstrikeai,,4782 5918 8080 8181 13000 33333,,maltrail,yes
 47.252.5.165,artex,443,,maltrail,,no
 47.252.5.195,artex,8080,,maltrail,,no
@@ -12425,10 +12411,10 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 47.252.20.150,artex,8080,,maltrail,,no
 47.252.21.28,artex,8080,,maltrail,,no
 47.252.32.13,artex,8080,,maltrail,,no
-47.252.32.227,cyberstrikeai,,18789,,maltrail,no
+47.252.32.227,cyberstrikeai,,18789,,maltrail|shodan,no
 47.252.39.28,artex,,,shodan,,no
 47.252.40.133,artex,443,,maltrail,,no
-47.252.41.23,cyberstrikeai,,22738,,maltrail,no
+47.252.41.23,cyberstrikeai,,22738,,maltrail|shodan,no
 47.252.42.147,artex,8080,,maltrail,,no
 47.252.45.71,artex,8080,,maltrail,,no
 47.252.50.98,artex,8080,,maltrail,,no
@@ -12635,7 +12621,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 49.0.199.132,cyberstrikeai,,8080 8090 12000 13000,,maltrail,yes
 49.0.246.130,cyberstrikeai,,2404 4000 5443 8080,,maltrail,no
 49.0.250.196,cyberstrikeai,,8080 8899,,maltrail,no
-49.0.252.39,cyberstrikeai,,1443 6443 6543 8000 8074 8080 10000,,maltrail|shodan,yes
+49.0.252.39,cyberstrikeai,,1443 6443 6543 8000 8074 8080 10000,,maltrail,yes
 49.0.253.51,cyberstrikeai,,1111 8080 8882,,maltrail,yes
 49.7.134.52,artex,8787,,maltrail|shodan|threatbook,,no
 49.7.225.243,artex,8080,,maltrail,,no
@@ -12681,7 +12667,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 49.51.170.247,artex,,,shodan,,no
 49.51.171.14,artex,443,,threatdefence,,no
 49.51.171.48,artex,,,shodan,,no
-49.51.171.195,artex,,,shodan,,no
 49.51.172.182,artex,8080,,maltrail,,no
 49.51.173.111,artex,443,,threatdefence,,no
 49.51.179.118,artex,8080,,maltrail,,no
@@ -12887,24 +12872,23 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 50.114.180.110,artex,80,,shodan|threatbook,,no
 50.114.180.116,artex,80,,shodan|threatbook,,no
 50.114.180.119,artex,80,,shodan|threatbook,,no
-50.114.180.225,artex,,,shodan,,no
 50.114.180.249,artex,80,,shodan|threatbook,,no
 50.114.184.106,artex,8787,,maltrail|shodan,,no
 50.114.184.147,artex,8787,,maltrail,,no
 50.114.206.12,artex,8080,,maltrail,,no
 50.116.8.228,cyberstrikeai,,995 8080,,maltrail,no
-50.116.23.37,cyberstrikeai,,4567 8046 8080 8086,,maltrail|shodan,no
+50.116.23.37,cyberstrikeai,,4567 8046 8080 8086,,maltrail,no
 50.116.23.69,cyberstrikeai,,1244 1911 4000 8080,,maltrail,no
 50.116.23.123,cyberstrikeai,,8025 8080 8087,,maltrail|shodan|threatdefence,yes
 50.116.23.139,cyberstrikeai,,81 5552 8080 9001,,maltrail,no
-50.116.23.197,cyberstrikeai,,,,shodan,yes
-50.116.23.218,cyberstrikeai,,7000 8048 8080 8808 18789 33333,,maltrail|shodan,yes
+50.116.23.218,cyberstrikeai,,7000 8048 8080 8808 18789 33333,,maltrail,yes
 50.116.24.242,cyberstrikeai,,1245 6666 8080 50050,,maltrail|shodan,no
 50.116.34.133,cyberstrikeai,,1883 4321 4782 5003 8044 8080,,maltrail,no
+50.116.40.76,cyberstrikeai,,,,shodan,no
 50.116.41.137,cyberstrikeai,,6936 8001 8043 8080 8888,,maltrail,no
 50.116.51.214,cyberstrikeai,,8089,,maltrail,no
 50.116.60.97,cyberstrikeai,,2345 5918 6606 8080 13000,,maltrail|shodan,yes
-50.116.60.227,cyberstrikeai,,6936 8080 11111 22222,,maltrail,no
+50.116.60.227,cyberstrikeai,,6936 8080 11111 22222,,maltrail|shodan,no
 50.118.184.157,artex,8080,,maltrail,,no
 50.118.185.60,artex,8080,,maltrail,,no
 50.118.185.228,cyberstrikeai,,8080,,maltrail,no
@@ -12915,6 +12899,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 51.15.26.136,artex,8787,,maltrail,,no
 51.15.26.143,artex,80 8787,,maltrail|threatbook,,no
 51.15.111.242,artex,,,shodan,,no
+51.20.70.191,artex,,,shodan,,no
 51.20.254.73,artex,8787,,maltrail,,no
 51.38.223.57,artex,,,shodan,,no
 51.68.39.199,artex,8080,,maltrail,,no
@@ -12936,7 +12921,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 51.79.147.92,artex,,,shodan,,no
 51.79.183.164,artex,8787,,maltrail,,no
 51.79.204.207,artex,8080,,maltrail,,no
-51.79.217.6,artex,,,shodan,,no
+51.79.217.6,artex,80 443,,shodan|threatbook,,no
 51.79.242.222,artex,,,shodan,,no
 51.81.82.70,artex,8787,,maltrail,,no
 51.81.92.176,artex,80 443,,maltrail|threatbook|threatdefence,,no
@@ -13200,8 +13185,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 52.128.242.74,artex,80 8787,,maltrail|shodan|threatbook,,no
 52.128.242.78,artex,80 443,,shodan|threatbook,,no
 52.128.242.126,artex,8787,,maltrail|threatbook,,no
+52.128.242.166,cyberstrikeai,,,,shodan,no
 52.128.242.246,artex,8787,,threatdefence,,no
-52.128.244.66,artex,8080 10443,,maltrail|shodan|threatbook|threatdefence,,no
+52.128.244.66,artex,8080 10443,,maltrail|threatbook|threatdefence,,no
 52.128.244.106,artex,8787,,maltrail,,no
 52.128.244.134,artex,9443,,threatbook,,no
 52.128.244.142,artex,9443,,threatbook,,no
@@ -13209,7 +13195,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 52.128.244.214,cyberstrikeai,,8080,,maltrail|shodan,no
 52.128.244.246,artex,,,shodan,,no
 52.128.246.126,artex,9443,,threatbook,,no
-52.128.246.182,both,9443,,threatbook,shodan,no
+52.128.246.182,artex,9443,,threatbook,,no
 52.128.248.226,artex,8787,,maltrail|threatbook,,no
 52.141.7.34,artex,8080,,maltrail,,no
 52.141.20.106,artex,,,shodan,,no
@@ -13248,7 +13234,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 52.221.223.173,artex,8787,,maltrail,,no
 52.221.250.224,artex,13000,,maltrail,,no
 52.230.119.198,artex,8080,,maltrail,,no
-52.231.26.138,artex,443,,maltrail|shodan|threatdefence,,no
+52.231.26.138,artex,443,,maltrail|threatdefence,,no
 52.231.68.141,artex,8080,,maltrail,,no
 52.237.118.87,artex,8787,,maltrail,,no
 52.237.121.20,artex,8787,,maltrail|threatdefence,,no
@@ -13261,6 +13247,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 54.37.224.12,artex,,,shodan,,no
 54.37.252.5,artex,8787,,maltrail,,no
 54.37.253.2,artex,8787,,maltrail,,no
+54.38.243.239,artex,,,shodan,,no
 54.39.111.91,artex,8787,,maltrail|shodan|threatdefence,,no
 54.46.1.73,artex,8787,,maltrail,,no
 54.46.8.158,artex,8787,,maltrail,,no
@@ -13516,9 +13503,12 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 61.37.18.155,artex,80 443,,threatbook,,no
 61.37.18.156,artex,443,,threatbook,,no
 61.37.18.157,artex,80 443,,threatbook,,no
+61.37.18.164,artex,80,,threatbook,,no
 61.37.18.165,artex,80 443,,threatbook,,no
 61.37.18.166,artex,80 443,,threatbook,,no
 61.37.18.167,artex,80 443,,threatbook,,no
+61.37.18.168,artex,80,,threatbook,,no
+61.37.18.169,artex,80,,threatbook,,no
 61.37.18.194,artex,80 443,,threatbook,,no
 61.37.18.195,artex,80 443,,threatbook,,no
 61.37.18.196,artex,80 443,,threatbook,,no
@@ -13549,7 +13539,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 61.110.23.247,artex,8080,,maltrail,,no
 61.110.27.76,artex,80,,shodan|threatbook,,no
 61.110.27.78,artex,80,,threatbook,,no
-61.111.244.146,artex,,,shodan,,no
+61.111.244.146,artex,80 443,,shodan|threatbook,,no
 61.111.249.110,artex,80,,shodan|threatbook,,no
 61.111.250.6,artex,8787,,maltrail,,no
 61.111.251.87,artex,8080,,maltrail,,no
@@ -13812,14 +13802,13 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 62.83.11.6,artex,8787,,maltrail,,no
 62.83.32.158,artex,8787,,maltrail|threatbook,,no
 62.83.42.39,artex,8787,,maltrail|shodan,,no
-62.83.44.137,cyberstrikeai,,,,shodan,no
 62.83.45.80,artex,8787,,maltrail,,no
 62.83.68.223,artex,8091,,maltrail|threatbook,,no
 62.83.72.151,artex,80,,shodan|threatdefence,,no
 62.83.102.239,artex,8787,,maltrail,,no
 62.83.132.111,artex,443 8787,,maltrail|threatbook,,no
 62.83.163.210,artex,8787,,maltrail|shodan,,no
-62.83.185.233,artex,443,,shodan|threatbook,,no
+62.83.185.233,artex,80 443,,shodan|threatbook,,no
 62.84.164.52,artex,8443,,maltrail,,no
 62.84.172.130,artex,8080,,maltrail,,no
 62.84.172.242,artex,8081,,maltrail,,no
@@ -13861,7 +13850,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 62.234.151.234,artex,8090,,maltrail,,no
 62.234.153.107,cyberstrikeai,,8080,,maltrail,no
 62.234.155.168,cyberstrikeai,,8080,,maltrail,no
-62.234.156.208,artex,80,,shodan|threatbook|threatdefence,,no
+62.234.156.208,artex,80,,shodan|threatdefence,,no
 62.234.160.213,artex,3000,,maltrail,,no
 62.234.166.14,artex,8080,,maltrail,,no
 62.234.187.144,artex,9998,,threatbook,,no
@@ -14203,7 +14192,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 64.112.40.123,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 64.112.40.159,artex,8080,,maltrail,,no
 64.112.42.246,artex,8080,,maltrail,,no
-64.112.43.214,cyberstrikeai,,8080,,maltrail|shodan,no
+64.112.43.214,cyberstrikeai,,8080,,maltrail,no
 64.112.126.8,artex,8791,,threatdefence,,no
 64.112.127.231,artex,,,shodan,,no
 64.118.128.101,cyberstrikeai,,8080,,maltrail,no
@@ -14290,6 +14279,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 64.177.121.203,artex,8787,,maltrail,,no
 64.177.124.12,artex,8080,,maltrail,,no
 64.177.224.74,artex,8787,,maltrail,,no
+64.177.227.31,artex,,,shodan,,no
 64.177.228.214,artex,8443,,threatbook,,no
 64.177.229.17,artex,,,shodan,,no
 64.178.99.53,artex,18788,,maltrail,,no
@@ -14617,7 +14607,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 66.228.32.175,cyberstrikeai,,1224 7443 8080,,maltrail,no
 66.228.34.109,cyberstrikeai,,6443,,maltrail|shodan,no
 66.228.62.56,cyberstrikeai,,81 8044 8080,,maltrail|shodan,no
-66.228.62.242,cyberstrikeai,,8080 18789,,maltrail,no
+66.228.62.242,cyberstrikeai,,8080 18789,,maltrail|shodan,no
 66.231.64.143,artex,8787,,maltrail|threatdefence,,no
 66.235.106.138,artex,8787,,maltrail|threatbook,,no
 66.245.194.64,artex,,,shodan,,no
@@ -14808,6 +14798,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 67.230.186.160,artex,8080,,maltrail,,no
 67.230.187.88,artex,8080,,maltrail,,no
 68.64.176.67,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+68.64.176.73,artex,80,,threatbook,,no
 68.64.176.117,artex,5734,,maltrail,,no
 68.64.176.157,cyberstrikeai,,48080,,maltrail,no
 68.64.176.209,artex,18787,,maltrail,,no
@@ -14869,6 +14860,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 68.164.180.40,artex,,,shodan,,no
 68.164.180.123,artex,,,shodan,,no
 68.164.180.155,artex,,,shodan,,no
+68.164.181.101,artex,,,shodan,,no
 68.164.181.168,artex,,,shodan,,no
 68.164.181.170,artex,,,shodan,,no
 68.164.181.171,artex,,,shodan,,no
@@ -14966,7 +14958,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 69.87.207.142,artex,8080,,maltrail,,no
 69.161.221.83,artex,8081,,maltrail,,no
 69.161.221.136,artex,8080,,maltrail,,no
-69.164.193.108,cyberstrikeai,,1244 8080,,maltrail,no
+69.164.193.108,cyberstrikeai,,1244 8080,,maltrail|shodan,no
 69.164.202.225,artex,,,shodan,,no
 69.164.204.106,cyberstrikeai,,1133 1224 8080,,maltrail,no
 69.164.211.86,artex,,,shodan,,no
@@ -14998,7 +14990,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 69.197.178.254,artex,8787,,maltrail,,no
 69.231.176.41,artex,8090,,maltrail,,no
 69.235.133.208,artex,9443 9444 9445 9446 9447,,threatdefence,,no
-70.34.203.31,artex,,,shodan,,no
 70.34.207.144,artex,8787,,maltrail,,no
 70.39.71.50,artex,8080,,maltrail,,no
 70.39.124.58,artex,8081,,maltrail,,no
@@ -15152,7 +15143,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 74.201.177.116,artex,8080,,maltrail,,no
 74.201.177.117,artex,8080,,maltrail,,no
 74.207.224.213,cyberstrikeai,,5443 6939 8080 27017,,maltrail,yes
-74.207.224.246,cyberstrikeai,,4321,,maltrail|shodan,no
+74.207.224.246,cyberstrikeai,,4321,,maltrail,no
 74.207.227.122,cyberstrikeai,,8000 8080,,maltrail,no
 74.207.227.127,cyberstrikeai,,4567 6666 8080,,maltrail|shodan,no
 74.207.228.158,cyberstrikeai,,5555 8080,,maltrail,yes
@@ -15306,6 +15297,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 78.46.98.203,artex,8081,,maltrail,,no
 78.46.209.150,artex,,,shodan,,no
 78.105.182.114,artex,3000,,maltrail,,no
+78.109.16.177,artex,80,,threatbook,,no
 78.111.67.75,artex,8787,,maltrail|shodan,,no
 78.138.98.14,artex,5555,,maltrail|threatbook,,no
 78.140.182.116,cyberstrikeai,,19630,,maltrail,no
@@ -15479,7 +15471,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 80.251.213.208,artex,8080,,maltrail,,no
 80.251.214.23,artex,8080,,maltrail,,no
 80.253.249.71,artex,8787,,maltrail|shodan,,no
-81.0.61.59,artex,,,shodan,,no
 81.17.19.66,cyberstrikeai,,,,shodan,no
 81.17.19.67,cyberstrikeai,,,,shodan,no
 81.17.97.135,artex,,,shodan,,no
@@ -15676,7 +15667,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 82.156.27.250,artex,8787,,maltrail,,no
 82.156.30.3,artex,8787,,maltrail,,no
 82.156.43.200,artex,8443,,maltrail|threatbook,,no
-82.156.50.184,artex,8787,,maltrail|shodan,,no
+82.156.50.184,artex,8787,,maltrail,,no
 82.156.63.106,artex,8080,,maltrail,,no
 82.156.63.157,cyberstrikeai,,45612,,maltrail,no
 82.156.67.150,artex,8080,,maltrail,,no
@@ -15747,7 +15738,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 82.158.89.125,artex,8787,,maltrail,,no
 82.158.89.149,artex,18787,,maltrail,,no
 82.158.89.168,artex,80 8787,,maltrail|threatbook|threatdefence,,no
-82.158.89.192,artex,80,,shodan|threatdefence,,no
+82.158.89.192,artex,80,,threatdefence,,no
 82.158.89.194,artex,8080,,maltrail,,no
 82.158.89.211,artex,8080,,maltrail,,no
 82.158.89.221,artex,8787,,maltrail|threatbook|threatdefence,,no
@@ -16212,6 +16203,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 85.121.123.176,artex,8080,,maltrail,,no
 85.121.148.151,cyberstrikeai,,8080,,maltrail,no
 85.121.148.219,artex,8787,,maltrail,,no
+85.121.177.71,cyberstrikeai,,,,shodan,no
 85.122.129.46,artex,8787,,maltrail,,no
 85.122.129.106,artex,8443,,maltrail|shodan,,no
 85.122.129.185,artex,8787,,maltrail,,no
@@ -16268,7 +16260,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 85.155.224.151,artex,8787,,maltrail,,no
 85.158.57.121,artex,,,shodan,,no
 85.159.209.14,cyberstrikeai,,8048,,maltrail|shodan,yes
-85.159.209.112,cyberstrikeai,,6666 8080 12000 13000,,maltrail,yes
+85.159.209.112,cyberstrikeai,,6666 8080 12000 13000,,maltrail|shodan,yes
 85.159.210.248,cyberstrikeai,,1245 4444 6688 8080 8888,,maltrail|shodan,yes
 85.159.213.92,cyberstrikeai,,7173,,maltrail,no
 85.159.213.166,cyberstrikeai,,1244 8444 11000,,maltrail,yes
@@ -16286,10 +16278,10 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 85.189.58.63,both,8787,8080,maltrail|shodan|threatbook,threatdefence,no
 85.189.58.207,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 85.189.59.108,artex,80 8787,,threatdefence,,no
-85.189.66.115,artex,,,shodan,,no
+85.189.66.115,artex,80,,shodan|threatbook,,no
 85.189.66.125,both,8787,8081,maltrail|shodan|threatbook,maltrail,no
 85.189.66.161,artex,8081,,maltrail,,no
-85.189.67.56,artex,8787,,maltrail|shodan,,no
+85.189.67.56,artex,80 443 8787,,maltrail|shodan|threatbook,,no
 85.189.67.207,artex,8787,,maltrail,,no
 85.189.80.11,artex,8080,,maltrail,,no
 85.189.80.77,artex,8088,,maltrail,,no
@@ -16384,13 +16376,13 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 88.80.17.220,artex,,,shodan,,no
 88.80.185.78,cyberstrikeai,,8080 8081 8808 10390,,maltrail|threatdefence,no
 88.80.185.159,cyberstrikeai,,2000 8048 8049 8080 9999 14000,,maltrail|shodan,yes
-88.80.185.222,cyberstrikeai,,5003 8080,,maltrail|shodan,yes
+88.80.185.222,cyberstrikeai,,5003 8080,,maltrail,yes
 88.80.186.10,cyberstrikeai,,4437 5003 7000 8080,,maltrail,yes
-88.80.186.38,cyberstrikeai,,7777 8083 9000,,maltrail|shodan,yes
+88.80.186.38,cyberstrikeai,,7777 8083 9000,,maltrail,yes
 88.80.186.46,cyberstrikeai,,7443 8080,,maltrail,yes
 88.80.186.57,cyberstrikeai,,1337 1912,,maltrail|shodan,yes
-88.80.186.225,cyberstrikeai,,445 1224 1245 8080,,maltrail|shodan,no
-88.80.188.104,cyberstrikeai,,8080 14000,,maltrail,no
+88.80.186.225,cyberstrikeai,,445 1224 1245 8080,,maltrail,no
+88.80.188.104,cyberstrikeai,,8080 14000,,maltrail|shodan,no
 88.80.191.156,cyberstrikeai,,8080 8088 8882,,maltrail,no
 88.135.152.190,artex,,,shodan,,no
 88.151.32.76,artex,8787 8797,,maltrail|shodan|threatbook|threatdefence,,no
@@ -16481,7 +16473,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 89.124.122.209,artex,8787,,maltrail,,no
 89.124.124.248,artex,8787,,maltrail|shodan,,no
 89.125.10.128,artex,8787,,maltrail|shodan,,no
-89.125.48.222,artex,443,,maltrail|shodan|threatdefence,,no
+89.125.48.222,artex,443,,maltrail|threatdefence,,no
 89.125.50.7,artex,8787,,maltrail,,no
 89.125.79.95,cyberstrikeai,,8080,,maltrail,no
 89.125.212.71,artex,8082,,maltrail,,no
@@ -17098,6 +17090,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 94.26.37.4,artex,8787,,maltrail|shodan|threatbook,,no
 94.26.83.89,artex,8787,,maltrail|threatdefence,,no
 94.26.88.126,artex,,,shodan,,no
+94.26.88.252,artex,,,shodan,,no
 94.26.90.72,cyberstrikeai,,8443,,maltrail,no
 94.26.104.69,artex,8787,,maltrail,,no
 94.26.104.75,artex,,,shodan,,no
@@ -17613,7 +17606,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 101.32.162.135,artex,80 443 8787,,maltrail|shodan|threatbook|threatdefence,,no
 101.32.164.54,artex,8080,,maltrail,,no
 101.32.165.89,artex,8080,,maltrail,,no
-101.32.169.112,artex,10443,,shodan|threatbook,,no
+101.32.169.112,artex,,,shodan,,no
 101.32.180.181,cyberstrikeai,,8080,,maltrail,no
 101.32.185.93,both,8787,8080 9090,maltrail,maltrail,no
 101.32.185.209,artex,,,shodan,,no
@@ -17637,7 +17630,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 101.33.73.75,artex,8080,,maltrail,,no
 101.33.74.248,artex,8080,,maltrail,,no
 101.33.75.51,artex,8080,,maltrail,,no
-101.33.75.71,artex,,,shodan,,no
 101.33.75.73,artex,8080,,maltrail,,no
 101.33.75.90,artex,8080,,maltrail,,no
 101.33.78.209,artex,8088,,maltrail,,no
@@ -17913,7 +17905,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 102.220.91.54,cyberstrikeai,,443 8080 9443,,maltrail|shodan,no
 102.220.91.62,artex,80,,shodan|threatbook,,no
 102.220.91.157,cyberstrikeai,,,,shodan,no
-102.220.91.208,cyberstrikeai,,8082,,maltrail|shodan,no
+102.220.91.208,cyberstrikeai,,8082,,maltrail,no
 102.220.91.239,cyberstrikeai,,8080,,maltrail,no
 102.220.160.53,artex,8787,,maltrail|shodan|threatdefence,,no
 102.220.160.54,artex,8787,,maltrail|shodan|threatdefence,,no
@@ -17934,7 +17926,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 103.1.224.74,artex,8787,,threatbook,,no
 103.1.225.157,artex,,,shodan,,no
 103.1.226.78,artex,8787,,maltrail|shodan,,no
-103.1.226.218,cyberstrikeai,,,,shodan,no
 103.3.60.249,cyberstrikeai,,1224,,maltrail|shodan,yes
 103.3.62.103,cyberstrikeai,,1337 8046 8080 8888,,maltrail|shodan,yes
 103.6.169.242,cyberstrikeai,,8080,,maltrail,no
@@ -17972,6 +17963,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 103.24.218.192,artex,,,shodan,,no
 103.24.219.168,artex,8787,,maltrail|threatbook,,no
 103.25.58.159,artex,,,shodan,,no
+103.26.13.103,artex,,,shodan,,no
 103.27.78.9,artex,,,shodan,,no
 103.27.108.195,artex,,,shodan,,no
 103.27.108.213,artex,8787 24333,,maltrail|shodan|threatbook|threatdefence,,no
@@ -17988,6 +17980,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 103.30.76.197,artex,8787,,maltrail,,no
 103.30.77.110,artex,443,,maltrail|threatdefence,,no
 103.30.77.158,artex,8787,,shodan|threatbook,,no
+103.30.77.190,artex,,,shodan,,no
 103.30.78.179,artex,3000 8787,,maltrail|threatbook,,no
 103.30.78.209,cyberstrikeai,,8080,,maltrail|threatdefence,no
 103.30.79.11,artex,8080,,maltrail,,no
@@ -18059,28 +18052,28 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 103.47.113.49,artex,8787,,shodan|threatbook,,no
 103.47.186.146,cyberstrikeai,,18080,,maltrail,no
 103.47.203.57,artex,8080,,maltrail,,no
-103.48.132.2,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+103.48.132.2,artex,8787,,maltrail|threatbook|threatdefence,,no
 103.48.132.3,artex,8787,,maltrail|threatbook,,no
 103.48.132.4,artex,8787,,maltrail|threatbook,,no
 103.48.132.5,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-103.48.132.6,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+103.48.132.6,artex,8787,,maltrail|threatbook|threatdefence,,no
 103.48.132.7,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 103.48.132.8,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 103.48.132.9,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 103.48.132.10,artex,8787,,maltrail|threatbook|threatdefence,,no
 103.48.132.11,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 103.48.132.12,artex,8787,,maltrail|threatbook|threatdefence,,no
-103.48.132.13,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+103.48.132.13,artex,8787,,maltrail|threatbook|threatdefence,,no
 103.48.132.14,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-103.48.132.15,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-103.48.132.16,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+103.48.132.15,artex,8787,,maltrail|threatbook|threatdefence,,no
+103.48.132.16,artex,8787,,maltrail|threatbook|threatdefence,,no
 103.48.132.17,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 103.48.132.18,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-103.48.132.19,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+103.48.132.19,artex,8787,,maltrail|threatbook|threatdefence,,no
 103.48.132.20,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 103.48.132.21,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 103.48.132.22,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-103.48.132.23,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+103.48.132.23,artex,8787,,maltrail|threatbook|threatdefence,,no
 103.48.132.24,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 103.48.132.25,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 103.48.132.26,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
@@ -18113,6 +18106,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 103.67.252.103,artex,,,shodan,,no
 103.67.252.114,artex,,,shodan,,no
 103.67.252.144,artex,,,shodan,,no
+103.67.252.154,artex,,,shodan,,no
+103.67.252.160,cyberstrikeai,,,,shodan,no
 103.67.252.164,artex,,,shodan,,no
 103.67.252.200,cyberstrikeai,,,,shodan,no
 103.68.62.229,artex,8787,,maltrail|threatbook|threatdefence,,no
@@ -18315,9 +18310,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 103.115.57.196,cyberstrikeai,,8081 8443,,maltrail|shodan,no
 103.115.57.197,cyberstrikeai,,,,shodan,no
 103.115.57.225,artex,8787,,maltrail,,no
-103.115.57.248,cyberstrikeai,,8080,,shodan|threatdefence,no
+103.115.57.248,cyberstrikeai,,8080,,threatdefence,no
+103.116.52.40,artex,,,shodan,,no
 103.116.52.148,artex,80 8000,,maltrail|shodan|threatdefence,,no
-103.116.52.149,artex,,,shodan,,no
 103.116.247.20,artex,8787,,maltrail|threatbook,,no
 103.116.247.42,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 103.116.247.54,artex,3000,,maltrail,,no
@@ -18395,6 +18390,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 103.119.15.155,artex,,,shodan,,no
 103.119.15.230,artex,8080,,maltrail,,no
 103.119.17.46,artex,443,,shodan|threatbook,,no
+103.119.17.74,cyberstrikeai,,,,shodan,no
 103.119.17.151,cyberstrikeai,,8080,,maltrail,no
 103.119.17.188,artex,,,shodan,,no
 103.119.17.229,artex,,,shodan,,no
@@ -18548,15 +18544,16 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 103.179.211.68,artex,,,shodan,,no
 103.179.243.46,artex,8081,,maltrail,,no
 103.180.21.166,artex,8080,,maltrail,,no
+103.180.160.10,cyberstrikeai,,,,shodan,no
 103.180.161.20,artex,3000,,maltrail,,no
 103.180.161.109,artex,8081,,maltrail,,no
 103.182.80.124,artex,,,shodan,,no
-103.183.2.178,artex,8787,,maltrail|shodan|threatdefence,,no
+103.183.2.178,artex,8787,,maltrail|threatdefence,,no
 103.183.2.179,artex,8787,,maltrail|shodan,,no
 103.183.2.180,artex,8787,,maltrail|shodan|threatdefence,,no
 103.183.2.181,artex,8787,,maltrail|threatdefence,,no
 103.183.2.182,artex,8787,,maltrail|threatdefence,,no
-103.183.2.194,artex,8787,,maltrail|shodan|threatdefence,,no
+103.183.2.194,artex,8787,,maltrail|threatdefence,,no
 103.183.2.195,artex,8787,,maltrail|threatdefence,,no
 103.183.2.196,artex,8787,,maltrail|threatdefence,,no
 103.183.2.197,artex,8787,,maltrail|threatdefence,,no
@@ -18784,7 +18781,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 104.40.10.2,artex,8787,,maltrail,,no
 104.43.112.47,artex,3000,,maltrail,,no
 104.64.15.5,artex,,,shodan,,no
-104.64.43.132,cyberstrikeai,,6939 7777 8899,,maltrail|shodan,yes
+104.64.43.132,cyberstrikeai,,6939 7777 8899,,maltrail,yes
 104.64.204.164,artex,8081,,maltrail|threatbook,,no
 104.64.205.114,artex,9443,,maltrail|threatbook|threatdefence,,no
 104.64.209.207,artex,443,,threatdefence,,no
@@ -19116,7 +19113,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 104.238.57.184,artex,8787,,maltrail|shodan,,no
 104.238.130.199,artex,8080,,maltrail,,no
 104.238.130.231,artex,3000,,maltrail,,no
-104.238.134.200,artex,8787,,maltrail|shodan|threatbook,,no
+104.238.134.200,artex,8787,,maltrail|threatbook,,no
 104.238.141.12,artex,8080,,maltrail,,no
 104.238.160.193,artex,443,,maltrail,,no
 104.238.180.218,artex,8080,,maltrail,,no
@@ -19380,6 +19377,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 106.74.24.23,artex,8787,,threatbook,,no
 106.75.2.31,artex,,,shodan,,no
 106.75.12.41,cyberstrikeai,,8080,,maltrail|threatdefence,no
+106.75.14.158,artex,8090,,threatbook,,no
 106.75.18.93,artex,8787,,maltrail,,no
 106.75.20.72,artex,8787,,maltrail|shodan|threatbook,,no
 106.75.22.222,cyberstrikeai,,36080,,maltrail,no
@@ -19418,7 +19416,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 107.148.190.69,artex,8080,,maltrail,,no
 107.148.190.83,artex,8080,,maltrail,,no
 107.148.215.60,artex,8080,,maltrail,,no
-107.148.225.227,both,443 8787,8080,maltrail|shodan|threatbook,maltrail,no
+107.148.225.227,both,443 8787,8080,maltrail|threatbook,maltrail,no
 107.148.225.236,artex,8089,,maltrail,,no
 107.148.225.240,artex,8089,,maltrail,,no
 107.148.225.241,artex,8089,,maltrail,,no
@@ -19514,7 +19512,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 107.150.100.88,artex,8080,,maltrail,,no
 107.150.112.106,artex,8080,,maltrail,,no
 107.151.212.98,artex,8443 8787,,maltrail|shodan|threatbook,,no
-107.151.212.182,artex,8787,,maltrail,,no
+107.151.212.182,artex,8787,,maltrail|shodan,,no
 107.151.233.86,artex,3000,,maltrail,,no
 107.151.245.72,artex,8787,,maltrail|threatbook,,no
 107.151.246.217,both,8787,8080,maltrail,maltrail,no
@@ -19647,7 +19645,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 107.172.133.153,artex,8080,,maltrail,,no
 107.172.137.4,artex,8080,,maltrail,,no
 107.172.141.9,artex,8787,,maltrail,,no
-107.172.141.26,artex,8787,,maltrail|shodan|threatdefence,,no
+107.172.141.26,artex,8787,,maltrail|threatdefence,,no
 107.172.141.129,artex,8080,,maltrail,,no
 107.172.142.183,artex,8080,,maltrail,,no
 107.172.143.122,artex,8080,,maltrail,,no
@@ -20055,6 +20053,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 108.186.180.204,artex,8443,,maltrail,,no
 108.186.180.214,artex,8787,,maltrail|threatbook|threatdefence,,no
 108.186.198.53,artex,8080,,maltrail,,no
+108.186.198.99,artex,,,shodan,,no
 108.186.202.27,artex,8787,,maltrail|threatbook,,no
 108.186.221.98,artex,80,,threatdefence,,no
 108.186.222.28,artex,8080,,maltrail,,no
@@ -20103,7 +20102,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 109.66.89.24,artex,,,shodan,,no
 109.66.239.171,artex,8787,,maltrail|shodan,,no
 109.66.243.154,artex,8787,,threatdefence,,no
-109.70.76.49,artex,,,shodan,,no
 109.74.198.10,cyberstrikeai,,8080 8882 14000,,maltrail,no
 109.74.198.22,cyberstrikeai,,60000,,maltrail,yes
 109.94.170.61,cyberstrikeai,,8080,,maltrail,no
@@ -20141,7 +20139,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 109.206.245.20,artex,80 8787,,maltrail|threatbook|threatdefence,,no
 109.206.247.237,cyberstrikeai,,8080,,maltrail,no
 109.236.92.11,artex,80,,threatbook,,no
-109.237.26.132,cyberstrikeai,,,,shodan,yes
 109.238.86.76,artex,8787,,maltrail|shodan,,no
 109.238.86.77,artex,8787,,maltrail|shodan,,no
 109.238.86.99,artex,443,,threatdefence,,no
@@ -21020,7 +21017,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 117.72.196.62,cyberstrikeai,,8080,,maltrail,no
 117.72.198.69,cyberstrikeai,,8080,,maltrail,no
 117.72.199.64,artex,8787,,maltrail,,no
-117.72.200.61,both,8787,8080,maltrail|shodan,maltrail|shodan,no
+117.72.200.61,both,8787,8080,maltrail|shodan,maltrail,no
 117.72.202.95,artex,8000,,maltrail,,no
 117.72.203.136,artex,,,shodan,,no
 117.72.205.100,artex,8787,,maltrail|shodan|threatbook,,no
@@ -21120,7 +21117,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 118.89.78.150,artex,8080,,maltrail,,no
 118.89.89.116,artex,8787,,maltrail|threatbook,,no
 118.89.91.51,artex,8787,,maltrail|threatbook|threatdefence,,no
-118.89.106.221,artex,80 8787,,maltrail|threatbook|threatdefence,,no
+118.89.106.221,artex,80 8787,,maltrail|shodan|threatbook|threatdefence,,no
 118.89.117.252,artex,8080,,maltrail,,no
 118.89.122.69,artex,,,shodan,,no
 118.89.147.44,artex,8787,,maltrail|threatbook,,no
@@ -21204,6 +21201,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 118.123.227.27,artex,3000,,maltrail,,no
 118.126.95.156,cyberstrikeai,,8080,,maltrail,no
 118.126.102.127,artex,8080,,maltrail,,no
+118.126.102.182,artex,,,shodan,,no
 118.126.105.46,cyberstrikeai,,8080,,maltrail,no
 118.128.151.28,artex,45677 45678,,maltrail,,no
 118.145.80.149,artex,,,shodan,,no
@@ -21281,7 +21279,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 118.195.177.22,both,8080,,maltrail,shodan,no
 118.195.177.88,artex,8080,,maltrail,,no
 118.195.184.241,cyberstrikeai,,8080,,maltrail,no
-118.195.185.230,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+118.195.185.230,artex,8787,,maltrail|threatbook|threatdefence,,no
 118.195.186.136,cyberstrikeai,,8080,,maltrail,no
 118.195.187.18,cyberstrikeai,,8080,,maltrail,no
 118.195.187.161,cyberstrikeai,,8080,,maltrail,no
@@ -21907,7 +21905,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 122.51.38.115,artex,8080,,maltrail,,no
 122.51.38.183,artex,8848,,maltrail,,no
 122.51.43.153,artex,8787,,maltrail,,no
-122.51.44.181,both,8787,8080,maltrail|shodan|threatbook|threatdefence,maltrail|shodan,no
+122.51.44.181,both,8787,8080,maltrail|threatbook|threatdefence,maltrail,no
 122.51.46.17,artex,8787,,maltrail|threatdefence,,no
 122.51.53.17,artex,9206,,maltrail,,no
 122.51.55.210,cyberstrikeai,,8080,,maltrail|threatdefence,no
@@ -21939,7 +21937,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 122.51.168.18,artex,8080,,maltrail,,no
 122.51.170.43,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 122.51.170.64,artex,8080,,maltrail,,no
-122.51.179.8,artex,,,shodan,,no
 122.51.179.90,artex,8787,,maltrail,,no
 122.51.183.32,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 122.51.185.185,artex,8081,,maltrail,,no
@@ -22185,10 +22182,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 124.117.214.191,artex,8787,,maltrail,,no
 124.123.15.182,artex,8787,,maltrail,,no
 124.153.23.6,artex,55555,,maltrail|shodan,,no
-124.156.99.100,artex,,,shodan,,no
 124.156.99.229,artex,,,shodan,,no
 124.156.102.162,cyberstrikeai,,8080,,maltrail,no
-124.156.104.63,artex,,,shodan,,no
+124.156.104.63,artex,80,,shodan|threatbook,,no
 124.156.107.4,artex,8080,,maltrail,,no
 124.156.108.7,artex,443,,threatdefence,,no
 124.156.108.197,cyberstrikeai,,8080,,maltrail,no
@@ -22232,7 +22228,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 124.220.55.157,cyberstrikeai,,8080,,maltrail,no
 124.220.69.72,artex,8081,,maltrail,,no
 124.220.72.180,artex,8080,,maltrail,,no
-124.220.79.139,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+124.220.79.139,artex,8787,,maltrail|threatbook|threatdefence,,no
 124.220.83.49,artex,8787,,maltrail|threatbook,,no
 124.220.84.12,artex,80,,shodan|threatbook,,no
 124.220.93.11,artex,8787,,maltrail,,no
@@ -22658,7 +22654,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 129.226.61.88,artex,,,shodan,,no
 129.226.61.229,artex,8080,,maltrail,,no
 129.226.71.134,both,4000,8080 8082,maltrail,maltrail|threatdefence,no
-129.226.71.185,artex,,,shodan,,no
 129.226.74.186,artex,443,,threatdefence,,no
 129.226.81.171,artex,8080,,maltrail,,no
 129.226.83.43,artex,8080,,maltrail,,no
@@ -22673,7 +22668,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 129.226.121.176,cyberstrikeai,,8082,,maltrail,no
 129.226.122.79,artex,,,shodan,,no
 129.226.132.67,artex,,,shodan,,no
-129.226.135.176,artex,,,shodan,,no
 129.226.136.158,cyberstrikeai,,8080,,maltrail,no
 129.226.141.73,artex,8080,,maltrail,,no
 129.226.144.180,cyberstrikeai,,443,,maltrail,no
@@ -22836,7 +22830,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 130.94.108.151,artex,8787,,maltrail,,no
 130.94.109.218,artex,8787,,maltrail,,no
 130.94.109.230,artex,8787,,maltrail,,no
-130.94.113.188,cyberstrikeai,,17010 18789,,maltrail|threatdefence,no
+130.94.113.188,cyberstrikeai,,17010 18789,,maltrail|shodan|threatdefence,no
 130.94.116.206,artex,8787,,maltrail|shodan,,no
 130.94.117.253,cyberstrikeai,,5351 8848,,maltrail|shodan|threatdefence,no
 130.94.123.149,artex,8787,,maltrail,,no
@@ -22868,7 +22862,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 131.143.251.145,artex,8080,,maltrail,,no
 131.162.122.26,artex,,,shodan,,no
 131.162.123.12,artex,,,shodan,,no
-131.162.123.160,artex,,,shodan,,no
+131.162.123.160,artex,80,,shodan|threatbook,,no
 131.162.125.225,artex,,,shodan,,no
 131.186.24.57,artex,8787,,maltrail|threatdefence,,no
 131.186.24.230,artex,8080,,maltrail,,no
@@ -22917,7 +22911,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 134.122.22.219,artex,8080,,maltrail,,no
 134.122.116.65,artex,3000,,maltrail|shodan,,no
 134.122.121.122,cyberstrikeai,,8080,,maltrail,no
-134.122.128.70,both,8787,,maltrail,shodan,no
+134.122.128.70,artex,8787,,maltrail,,no
 134.122.128.72,both,8787,8080,maltrail,maltrail|shodan,no
 134.122.128.78,cyberstrikeai,,8080,,maltrail|shodan,no
 134.122.130.159,artex,8787,,maltrail,,no
@@ -22926,6 +22920,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 134.122.132.30,cyberstrikeai,,8080,,maltrail,no
 134.122.132.60,cyberstrikeai,,8080,,maltrail,no
 134.122.132.64,cyberstrikeai,,8080,,maltrail|threatdefence,no
+134.122.132.74,artex,,,shodan,,no
 134.122.132.84,cyberstrikeai,,8080,,maltrail|shodan,no
 134.122.132.104,cyberstrikeai,,8080,,maltrail|shodan,no
 134.122.132.119,cyberstrikeai,,8080,,maltrail|shodan,no
@@ -22989,7 +22984,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 134.122.173.34,both,,,shodan,shodan,no
 134.122.173.45,artex,8787,,maltrail|threatbook,,no
 134.122.173.137,artex,80 443,,shodan|threatbook,,no
-134.122.173.139,artex,443,,shodan|threatbook,,no
+134.122.173.139,artex,80 443,,shodan|threatbook,,no
 134.122.173.145,artex,80 443,,shodan|threatbook,,no
 134.122.173.161,cyberstrikeai,,,,shodan,no
 134.122.173.180,artex,8443,,maltrail|threatbook,,no
@@ -23001,7 +22996,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 134.122.173.221,artex,80 443,,threatbook,,no
 134.122.173.231,artex,,,shodan,,no
 134.122.173.232,artex,,,shodan,,no
-134.122.173.234,cyberstrikeai,,,,shodan,no
 134.122.173.237,artex,,,shodan,,no
 134.122.173.238,artex,,,shodan,,no
 134.122.173.239,artex,,,shodan,,no
@@ -23015,6 +23009,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 134.122.189.14,artex,,,shodan,,no
 134.122.189.30,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 134.122.189.38,artex,8787,,maltrail|shodan|threatbook,,no
+134.122.189.90,artex,,,shodan,,no
+134.122.189.104,artex,,,shodan,,no
 134.122.189.154,artex,443 8787,,maltrail|threatdefence,,no
 134.122.189.170,artex,443 8787,,maltrail,,no
 134.122.189.172,artex,443 8787,,maltrail,,no
@@ -23224,6 +23220,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 137.175.67.57,artex,8080,,maltrail,,no
 137.175.67.58,artex,8080,,maltrail,,no
 137.175.67.72,artex,8787,,maltrail,,no
+137.175.71.210,artex,80,,threatbook,,no
 137.175.82.17,artex,,,shodan,,no
 137.175.93.149,artex,8787,,maltrail,,no
 137.175.93.218,artex,8787,,maltrail|threatbook|threatdefence,,no
@@ -23259,6 +23256,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 137.220.137.159,artex,8080,,shodan|threatbook,,no
 137.220.137.166,artex,8080,,threatbook,,no
 137.220.137.202,artex,,,shodan,,no
+137.220.137.211,artex,8081,,threatbook,,no
 137.220.142.153,artex,8787,,maltrail,,no
 137.220.142.187,artex,8787,,maltrail,,no
 137.220.144.211,artex,8787,,maltrail,,no
@@ -23298,7 +23296,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 137.220.185.106,artex,8080 8787,,maltrail|shodan,,no
 137.220.185.163,both,8787,8080,maltrail|threatbook,maltrail,no
 137.220.185.191,both,8787,8080,maltrail|threatbook|threatdefence,maltrail,no
-137.220.185.200,both,8787,8080,maltrail|threatbook,maltrail|shodan,no
+137.220.185.200,both,8787,8080,maltrail|threatbook,maltrail,no
 137.220.185.215,artex,,,shodan,,no
 137.220.185.218,artex,,,shodan,,no
 137.220.185.223,artex,,,shodan,,no
@@ -23326,6 +23324,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 137.220.221.195,artex,18789,,maltrail|threatbook,,no
 137.220.221.242,artex,8787,,maltrail,,no
 137.220.252.51,artex,,,shodan,,no
+137.220.252.90,artex,,,shodan,,no
 137.220.252.132,artex,8787,,maltrail,,no
 137.220.252.169,artex,8787,,maltrail|shodan|threatbook,,no
 138.2.16.55,artex,443,,maltrail|shodan|threatbook|threatdefence,,no
@@ -23390,6 +23389,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 138.128.198.226,artex,8443,,maltrail,,no
 138.128.199.253,artex,8080,,maltrail,,no
 138.128.220.51,artex,8080,,maltrail,,no
+138.128.222.59,artex,,,shodan,,no
 138.197.129.145,artex,8787,,maltrail,,no
 138.197.134.161,artex,,,shodan,,no
 138.197.150.137,artex,8787,,maltrail|shodan|threatbook,,no
@@ -23499,10 +23499,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 139.129.32.31,artex,8080,,maltrail,,no
 139.129.32.43,cyberstrikeai,,6606 7443 8080,,maltrail,yes
 139.129.33.227,cyberstrikeai,,8045 8080,,maltrail,yes
-139.129.36.29,cyberstrikeai,,1177 8080 8086 9080,,maltrail|shodan,yes
+139.129.36.29,cyberstrikeai,,1177 8080 8086 9080,,maltrail,yes
 139.129.37.213,cyberstrikeai,,1443 4449 8080 8181 27017,,maltrail,no
-139.129.38.189,cyberstrikeai,,1244 8080,,maltrail|shodan,no
-139.129.39.57,cyberstrikeai,,,,shodan,no
+139.129.38.189,cyberstrikeai,,1244 8080,,maltrail,no
 139.129.48.55,cyberstrikeai,,5003 8082,,maltrail,no
 139.129.50.119,cyberstrikeai,,1883 8080,,maltrail,no
 139.129.50.170,cyberstrikeai,,6000 8080 9000,,maltrail,yes
@@ -23510,9 +23509,10 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 139.144.18.139,cyberstrikeai,,81 8040 8080 8086,,maltrail|shodan,no
 139.144.198.214,cyberstrikeai,,4443,,maltrail,no
 139.144.201.31,cyberstrikeai,,3400 8080 31337,,maltrail,yes
-139.144.201.41,cyberstrikeai,,3333 6931 8080,,maltrail,yes
+139.144.201.41,cyberstrikeai,,3333 6931 8080,,maltrail|shodan,yes
 139.144.201.82,cyberstrikeai,,8880,,maltrail|shodan,yes
 139.144.202.10,cyberstrikeai,,4000 6789 8080 8081 8087 11000,,maltrail,no
+139.144.203.131,cyberstrikeai,,,,shodan,no
 139.144.207.11,cyberstrikeai,,1000,,maltrail,no
 139.144.210.30,cyberstrikeai,,5000 8080 60000,,maltrail,yes
 139.144.212.26,cyberstrikeai,,8089 8170,,maltrail|shodan|threatdefence,yes
@@ -23537,11 +23537,11 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 139.159.225.210,cyberstrikeai,,1883,,maltrail,no
 139.159.243.20,artex,8787,,maltrail|threatbook,,no
 139.159.245.17,cyberstrikeai,,8050,,maltrail,no
-139.162.1.177,cyberstrikeai,,4000 6666 8049 8080 9999,,maltrail,yes
+139.162.1.177,cyberstrikeai,,4000 6666 8049 8080 9999,,maltrail|shodan,yes
 139.162.2.147,artex,8787,,maltrail,,no
 139.162.3.158,cyberstrikeai,,1133 8000 8080 8082,,maltrail,yes
 139.162.8.143,cyberstrikeai,,8080 8083 9080,,maltrail|shodan,yes
-139.162.17.182,cyberstrikeai,,1000 5552 6380 8080,,maltrail,no
+139.162.17.182,cyberstrikeai,,1000 5552 6380 8080,,maltrail|shodan,no
 139.162.20.194,artex,8787,,maltrail,,no
 139.162.28.46,cyberstrikeai,,6000 7173 7890 8050 8080 8848,,maltrail|shodan,no
 139.162.28.52,cyberstrikeai,,6443 8080 8765,,maltrail|shodan,no
@@ -23551,7 +23551,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 139.162.35.37,artex,8787,,maltrail,,no
 139.162.40.209,artex,443,,threatdefence,,no
 139.162.50.186,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-139.162.51.23,cyberstrikeai,,3093 12000,,maltrail|threatdefence,no
+139.162.51.23,cyberstrikeai,,3093 12000,,maltrail|shodan|threatdefence,no
 139.162.53.161,cyberstrikeai,,4443 8080 9080 27017 32800,,maltrail|shodan|threatdefence,yes
 139.162.53.237,cyberstrikeai,,4782 8080 8413 21935,,maltrail|threatdefence,no
 139.162.60.37,cyberstrikeai,,4437 8080 8085 8787 8880,,maltrail|shodan,no
@@ -23560,9 +23560,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 139.162.82.160,cyberstrikeai,,1177 2443 8080 60000,,maltrail|shodan,yes
 139.162.82.232,cyberstrikeai,,4567 9458,,maltrail|shodan|threatdefence,yes
 139.162.82.239,cyberstrikeai,,8080 8090 9999,,maltrail|shodan,yes
-139.162.86.33,cyberstrikeai,,1234 8080 13000,,maltrail,no
+139.162.86.33,cyberstrikeai,,1234 8080 13000,,maltrail|shodan,no
 139.162.96.237,cyberstrikeai,,1912 8046 8080,,maltrail,yes
-139.162.104.144,cyberstrikeai,,6789 7443 8043 8080 50050,,maltrail,no
+139.162.104.144,cyberstrikeai,,6789 7443 8043 8080 50050,,maltrail|shodan,no
 139.162.112.20,cyberstrikeai,,4437 8080,,maltrail,no
 139.162.112.41,cyberstrikeai,,6606 8080,,maltrail|shodan,no
 139.162.112.46,cyberstrikeai,,,,shodan,no
@@ -23584,7 +23584,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 139.162.161.240,cyberstrikeai,,8081,,maltrail,no
 139.162.161.244,cyberstrikeai,,8042 8080 50050,,maltrail|shodan,no
 139.162.176.130,cyberstrikeai,,1224 2345 7890 8080 8881 60000,,maltrail,no
-139.162.176.241,cyberstrikeai,,5678 8080 8084,,maltrail,no
+139.162.176.241,cyberstrikeai,,5678 8080 8084,,maltrail|shodan,no
 139.162.179.198,cyberstrikeai,,7000 8033 8080,,maltrail,no
 139.162.189.84,cyberstrikeai,,5555 6998 8080 8172,,maltrail|threatdefence,yes
 139.162.189.230,cyberstrikeai,,2443 8048 8080,,maltrail,yes
@@ -23694,7 +23694,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 139.224.28.252,artex,8088,,maltrail,,no
 139.224.40.16,artex,8081,,maltrail,,no
 139.224.40.24,both,8899,8080 8443,maltrail|threatbook,maltrail,no
-139.224.56.162,cyberstrikeai,,8880,,maltrail,yes
+139.224.56.162,cyberstrikeai,,8880,,maltrail|shodan,yes
 139.224.65.77,cyberstrikeai,,8080,,maltrail,no
 139.224.69.231,artex,8080,,maltrail,,no
 139.224.113.180,artex,8787,,maltrail,,no
@@ -23963,7 +23963,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 142.86.119.230,artex,,,shodan,,no
 142.86.120.76,artex,,,shodan,,no
 142.86.121.132,artex,8080,,maltrail,,no
-142.86.121.181,artex,,,shodan,,no
 142.86.190.223,artex,80 8787,,maltrail|shodan|threatbook,,no
 142.91.101.17,artex,,,shodan,,no
 142.91.104.124,artex,8787 9443,,maltrail|shodan|threatbook,,no
@@ -24025,6 +24024,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 143.92.40.164,cyberstrikeai,,,,shodan,no
 143.92.40.172,cyberstrikeai,,,,shodan,no
 143.92.43.22,artex,8787,,maltrail|shodan|threatbook,,no
+143.92.48.15,cyberstrikeai,,,,shodan,no
 143.92.48.136,artex,8787,,maltrail|shodan|threatbook,,no
 143.92.48.177,artex,8787,,maltrail|shodan|threatbook,,no
 143.92.48.200,artex,8787,,maltrail|threatbook,,no
@@ -24273,7 +24273,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 144.225.33.23,artex,80 8787,,maltrail|shodan|threatbook,,no
 144.225.33.26,artex,80 8787,,maltrail|shodan|threatbook,,no
 144.225.33.42,artex,,,shodan,,no
-144.225.33.57,artex,,,shodan,,no
+144.225.33.57,artex,80,,shodan|threatbook,,no
 144.225.33.77,artex,80 443,,shodan|threatbook,,no
 144.225.33.139,artex,,,shodan,,no
 144.225.33.168,artex,443,,shodan|threatbook,,no
@@ -24294,7 +24294,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 145.63.136.168,artex,,,shodan,,no
 145.63.137.15,artex,8787,,maltrail|shodan,,no
 145.63.141.10,cyberstrikeai,,8080,,maltrail|shodan,no
-145.79.141.76,artex,,,shodan,,no
 145.220.226.3,artex,,,shodan,,no
 145.220.226.13,artex,,,shodan,,no
 145.220.226.28,artex,,,shodan,,no
@@ -24355,7 +24354,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 146.56.222.131,artex,5173,,maltrail,,no
 146.56.224.216,cyberstrikeai,,,,shodan,no
 146.56.225.184,cyberstrikeai,,8081,,maltrail,no
-146.56.229.232,artex,,,shodan,,no
+146.56.229.232,artex,80,,shodan|threatbook,,no
 146.56.230.121,cyberstrikeai,,,,shodan,no
 146.56.230.177,artex,8787,,maltrail|threatdefence,,no
 146.56.231.125,artex,8080,,maltrail,,no
@@ -24564,6 +24563,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 148.66.2.34,artex,,,shodan,,no
 148.66.2.35,artex,,,shodan,,no
 148.66.2.36,artex,,,shodan,,no
+148.66.2.37,artex,,,shodan,,no
 148.66.2.38,artex,,,shodan,,no
 148.66.13.246,cyberstrikeai,,8090,,maltrail|shodan,no
 148.66.16.250,artex,8080 8787,,maltrail,,no
@@ -24592,6 +24592,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 148.113.168.79,artex,,,shodan,,no
 148.113.168.147,artex,,,shodan,,no
 148.113.168.149,artex,,,shodan,,no
+148.113.168.150,artex,,,shodan,,no
 148.113.178.75,artex,8080,,maltrail,,no
 148.113.194.96,artex,80 443,,threatbook,,no
 148.113.212.127,artex,8787,,maltrail,,no
@@ -24600,6 +24601,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 148.113.243.209,artex,,,shodan,,no
 148.113.247.167,artex,8080,,maltrail,,no
 148.113.252.250,artex,8080,,maltrail,,no
+148.116.109.241,artex,,,shodan,,no
 148.135.44.226,artex,8787,,maltrail,,no
 148.135.52.130,artex,8080,,maltrail,,no
 148.135.86.155,artex,8080,,maltrail,,no
@@ -24854,6 +24856,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 149.104.69.204,artex,,,shodan,,no
 149.104.78.143,artex,8080,,maltrail,,no
 149.104.79.129,artex,8787,,maltrail|threatbook,,no
+149.104.90.251,cyberstrikeai,,,,shodan,no
 149.104.104.101,cyberstrikeai,,8081 9443,,maltrail,no
 149.104.111.117,artex,8787,,maltrail,,no
 149.104.111.127,artex,8787,,maltrail,,no
@@ -24925,7 +24928,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 149.130.221.59,artex,8787,,maltrail,,no
 149.245.192.170,artex,,,shodan,,no
 149.245.192.208,artex,8443,,shodan|threatbook,,no
-149.245.192.231,both,8787,,maltrail|shodan,shodan,no
+149.245.192.231,artex,8787,,maltrail|shodan,,no
 149.245.193.58,artex,8787,,maltrail|shodan|threatbook,,no
 149.245.193.68,artex,,,shodan,,no
 149.245.193.91,artex,8787,,maltrail|threatbook,,no
@@ -25648,7 +25651,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 154.12.34.249,artex,8080,,maltrail,,no
 154.12.35.7,artex,8080,,maltrail,,no
 154.12.35.167,artex,8080,,maltrail,,no
-154.12.38.96,artex,,,shodan,,no
+154.12.38.85,artex,80,,threatbook,,no
+154.12.38.96,artex,80,,shodan|threatbook,,no
 154.12.39.35,artex,8080,,maltrail,,no
 154.12.39.71,artex,8080,,maltrail,,no
 154.12.39.77,artex,5918 8080,,maltrail,,no
@@ -25715,17 +25719,16 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 154.12.95.39,artex,8080,,maltrail,,no
 154.12.95.56,artex,8080 8787,,maltrail|threatbook|threatdefence,,no
 154.12.95.218,artex,8787,,maltrail,,no
-154.12.116.62,artex,8787,,maltrail|shodan|threatdefence,,no
+154.12.116.62,artex,8787,,maltrail|threatdefence,,no
 154.12.118.107,cyberstrikeai,,8080,,maltrail,no
 154.12.224.185,artex,8787,,maltrail|shodan,,no
 154.12.226.160,artex,8787,,maltrail|shodan,,no
 154.13.4.167,artex,,,shodan,,no
 154.13.7.132,artex,8787 8789,,maltrail|shodan,,no
-154.13.7.137,cyberstrikeai,,,,shodan,no
 154.13.7.167,artex,8787,,maltrail,,no
 154.13.7.173,artex,8787,,maltrail,,no
 154.13.7.187,cyberstrikeai,,8080,,maltrail|shodan,no
-154.13.7.189,both,443,,threatdefence,shodan,no
+154.13.7.189,artex,443,,threatdefence,,no
 154.13.7.205,artex,8787,,maltrail|threatdefence,,no
 154.17.0.183,artex,8080,,maltrail,,no
 154.17.1.223,artex,8080,,maltrail,,no
@@ -26734,6 +26737,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 156.225.28.164,cyberstrikeai,,8080,,maltrail,no
 156.225.30.68,artex,8080,,maltrail,,no
 156.225.30.195,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+156.225.31.67,artex,443,,threatbook,,no
 156.225.31.204,artex,8787,,maltrail,,no
 156.225.94.132,artex,8787,,maltrail,,no
 156.225.94.142,cyberstrikeai,,51872,,maltrail,no
@@ -26749,6 +26753,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 156.226.182.189,cyberstrikeai,,8080,,maltrail,no
 156.226.183.57,artex,8080,,maltrail,,no
 156.227.28.61,cyberstrikeai,,8080,,maltrail,no
+156.227.31.171,cyberstrikeai,,,,shodan,no
 156.227.232.20,artex,8080,,maltrail,,no
 156.227.237.107,artex,,,shodan,,no
 156.229.164.183,artex,8080,,maltrail,,no
@@ -26770,7 +26775,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 156.233.232.34,artex,8787,,maltrail,,no
 156.233.234.91,artex,8787,,maltrail,,no
 156.233.235.164,both,8787,8080,threatdefence,maltrail|shodan|threatdefence,no
-156.233.236.55,artex,80 443,,shodan|threatbook,,no
+156.233.236.55,artex,80 443,,threatbook,,no
 156.233.236.64,artex,80 8787,,maltrail|threatdefence,,no
 156.233.236.70,artex,,,shodan,,no
 156.233.236.85,artex,80 443,,shodan|threatbook,,no
@@ -26783,27 +26788,27 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 156.233.237.140,artex,8787,,maltrail,,no
 156.233.237.170,artex,80 9993,,shodan|threatdefence,,no
 156.233.238.86,artex,7777,,maltrail,,no
-156.234.15.34,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+156.234.15.34,artex,8787,,maltrail|threatbook|threatdefence,,no
 156.234.15.35,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.15.36,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+156.234.15.36,artex,8787,,maltrail|threatbook|threatdefence,,no
 156.234.15.37,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.15.38,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.15.39,artex,8787,,maltrail|shodan|threatdefence,,no
 156.234.15.40,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.15.41,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+156.234.15.41,artex,8787,,maltrail|threatbook|threatdefence,,no
 156.234.15.42,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.15.43,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.15.44,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.15.45,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+156.234.15.45,artex,8787,,maltrail|threatbook|threatdefence,,no
 156.234.15.46,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.15.47,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.15.48,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.15.49,artex,8787,,maltrail|shodan|threatdefence,,no
+156.234.15.49,artex,8787,,maltrail|threatdefence,,no
 156.234.15.50,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.15.51,artex,8787,,maltrail|shodan|threatdefence,,no
 156.234.15.52,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.15.53,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.15.54,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+156.234.15.53,artex,8787,,maltrail|threatbook|threatdefence,,no
+156.234.15.54,artex,8787,,maltrail|threatbook|threatdefence,,no
 156.234.15.55,artex,8787,,maltrail|shodan|threatdefence,,no
 156.234.15.56,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.15.57,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
@@ -26840,25 +26845,25 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 156.234.18.59,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.18.60,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.18.61,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.18.62,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+156.234.18.62,artex,8787,,maltrail|threatbook|threatdefence,,no
 156.234.22.2,artex,8787,,maltrail|threatbook,,no
 156.234.22.3,artex,8787,,maltrail|threatbook,,no
-156.234.22.4,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.22.5,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+156.234.22.4,artex,8787,,maltrail|threatbook|threatdefence,,no
+156.234.22.5,artex,8787,,maltrail|threatbook|threatdefence,,no
 156.234.22.6,artex,8787,,maltrail|threatbook|threatdefence,,no
-156.234.22.7,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.22.8,artex,8787,,maltrail|shodan|threatdefence,,no
-156.234.22.9,artex,8787,,maltrail|shodan|threatdefence,,no
+156.234.22.7,artex,8787,,maltrail|threatbook|threatdefence,,no
+156.234.22.8,artex,8787,,maltrail|threatdefence,,no
+156.234.22.9,artex,8787,,maltrail|threatdefence,,no
 156.234.22.10,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.22.11,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.22.12,artex,8787,,maltrail|shodan|threatdefence,,no
+156.234.22.11,artex,8787,,maltrail|threatbook|threatdefence,,no
+156.234.22.12,artex,8787,,maltrail|threatdefence,,no
 156.234.22.13,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.22.14,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.22.15,artex,8787,,maltrail|shodan|threatdefence,,no
+156.234.22.14,artex,8787,,maltrail|threatbook|threatdefence,,no
+156.234.22.15,artex,8787,,maltrail|threatdefence,,no
 156.234.22.16,artex,8787,,maltrail|shodan|threatdefence,,no
 156.234.22.17,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.22.18,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.22.19,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+156.234.22.19,artex,8787,,maltrail|threatbook|threatdefence,,no
 156.234.22.20,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.22.21,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.22.22,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
@@ -26875,7 +26880,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 156.234.23.148,artex,8787,,maltrail,,no
 156.234.23.149,artex,8787,,maltrail,,no
 156.234.23.150,artex,8787,,maltrail,,no
-156.234.27.34,artex,8787,,maltrail|shodan|threatdefence,,no
+156.234.27.34,artex,8787,,maltrail|threatdefence,,no
 156.234.27.35,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.27.36,artex,8787,,maltrail|shodan|threatdefence,,no
 156.234.27.37,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
@@ -26937,11 +26942,11 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 156.234.43.91,artex,8787,,maltrail|shodan,,no
 156.234.43.92,artex,8787,,maltrail,,no
 156.234.43.93,artex,8787,,maltrail,,no
-156.234.43.94,artex,8787,,maltrail|shodan,,no
+156.234.43.94,artex,8787,,maltrail,,no
 156.234.57.66,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.57.67,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.57.68,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.57.69,artex,8787,,maltrail|shodan|threatdefence,,no
+156.234.57.69,artex,8787,,maltrail|threatdefence,,no
 156.234.57.70,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.57.71,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.57.72,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
@@ -26962,7 +26967,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 156.234.57.87,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.57.88,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.57.89,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-156.234.57.90,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+156.234.57.90,artex,8787,,maltrail|threatbook|threatdefence,,no
 156.234.57.91,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.57.92,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 156.234.57.93,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
@@ -27721,10 +27726,11 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 158.69.215.183,artex,8080,,maltrail,,no
 158.69.247.195,artex,8080,,maltrail,,no
 158.94.172.116,artex,8081,,maltrail|shodan|threatbook|threatdefence,,no
-158.94.172.117,artex,8081,,maltrail|threatbook|threatdefence,,no
+158.94.172.117,artex,8081,,maltrail|shodan|threatbook|threatdefence,,no
 158.94.172.118,artex,8081,,maltrail|shodan|threatbook|threatdefence,,no
-158.94.172.119,artex,8081,,maltrail|threatbook|threatdefence,,no
+158.94.172.119,artex,8081,,maltrail|shodan|threatbook|threatdefence,,no
 158.94.172.120,artex,8081,,maltrail|shodan|threatbook|threatdefence,,no
+158.94.172.130,artex,,,shodan,,no
 158.94.172.131,artex,,,shodan,,no
 158.94.173.175,artex,8080,,maltrail,,no
 158.94.173.197,artex,8080,,maltrail,,no
@@ -27853,7 +27859,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 159.138.109.18,artex,8080,,maltrail,,no
 159.138.131.129,cyberstrikeai,,8080,,maltrail,no
 159.138.169.48,cyberstrikeai,,4782 6931 8080 8083 8089 44444,,maltrail|shodan,no
-159.138.252.45,cyberstrikeai,,8001 8040 8080 13000,,maltrail|shodan,yes
+159.138.252.45,cyberstrikeai,,8001 8040 8080 13000,,maltrail,yes
 159.194.254.123,artex,8787,,maltrail,,no
 159.195.11.18,artex,,,shodan,,no
 159.195.13.189,artex,8080,,maltrail,,no
@@ -27910,6 +27916,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 159.203.22.230,artex,8080,,maltrail,,no
 159.203.84.31,artex,8080,,maltrail,,no
 159.203.185.145,artex,8080,,maltrail,,no
+159.223.35.70,artex,,,shodan,,no
 159.223.45.216,artex,,,shodan,,no
 159.223.46.47,artex,,,shodan,,no
 159.223.50.200,artex,8080,,maltrail,,no
@@ -27937,6 +27944,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 160.30.209.28,artex,8080,,maltrail,,no
 160.34.222.86,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 160.187.0.218,artex,8080,,maltrail,,no
+160.187.211.147,artex,,,shodan,,no
 160.187.211.165,artex,443 8787,,maltrail|shodan,,no
 160.187.240.246,cyberstrikeai,,8080,,maltrail|threatdefence,no
 160.191.28.7,artex,8082,,maltrail,,no
@@ -28241,14 +28249,12 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 162.62.119.184,artex,,,shodan,,no
 162.62.119.194,artex,,,shodan,,no
 162.62.124.192,artex,443,,threatdefence,,no
-162.62.132.9,artex,,,shodan,,no
 162.62.134.83,artex,8080,,maltrail,,no
 162.62.213.75,artex,,,shodan,,no
 162.62.216.9,artex,,,shodan,,no
 162.62.216.22,artex,,,shodan,,no
 162.62.217.58,artex,,,shodan,,no
 162.62.217.194,artex,,,shodan,,no
-162.62.217.199,artex,,,shodan,,no
 162.62.218.70,artex,,,shodan,,no
 162.62.219.202,artex,,,shodan,,no
 162.62.231.155,artex,,,shodan,,no
@@ -28447,6 +28453,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 165.154.205.147,artex,443,,threatdefence,,no
 165.154.206.50,artex,8080,,maltrail,,no
 165.154.208.147,artex,8787,,maltrail|shodan,,no
+165.154.209.66,artex,80,,threatbook,,no
 165.154.213.5,cyberstrikeai,,443,,maltrail,no
 165.154.217.37,artex,8787,,maltrail,,no
 165.154.224.120,both,5688,8080,maltrail,maltrail,no
@@ -28470,8 +28477,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 165.154.244.183,artex,80,,threatdefence,,no
 165.154.245.173,artex,9001,,maltrail|shodan|threatbook|threatdefence,,no
 165.154.247.97,artex,8787,,maltrail,,no
+165.154.252.139,artex,80,,threatbook,,no
 165.154.252.236,artex,443,,shodan|threatbook,,no
-165.154.252.238,artex,,,shodan,,no
+165.154.252.238,artex,80 443,,shodan|threatbook,,no
 165.154.253.72,artex,80,,threatdefence,,no
 165.154.253.133,artex,8787,,maltrail|shodan|threatbook,,no
 165.154.254.109,artex,8787,,maltrail,,no
@@ -28528,7 +28536,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 166.88.55.138,artex,8080,,maltrail,,no
 166.88.55.191,cyberstrikeai,,8080,,maltrail,no
 166.88.77.15,artex,80,,shodan|threatbook,,no
-166.88.97.190,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+166.88.97.190,artex,8787,,maltrail|threatbook|threatdefence,,no
 166.88.98.47,artex,8080,,maltrail,,no
 166.88.99.160,artex,8787,,maltrail|shodan|threatbook,,no
 166.88.100.218,artex,8081,,maltrail,,no
@@ -28796,7 +28804,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 169.58.75.249,artex,8080 18787,,maltrail,,no
 169.58.92.242,artex,8787,,maltrail,,no
 169.58.99.135,artex,,,shodan,,no
-169.58.108.177,cyberstrikeai,,,,shodan,no
 169.58.112.174,artex,8787,,maltrail,,no
 169.58.113.148,artex,443,,maltrail|threatbook,,no
 169.58.116.145,artex,8787,,maltrail,,no
@@ -28992,7 +28999,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 170.178.163.60,artex,8443,,maltrail,,no
 170.178.163.62,artex,8443,,maltrail,,no
 170.187.142.54,cyberstrikeai,,5552 8001 8080,,maltrail|shodan,yes
-170.187.142.123,cyberstrikeai,,8040 8080 9000,,maltrail,no
+170.187.142.123,cyberstrikeai,,8040 8080 9000,,maltrail|shodan,no
 170.187.142.172,cyberstrikeai,,8042 8080 11111,,maltrail,yes
 170.187.147.88,cyberstrikeai,,4437 8080 8086 8888 11000,,maltrail,yes
 170.187.154.212,cyberstrikeai,,8050 8080 8881,,maltrail,no
@@ -29045,14 +29052,14 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 172.86.84.205,artex,8787,,maltrail|shodan,,no
 172.86.87.169,cyberstrikeai,,8080,,maltrail,no
 172.86.114.64,cyberstrikeai,,8080,,maltrail,no
-172.86.116.146,artex,8787,,maltrail|shodan,,no
+172.86.116.146,artex,8787,,maltrail,,no
 172.86.116.166,artex,3000,,maltrail,,no
 172.86.118.65,artex,,,shodan,,no
 172.86.118.87,artex,8787,,maltrail,,no
 172.86.123.104,cyberstrikeai,,8080,,maltrail,no
 172.86.125.243,cyberstrikeai,,8080,,maltrail,no
 172.86.126.32,artex,8787,,maltrail,,no
-172.87.24.45,artex,8787,,maltrail|threatbook,,no
+172.87.24.45,artex,8787,,maltrail|shodan|threatbook,,no
 172.87.28.25,artex,8080,,maltrail,,no
 172.87.28.166,artex,8080,,maltrail,,no
 172.93.43.3,artex,8080,,maltrail,,no
@@ -29096,7 +29103,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 172.99.189.62,artex,8083,,maltrail,,no
 172.104.41.106,cyberstrikeai,,7777 8080 14000 50122,,maltrail|threatdefence,no
 172.104.41.144,cyberstrikeai,,8049 8080 9001,,maltrail,yes
-172.104.41.186,cyberstrikeai,,9876,,maltrail|shodan,yes
+172.104.41.186,cyberstrikeai,,9876,,maltrail,yes
 172.104.41.231,cyberstrikeai,,1883 6936 7173 8080 8087,,maltrail|shodan,yes
 172.104.41.237,cyberstrikeai,,8080 8082,,maltrail|shodan,no
 172.104.50.148,artex,8787,,maltrail,,no
@@ -29105,16 +29112,18 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 172.104.60.166,artex,8787,,maltrail,,no
 172.104.82.185,artex,8787,,maltrail,,no
 172.104.83.132,cyberstrikeai,,7707 8080,,maltrail,yes
-172.104.101.21,cyberstrikeai,,1883 2345 6443 6931 8080 10087,,maltrail|shodan,no
+172.104.101.21,cyberstrikeai,,1883 2345 6443 6931 8080 10087,,maltrail,no
 172.104.116.164,artex,8787,,maltrail,,no
-172.104.124.209,cyberstrikeai,,1224 4449 6606 8080 8881,,maltrail,no
+172.104.124.209,cyberstrikeai,,1224 4449 6606 8080 8881,,maltrail|shodan,no
 172.104.130.175,cyberstrikeai,,8080 8808 8899 9999,,maltrail,no
+172.104.135.87,cyberstrikeai,,,,shodan,no
 172.104.135.189,cyberstrikeai,,4000 8080 12000 14000,,maltrail|shodan,no
 172.104.135.238,cyberstrikeai,,3443 5918 8080 8090 60000,,maltrail|shodan,no
 172.104.141.239,cyberstrikeai,,8046 8080 8088,,maltrail|shodan,no
 172.104.141.248,cyberstrikeai,,8046,,maltrail|shodan,no
 172.104.144.166,cyberstrikeai,,1337 7173 8080 8808,,maltrail,yes
 172.104.149.105,cyberstrikeai,,8050,,maltrail,yes
+172.104.151.37,cyberstrikeai,,,,shodan,yes
 172.104.151.49,cyberstrikeai,,2404 4000 8080 9089,,maltrail,no
 172.104.151.208,cyberstrikeai,,3456 7173 8080 8083,,maltrail|shodan,no
 172.104.152.107,cyberstrikeai,,5552 8080,,maltrail,yes
@@ -29126,13 +29135,13 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 172.104.174.130,artex,8080,,maltrail,,no
 172.104.174.200,artex,,,shodan,,no
 172.104.178.36,artex,8787,,maltrail,,no
-172.104.178.85,cyberstrikeai,,8040 8080 8899,,maltrail,no
+172.104.178.85,cyberstrikeai,,8040 8080 8899,,maltrail|shodan,no
 172.104.178.113,cyberstrikeai,,8848,,maltrail,yes
 172.104.178.137,cyberstrikeai,,3232 4567 8080 11000,,maltrail,yes
 172.104.182.75,cyberstrikeai,,8080,,maltrail,no
 172.104.189.33,cyberstrikeai,,7707 8080 55555,,maltrail,yes
 172.104.189.43,cyberstrikeai,,8080,,maltrail|threatdefence,no
-172.104.189.206,cyberstrikeai,,6606 8000 8080,,maltrail,yes
+172.104.189.206,cyberstrikeai,,6606 8000 8080,,maltrail|shodan,yes
 172.104.214.85,cyberstrikeai,,445 8080,,maltrail,yes
 172.104.214.104,cyberstrikeai,,,,shodan,yes
 172.104.238.92,cyberstrikeai,,8080 8084 44444 55555,,maltrail|shodan,yes
@@ -29169,19 +29178,20 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 172.207.48.222,artex,3000,,maltrail,,no
 172.207.81.40,artex,8080,,maltrail,,no
 172.213.224.41,artex,,,shodan,,no
+172.232.2.90,artex,80,,threatbook,,no
 172.232.7.42,cyberstrikeai,,8080 8088,,maltrail|shodan,no
 172.232.22.11,artex,,,shodan,,no
 172.232.46.147,cyberstrikeai,,7173 8080,,maltrail|shodan,no
 172.232.47.137,artex,,,shodan,,no
 172.232.86.100,cyberstrikeai,,,,shodan,yes
 172.232.105.148,artex,,,shodan,,no
-172.232.110.223,cyberstrikeai,,81 8080 8808 13000,,maltrail,no
+172.232.110.223,cyberstrikeai,,81 8080 8808 13000,,maltrail|shodan,no
 172.232.110.227,artex,8787,,maltrail,,no
 172.232.128.226,cyberstrikeai,,1234 55555,,maltrail|shodan,no
 172.232.128.235,cyberstrikeai,,1000 6931 8080 13000,,maltrail|shodan,no
 172.232.146.192,artex,,,shodan,,no
 172.232.159.87,cyberstrikeai,,8008 8080 8181,,maltrail,yes
-172.232.185.214,cyberstrikeai,,4449 8765,,maltrail|shodan,yes
+172.232.185.214,cyberstrikeai,,4449 8765,,maltrail,yes
 172.232.187.107,artex,,,shodan,,no
 172.232.193.85,cyberstrikeai,,8080 8090 12000 18789 33333,,maltrail|shodan,yes
 172.232.193.90,cyberstrikeai,,1337 3443 8080 8888,,maltrail,yes
@@ -29210,8 +29220,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 172.233.139.80,cyberstrikeai,,1337 8080 8882,,maltrail|shodan,no
 172.233.146.88,artex,8787,,maltrail,,no
 172.233.152.133,cyberstrikeai,,2000 5552 8080 8089,,maltrail|shodan,no
-172.233.154.59,cyberstrikeai,,6443 8080 8882,,maltrail|shodan,no
-172.233.185.72,cyberstrikeai,,1337 6443 8080,,maltrail,yes
+172.233.154.59,cyberstrikeai,,6443 8080 8882,,maltrail,no
+172.233.185.72,cyberstrikeai,,1337 6443 8080,,maltrail|shodan,yes
 172.233.186.81,artex,,,shodan,,no
 172.233.198.165,cyberstrikeai,,1244 1245 8080,,maltrail,no
 172.233.201.91,cyberstrikeai,,1111 8045,,maltrail|shodan,yes
@@ -29223,7 +29233,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 172.233.226.162,cyberstrikeai,,8045 8080 8808,,maltrail|shodan,no
 172.233.228.48,cyberstrikeai,,,,shodan,yes
 172.234.39.119,cyberstrikeai,,2000 6688 8080,,maltrail,no
-172.234.39.123,cyberstrikeai,,445 1032 1234 8080 9000 55555,,maltrail,yes
+172.234.39.123,cyberstrikeai,,445 1032 1234 8080 9000 55555,,maltrail|shodan,yes
 172.234.42.54,cyberstrikeai,,8080 8089,,maltrail|shodan,yes
 172.234.42.238,cyberstrikeai,,8080 8181 10000,,maltrail,no
 172.234.43.36,cyberstrikeai,,7654 8880 27017,,maltrail|shodan,yes
@@ -29246,19 +29256,19 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 172.234.130.69,cyberstrikeai,,4437 8444 10001,,maltrail,yes
 172.234.130.211,cyberstrikeai,,3790 4782 6931 7707 8041 8048 8080 8087 50050 55555,,maltrail,no
 172.234.151.170,cyberstrikeai,,6931 8080,,maltrail,no
-172.234.205.142,cyberstrikeai,,8080 10000,,maltrail|shodan,no
+172.234.205.142,cyberstrikeai,,8080 10000,,maltrail,no
 172.234.236.109,cyberstrikeai,,8080 9000,,maltrail,yes
 172.234.239.47,cyberstrikeai,,1245 3333 5552 8080,,maltrail|shodan,yes
 172.234.239.65,cyberstrikeai,,3210 3333 8080,,maltrail|shodan,yes
 172.234.239.162,cyberstrikeai,,1224 8000 8087,,maltrail|shodan,yes
-172.234.246.4,cyberstrikeai,,7654 8047 8080 8089,,maltrail,no
+172.234.246.4,cyberstrikeai,,7654 8047 8080 8089,,maltrail|shodan,no
 172.234.252.226,artex,8080,,maltrail,,no
 172.235.9.228,artex,8787,,maltrail|shodan,,no
 172.235.17.90,cyberstrikeai,,8080 10000,,maltrail|shodan,no
 172.235.17.108,cyberstrikeai,,2404 8080 9000,,maltrail,no
 172.235.17.116,cyberstrikeai,,445 1244 7000 8080 13000,,maltrail,yes
 172.235.49.116,artex,8787,,maltrail,,no
-172.235.53.67,cyberstrikeai,,85 5678 8080 14000 18789,,maltrail|shodan,no
+172.235.53.67,cyberstrikeai,,85 5678 8080 14000 18789,,maltrail,no
 172.235.62.97,artex,8181,,maltrail,,no
 172.235.166.45,cyberstrikeai,,8080 8880 13000 50050,,maltrail,no
 172.235.173.64,cyberstrikeai,,,,shodan,no
@@ -29282,7 +29292,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 172.236.212.211,cyberstrikeai,,8080 13000,,maltrail,yes
 172.236.225.104,artex,8787,,maltrail,,no
 172.236.251.170,artex,8787,,maltrail,,no
-172.237.41.51,cyberstrikeai,,8050 8080 55555,,maltrail|shodan,yes
+172.237.41.51,cyberstrikeai,,8050 8080 55555,,maltrail,yes
 172.237.54.58,cyberstrikeai,,57434,,maltrail,no
 172.237.60.127,artex,,,shodan,,no
 172.237.66.168,artex,443 8080,,maltrail|threatbook,,no
@@ -29345,7 +29355,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 172.245.138.45,artex,8080,,maltrail,,no
 172.245.138.230,artex,8080,,maltrail,,no
 172.245.145.130,artex,8080,,maltrail,,no
-172.245.146.148,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+172.245.146.148,artex,8787,,maltrail|threatbook|threatdefence,,no
 172.245.148.208,artex,8080,,maltrail,,no
 172.245.154.193,artex,8090,,maltrail,,no
 172.245.159.215,artex,8787,,maltrail,,no
@@ -29438,12 +29448,12 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 173.212.223.185,artex,8787,,maltrail|threatbook,,no
 173.212.233.86,artex,8787,,maltrail|shodan|threatdefence,,no
 173.230.132.59,cyberstrikeai,,8001 8080 8882,,maltrail,yes
-173.231.11.146,artex,,,shodan,,no
+173.231.11.146,artex,443,,shodan|threatbook,,no
 173.231.20.2,artex,,,shodan,,no
 173.231.20.4,artex,,,shodan,,no
 173.231.20.250,artex,8080,,maltrail,,no
 173.231.23.29,artex,8080,,maltrail,,no
-173.231.48.210,artex,,,shodan,,no
+173.231.48.210,artex,443,,shodan|threatbook,,no
 173.231.56.106,artex,8080,,maltrail,,no
 173.231.56.107,artex,8080,,maltrail,,no
 173.231.56.109,artex,8080,,maltrail,,no
@@ -29524,12 +29534,12 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 173.255.193.162,cyberstrikeai,,4443 7777 8080 14000,,maltrail,yes
 173.255.203.140,cyberstrikeai,,3232 4443 8080 11111,,maltrail,no
 173.255.203.153,cyberstrikeai,,1177 3232 8080 8899,,maltrail,no
-173.255.203.214,cyberstrikeai,,1245 7443 8080,,maltrail|shodan,no
+173.255.203.214,cyberstrikeai,,1245 7443 8080,,maltrail,no
 173.255.204.74,cyberstrikeai,,1883 2404 7173 8080 18789,,maltrail,no
 173.255.214.96,artex,8787,,maltrail,,no
 173.255.225.158,artex,8080,,maltrail,,no
 173.255.235.20,cyberstrikeai,,3333,,maltrail|shodan,no
-173.255.235.204,cyberstrikeai,,993 8080 9102,,maltrail|shodan,no
+173.255.235.204,cyberstrikeai,,993 8080 9102,,maltrail,no
 173.255.236.38,cyberstrikeai,,8080 8084,,maltrail,yes
 173.255.236.198,cyberstrikeai,,8001 8080 8088 15000,,maltrail,no
 173.255.236.226,cyberstrikeai,,7443 8080,,maltrail|shodan,yes
@@ -29656,7 +29666,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 176.53.158.32,artex,8787,,maltrail,,no
 176.58.96.45,cyberstrikeai,,8043 8080 8083 27017 33333,,maltrail|shodan,yes
 176.58.103.59,artex,,,shodan,,no
-176.58.105.12,cyberstrikeai,,,,shodan,no
 176.58.105.248,cyberstrikeai,,8888,,maltrail|shodan,yes
 176.58.115.197,cyberstrikeai,,4437 8000 8040 8080 44444,,maltrail,no
 176.58.126.184,cyberstrikeai,,11000,,maltrail,no
@@ -30025,7 +30034,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 178.83.203.133,artex,8787,,maltrail,,no
 178.83.203.175,artex,8787,,maltrail,,no
 178.83.203.194,artex,8787,,maltrail,,no
-178.83.203.197,artex,8888,,threatbook,,no
+178.83.203.197,artex,8888,,shodan|threatbook,,no
 178.83.203.219,artex,8011,,maltrail,,no
 178.92.205.182,artex,8787,,maltrail,,no
 178.94.14.96,artex,8080,,maltrail,,no
@@ -30205,7 +30214,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 180.76.97.137,artex,8787,,maltrail|shodan|threatbook,,no
 180.76.98.95,artex,8081 8082 8083,,maltrail,,no
 180.76.137.117,artex,8080,,maltrail,,no
-180.76.146.5,both,9000 28787,8080,maltrail|shodan|threatbook,maltrail|shodan,no
+180.76.146.5,both,9000 28787,8080,maltrail|shodan|threatbook,maltrail,no
 180.76.172.229,cyberstrikeai,,8080,,maltrail,no
 180.76.181.161,artex,8080,,maltrail,,no
 180.76.189.108,artex,8080,,maltrail,,no
@@ -30234,8 +30243,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 180.178.33.163,artex,8443,,maltrail|shodan|threatbook|threatdefence,,no
 180.178.33.164,artex,8443,,maltrail|shodan|threatbook|threatdefence,,no
 180.178.33.165,artex,8443,,maltrail|shodan|threatbook|threatdefence,,no
-180.178.33.166,artex,8443,,maltrail|threatbook,,no
-180.178.37.157,artex,,,shodan,,no
+180.178.33.166,artex,8443,,maltrail|shodan|threatbook,,no
 180.178.39.186,artex,,,shodan,,no
 180.178.39.187,artex,,,shodan,,no
 180.178.39.188,artex,,,shodan,,no
@@ -30304,17 +30312,16 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 182.16.41.204,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 182.16.41.205,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
 182.16.41.206,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
-182.16.54.117,artex,,,shodan,,no
 182.16.58.146,artex,8787 9000,,maltrail|shodan|threatbook,,no
 182.16.58.147,artex,8787 8788 9000,,maltrail|shodan|threatbook,,no
 182.16.58.148,artex,8787 8788 9000,,maltrail|shodan|threatbook,,no
 182.16.58.149,artex,8787 8788 9000,,maltrail|shodan|threatbook,,no
 182.16.58.150,artex,8787 8788 9000,,maltrail|shodan|threatbook,,no
-182.16.61.90,both,8787,8080,maltrail|threatbook|threatdefence,maltrail,no
-182.16.61.91,both,8787,8080,maltrail|threatbook|threatdefence,maltrail|shodan|threatdefence,no
+182.16.61.90,both,8787,8080,maltrail|threatbook|threatdefence,maltrail|shodan,no
+182.16.61.91,both,8787,8080,maltrail|threatbook|threatdefence,maltrail|threatdefence,no
 182.16.61.92,both,8787,8080,maltrail|threatdefence,maltrail,no
 182.16.61.93,both,8787,8080,maltrail|threatbook|threatdefence,maltrail|shodan|threatdefence,no
-182.16.61.94,both,8787,8080,maltrail|threatdefence,maltrail|shodan|threatdefence,no
+182.16.61.94,both,8787,8080,maltrail|threatdefence,maltrail|threatdefence,no
 182.16.62.2,cyberstrikeai,,8088,,maltrail,no
 182.16.62.130,artex,443 8787,,maltrail,,no
 182.16.68.154,artex,8787 9000,,maltrail|shodan|threatbook,,no
@@ -30504,7 +30511,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 185.72.146.97,cyberstrikeai,,8080 8083,,maltrail,no
 185.80.129.178,artex,8787,,maltrail|shodan,,no
 185.82.200.130,artex,8787,,maltrail,,no
-185.82.218.221,artex,8787,,maltrail|shodan|threatbook|threatdefence,,no
+185.82.218.221,artex,8787,,maltrail|threatbook|threatdefence,,no
 185.87.255.214,artex,80 443,,maltrail|threatdefence,,no
 185.92.189.149,artex,8787,,maltrail|shodan,,no
 185.92.189.150,artex,8787,,maltrail,,no
@@ -30549,6 +30556,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 185.130.104.182,artex,443,,maltrail,,no
 185.132.179.94,artex,,,shodan,,no
 185.132.179.96,artex,,,shodan,,no
+185.133.49.136,artex,,,shodan,,no
 185.133.49.145,artex,,,shodan,,no
 185.135.80.216,cyberstrikeai,,8080,,maltrail,no
 185.137.93.106,artex,,,shodan,,no
@@ -30665,7 +30673,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 185.202.103.23,both,80,,shodan|threatbook,shodan,no
 185.202.103.24,both,80 8787,,maltrail|shodan|threatbook,shodan,no
 185.202.103.25,both,8787,,maltrail|shodan,shodan,no
-185.202.103.26,artex,80 8787,,maltrail|shodan|threatbook,,no
+185.202.103.26,artex,80 8787,,maltrail|threatbook,,no
 185.202.103.28,both,80 8787,,maltrail|shodan|threatbook,shodan,no
 185.202.103.29,both,80 8787,,maltrail|shodan|threatbook,shodan,no
 185.202.103.30,both,80 8787,,maltrail|shodan|threatbook,shodan,no
@@ -31005,10 +31013,14 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 186.241.66.57,both,8787,8080,maltrail,maltrail,no
 186.241.66.68,artex,,,shodan,,no
 186.241.66.82,artex,8080,,maltrail,,no
-186.241.66.98,artex,80 443 8787,,maltrail|shodan|threatbook,,no
+186.241.66.98,artex,80 443 8787,,maltrail|threatbook,,no
 186.241.66.135,both,8787,8080,maltrail,maltrail,no
 186.241.66.148,artex,80,,shodan|threatbook,,no
+186.241.66.149,artex,80,,threatbook,,no
+186.241.66.151,artex,80,,threatbook,,no
 186.241.66.152,artex,,,shodan,,no
+186.241.66.154,artex,80,,threatbook,,no
+186.241.66.160,artex,80,,threatbook,,no
 186.241.66.242,both,8787,8888,maltrail,maltrail,no
 186.241.68.44,artex,8787,,maltrail,,no
 186.241.68.96,artex,,,shodan,,no
@@ -31315,6 +31327,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 186.241.84.95,cyberstrikeai,,8080 8084 8443,,maltrail,no
 186.241.84.96,artex,3000,,maltrail,,no
 186.241.84.195,artex,8080,,maltrail,,no
+186.241.87.135,artex,,,shodan,,no
 186.241.87.236,artex,8787,,maltrail,,no
 186.241.91.124,artex,8443,,maltrail,,no
 186.241.92.107,artex,8080,,maltrail,,no
@@ -31341,6 +31354,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 186.241.115.122,artex,,,shodan,,no
 186.241.115.128,artex,,,shodan,,no
 186.241.115.231,cyberstrikeai,,65501,,maltrail,no
+186.241.115.244,artex,,,shodan,,no
 186.241.116.14,artex,3000,,shodan|threatdefence,,no
 186.241.116.15,artex,,,shodan,,no
 186.241.116.94,artex,,,shodan,,no
@@ -31573,6 +31587,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 188.137.239.104,artex,,,shodan,,no
 188.137.251.83,artex,8787,,maltrail,,no
 188.138.38.14,artex,,,shodan,,no
+188.165.130.37,artex,,,shodan,,no
 188.166.55.186,artex,,,shodan,,no
 188.166.59.229,artex,8787,,maltrail,,no
 188.166.109.60,artex,8787,,maltrail|shodan|threatdefence,,no
@@ -31588,7 +31603,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 188.190.13.121,artex,8787,,maltrail|shodan,,no
 188.190.17.235,artex,,,shodan,,no
 188.191.96.7,artex,8787,,maltrail,,no
-188.191.96.29,artex,,,shodan,,no
 188.214.36.11,artex,8787,,maltrail,,no
 188.214.129.32,artex,8787,,maltrail,,no
 188.214.129.64,artex,8787,,maltrail,,no
@@ -31611,6 +31625,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 189.1.244.71,artex,8081,,maltrail,,no
 189.13.163.13,artex,8080,,maltrail,,no
 189.13.216.36,artex,,,shodan,,no
+189.13.216.66,artex,80,,threatbook,,no
+189.13.216.73,artex,80,,threatbook,,no
 189.13.217.8,artex,8787,,maltrail,,no
 189.13.217.39,artex,8080 8787,,maltrail|threatbook,,no
 189.13.217.54,artex,8787 8848,,maltrail|shodan,,no
@@ -31893,6 +31909,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 191.124.173.21,artex,8443 8787,,maltrail|threatbook,,no
 191.124.203.160,artex,8787,,maltrail|threatbook,,no
 191.124.203.223,artex,8787,,maltrail,,no
+191.124.210.29,artex,80,,threatbook,,no
 191.124.216.87,artex,8080,,maltrail,,no
 191.124.228.114,artex,,,shodan,,no
 191.124.232.164,artex,8080,,maltrail,,no
@@ -31946,7 +31963,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 191.217.233.33,artex,8787,,maltrail,,no
 191.217.233.115,artex,8787,,maltrail,,no
 191.217.233.206,artex,,,shodan,,no
-191.218.224.71,both,8787,8080,maltrail|shodan|threatbook,maltrail,no
+191.218.224.71,both,8787,8080,maltrail|shodan|threatbook,maltrail|shodan,no
 191.222.39.132,artex,,,shodan,,no
 191.222.212.226,artex,8080,,maltrail,,no
 191.223.33.24,artex,8787,,maltrail,,no
@@ -32066,6 +32083,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 192.9.250.138,artex,8080,,maltrail,,no
 192.18.128.82,artex,8086,,maltrail,,no
 192.18.143.53,artex,8080,,maltrail,,no
+192.25.102.21,artex,,,shodan,,no
 192.25.102.79,artex,8787,,maltrail,,no
 192.25.102.209,artex,8787,,maltrail|threatbook,,no
 192.25.102.225,artex,80,,shodan|threatbook,,no
@@ -32078,7 +32096,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 192.34.102.41,artex,80 8787,,maltrail|threatbook,,no
 192.35.206.119,artex,8787,,threatdefence,,no
 192.46.213.83,artex,,,shodan,,no
-192.53.123.90,cyberstrikeai,,1245 8089,,maltrail|shodan,no
+192.53.123.90,cyberstrikeai,,1245 8089,,maltrail,no
+192.68.179.86,artex,,,shodan,,no
 192.69.94.249,artex,8080,,maltrail,,no
 192.69.95.158,artex,8080,,maltrail,,no
 192.69.199.178,artex,8080,,maltrail,,no
@@ -32224,8 +32243,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 192.163.172.108,artex,,,shodan,,no
 192.163.172.109,artex,8787,,shodan|threatdefence,,no
 192.163.172.112,artex,8787,,shodan|threatdefence,,no
-192.163.172.115,artex,8787 8789 8797,,maltrail|shodan|threatdefence,,no
-192.163.172.145,artex,8787 8789 8797,,maltrail|shodan|threatdefence,,no
+192.163.172.115,artex,8787 8789 8797,,maltrail|threatdefence,,no
+192.163.172.145,artex,8787 8789 8797,,maltrail|threatdefence,,no
 192.186.59.70,artex,9443,,maltrail,,no
 192.186.59.71,artex,9443,,maltrail,,no
 192.186.59.72,artex,9443,,maltrail,,no
@@ -32243,6 +32262,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 192.187.118.182,cyberstrikeai,,9347,,maltrail,no
 192.197.113.60,artex,,,shodan,,no
 192.197.113.61,artex,443,,threatbook,,no
+192.197.113.62,artex,80,,threatbook,,no
 192.197.113.63,artex,443,,threatbook,,no
 192.204.32.146,artex,8080,,maltrail,,no
 192.204.35.61,artex,8080,,maltrail,,no
@@ -32732,7 +32752,6 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 193.70.43.15,artex,8787,,maltrail|shodan,,no
 193.70.46.109,artex,8082,,maltrail,,no
 193.70.75.136,artex,80 8787,,maltrail|shodan|threatbook|threatdefence,,no
-193.84.3.33,artex,,,shodan,,no
 193.108.56.58,artex,8787,,maltrail|shodan|threatdefence,,no
 193.111.31.39,artex,3000,,maltrail,,no
 193.111.31.105,artex,8080,,maltrail,,no
@@ -32771,6 +32790,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 193.134.211.188,cyberstrikeai,,8080,,maltrail,no
 193.134.211.226,artex,8787,,maltrail,,no
 193.143.1.123,artex,8787,,maltrail,,no
+193.148.57.59,artex,,,shodan,,no
 193.149.129.43,artex,8787,,maltrail,,no
 193.149.176.115,artex,8787,,maltrail|threatbook,,no
 193.149.185.115,artex,8787,,maltrail,,no
@@ -32798,7 +32818,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 194.11.226.186,artex,8787,,maltrail|shodan,,no
 194.14.217.65,artex,80,,threatdefence,,no
 194.15.38.119,artex,8080,,maltrail,,no
-194.15.38.249,artex,8787,,maltrail|shodan|threatdefence,,no
+194.15.38.249,artex,8787,,maltrail|threatdefence,,no
 194.26.229.243,artex,80 8787,,maltrail|threatbook,,no
 194.29.187.22,artex,8080,,maltrail,,no
 194.31.140.17,artex,8080,,maltrail,,no
@@ -32995,7 +33015,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 194.180.48.253,artex,8787 9797,,maltrail,,no
 194.180.49.26,artex,8789,,maltrail|shodan,,no
 194.195.123.248,artex,8787,,maltrail,,no
-194.195.214.47,cyberstrikeai,,7000,,maltrail|shodan,yes
+194.195.214.47,cyberstrikeai,,7000,,maltrail,yes
 194.213.18.247,artex,8787,,maltrail|threatbook,,no
 194.233.80.13,artex,80 443 2083 8443 8787,,threatdefence,,no
 194.233.80.33,artex,8787,,maltrail|threatdefence,,no
@@ -33032,7 +33052,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 195.72.189.210,artex,80,,threatbook,,no
 195.72.190.12,artex,,,shodan,,no
 195.72.190.19,artex,,,shodan,,no
+195.72.190.58,artex,,,shodan,,no
 195.72.190.60,artex,,,shodan,,no
+195.72.190.101,artex,80 443,,threatbook,,no
 195.72.191.40,artex,80 8787,,maltrail|threatbook|threatdefence,,no
 195.72.191.110,artex,80 8787,,maltrail|shodan|threatbook|threatdefence,,no
 195.72.191.187,artex,8080,,maltrail,,no
@@ -33237,6 +33259,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 198.44.177.151,artex,8789,,maltrail,,no
 198.44.177.173,artex,,,shodan,,no
 198.44.177.180,cyberstrikeai,,8080,,maltrail,no
+198.44.177.182,artex,,,shodan,,no
 198.44.179.42,artex,443,,maltrail,,no
 198.44.179.90,cyberstrikeai,,443,,threatdefence,no
 198.44.179.145,artex,8787,,maltrail,,no
@@ -33361,7 +33384,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 199.7.140.198,artex,8080,,maltrail,,no
 199.7.140.230,artex,8081,,maltrail,,no
 199.7.140.243,artex,8080,,maltrail,,no
-199.10.64.235,artex,,,shodan,,no
+199.10.64.235,artex,80,,shodan|threatbook,,no
 199.19.104.216,artex,8443,,maltrail,,no
 199.19.106.42,artex,8080,,maltrail,,no
 199.19.110.45,artex,8080,,maltrail,,no
@@ -33678,6 +33701,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 201.18.211.39,artex,8787,,maltrail,,no
 201.18.212.60,artex,8787,,maltrail,,no
 201.58.153.45,artex,,,shodan,,no
+201.78.142.30,artex,,,shodan,,no
 201.79.3.160,artex,8787,,maltrail,,no
 201.79.98.125,cyberstrikeai,,8080,,maltrail|shodan|threatdefence,no
 201.79.110.30,artex,8787,,maltrail,,no
@@ -33689,7 +33713,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 202.60.229.211,artex,,,shodan,,no
 202.60.232.22,artex,80,,threatdefence,,no
 202.61.72.178,artex,8787,,maltrail,,no
-202.61.73.23,artex,,,shodan,,no
+202.61.73.23,artex,80,,shodan|threatbook,,no
 202.61.73.92,artex,,,shodan,,no
 202.61.73.246,artex,3000,,maltrail,,no
 202.61.74.152,artex,8787,,maltrail,,no
@@ -33728,6 +33752,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 202.61.151.20,artex,8787,,maltrail|shodan,,no
 202.61.157.60,artex,8787,,maltrail,,no
 202.61.157.78,cyberstrikeai,,8080,,maltrail,no
+202.61.157.139,artex,,,shodan,,no
 202.61.157.145,artex,,,shodan,,no
 202.61.160.141,artex,443,,shodan|threatdefence,,no
 202.61.160.143,artex,443,,shodan|threatdefence,,no
@@ -33890,7 +33915,9 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 203.160.52.143,artex,,,shodan,,no
 203.160.52.157,artex,,,shodan,,no
 203.160.52.166,cyberstrikeai,,8443,,maltrail,no
+203.160.52.171,artex,,,shodan,,no
 203.160.52.197,artex,,,shodan,,no
+203.160.52.200,cyberstrikeai,,,,shodan,no
 203.160.52.211,cyberstrikeai,,8080,,maltrail,no
 203.160.52.214,artex,8787,,shodan|threatbook,,no
 203.160.52.218,cyberstrikeai,,8080,,maltrail|threatdefence,no
@@ -33995,8 +34022,8 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 204.77.130.116,artex,8787,,maltrail,,no
 204.77.130.118,artex,8787,,maltrail,,no
 204.77.130.119,artex,8787,,maltrail,,no
-204.77.130.169,artex,,,shodan,,no
-204.77.130.248,artex,,,shodan,,no
+204.77.130.169,artex,80,,shodan|threatbook,,no
+204.77.130.248,artex,443,,shodan|threatbook,,no
 204.115.202.25,artex,,,shodan,,no
 204.136.11.149,both,8787,8080,maltrail,maltrail,no
 204.138.145.74,artex,8080,,maltrail,,no
@@ -34032,7 +34059,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 204.194.49.224,artex,8787,,maltrail,,no
 204.194.49.246,artex,8787,,maltrail,,no
 204.194.50.37,artex,443,,threatdefence,,no
-204.194.50.61,cyberstrikeai,,8080 8848,,maltrail|shodan|threatdefence,no
+204.194.50.61,cyberstrikeai,,8080 8848,,maltrail|threatdefence,no
 204.194.50.133,artex,25871,,maltrail,,no
 204.194.50.136,both,80 8787,8080,maltrail|threatbook|threatdefence,maltrail,no
 204.194.50.158,cyberstrikeai,,8080,,maltrail,no
@@ -34043,6 +34070,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 204.194.51.64,cyberstrikeai,,8080 8081,,maltrail|shodan|threatdefence,no
 204.194.51.163,cyberstrikeai,,8080,,maltrail,no
 204.194.51.187,artex,80 443 8787,,maltrail|threatbook|threatdefence,,no
+204.194.51.200,artex,,,shodan,,no
 204.194.52.49,artex,8787,,maltrail,,no
 204.194.53.9,artex,80,,threatdefence,,no
 204.194.53.35,cyberstrikeai,,9090,,maltrail,no
@@ -34110,6 +34138,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 206.119.72.178,cyberstrikeai,,8080,,maltrail,no
 206.119.72.179,cyberstrikeai,,8080,,maltrail|shodan,no
 206.119.72.252,cyberstrikeai,,,,shodan,no
+206.119.72.254,cyberstrikeai,,,,shodan,no
 206.119.74.182,cyberstrikeai,,,,shodan,no
 206.119.104.182,artex,,,shodan,,no
 206.119.105.5,cyberstrikeai,,,,shodan,no
@@ -34173,7 +34202,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 206.119.172.161,cyberstrikeai,,443 8080,,maltrail|threatdefence,no
 206.119.173.35,artex,8080,,maltrail,,no
 206.119.173.47,cyberstrikeai,,8080,,maltrail,no
-206.119.178.109,both,8787,8080 18080,threatdefence,maltrail|shodan,no
+206.119.178.109,both,8787,8080 18080,threatdefence,maltrail,no
 206.119.180.146,artex,8787,,maltrail,,no
 206.119.182.43,artex,8080,,maltrail,,no
 206.119.182.125,artex,8080,,maltrail,,no
@@ -34197,10 +34226,12 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 206.187.198.89,artex,8787,,maltrail|shodan|threatbook,,no
 206.187.198.98,artex,8787,,maltrail|threatbook,,no
 206.187.199.12,artex,8090,,maltrail,,no
-206.187.200.87,artex,8787,,maltrail,,no
-206.187.200.242,artex,8787,,maltrail,,no
-206.187.200.244,artex,8787,,maltrail,,no
-206.187.201.19,artex,80 8787,,maltrail|threatbook,,no
+206.187.199.173,artex,,,shodan,,no
+206.187.200.87,artex,8787,,maltrail|shodan,,no
+206.187.200.242,artex,8787,,maltrail|shodan,,no
+206.187.200.244,artex,8787,,maltrail|shodan,,no
+206.187.201.19,artex,80 8787,,maltrail|shodan|threatbook,,no
+206.187.201.73,artex,,,shodan,,no
 206.187.201.97,artex,8848,,maltrail,,no
 206.187.203.58,artex,443,,threatdefence,,no
 206.187.204.22,artex,8787,,maltrail,,no
@@ -34436,7 +34467,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 208.87.207.214,cyberstrikeai,,8080,,maltrail,no
 208.87.240.229,artex,8080,,maltrail,,no
 208.92.93.68,both,8787,8080,threatdefence,maltrail,no
-208.92.93.69,both,8787,,maltrail|threatbook|threatdefence,shodan,no
+208.92.93.69,artex,8787,,maltrail|threatbook|threatdefence,,no
 208.98.46.242,artex,8080,,maltrail,,no
 208.98.46.243,artex,8080,,maltrail,,no
 208.98.46.245,artex,8080,,maltrail,,no
@@ -35229,7 +35260,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 216.195.192.253,artex,8080,,maltrail,,no
 216.195.192.254,artex,8080,,maltrail,,no
 216.195.204.234,artex,8787,,maltrail,,no
-216.195.210.38,artex,80 443 8787,,maltrail|shodan|threatbook,,no
+216.195.210.38,artex,80 443 8787,,maltrail|threatbook,,no
 216.195.210.170,artex,8080,,maltrail,,no
 216.195.210.191,artex,8787,,maltrail,,no
 216.195.211.108,artex,8080,,maltrail,,no
@@ -35251,6 +35282,7 @@ ip,framework,artex_ports,cyberstrikeai_ports,artex_sources,cyberstrikeai_sources
 216.238.54.72,artex,8080,,maltrail,,no
 216.238.54.183,artex,8086,,maltrail,,no
 216.238.104.129,artex,8787,,maltrail,,no
+216.244.77.98,artex,80,,shodan|threatbook,,no
 216.245.140.231,artex,80 8787,,maltrail|threatbook,,no
 216.245.184.209,artex,8787,,maltrail|threatdefence,,no
 216.245.202.221,artex,8787,,maltrail,,no

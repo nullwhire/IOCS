@@ -587,7 +587,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 189.24.67.11,maltrail,8787,maltrail,5933,low,no,no,2026-12-29,2026-12-29,22 80 443,pqc,2026-12-30
 189.105.68.190,maltrail|threatbook|threatdefence,80 443,maltrail,9443,medium,no,no,2026-12-29,2026-12-29,,,2026-12-30
 191.124.5.20,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-30
-191.218.224.71,maltrail|shodan|threatbook,8787,maltrail,8080,medium,yes,no,2026-12-29,2026-12-29,8080 8787,ai aof,2026-12-30
+191.218.224.71,maltrail|shodan|threatbook,8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,8080 8787,ai aof,2026-12-30
 191.223.44.85,maltrail,9000,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-30
 192.129.145.15,maltrail,8787,maltrail|threatdefence,8080,medium,no,no,2026-12-29,2026-12-29,22,pqc,2026-12-30
 192.161.167.18,maltrail,47878,maltrail,8080,low,no,no,2026-12-29,2026-12-29,8080 8443,ai pqc self-signed,2026-12-30
