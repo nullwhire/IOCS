@@ -54,7 +54,6 @@
 09012026.xyz
 093y4u4h.duckdns.org
 096432.xyz
-0ai.qzz.io
 0aukbz.duckdns.org
 0egaeshop.xyz
 0egaestore.xyz
@@ -409,7 +408,6 @@
 17fr3.top
 18-136-248-84.sslip.io
 18-139-64-100.nip.io
-18-183-186-3.sslip.io
 18.141.240.19.sslip.io
 18.junxingbio.cn
 18003.9143.cc
@@ -479,7 +477,6 @@
 198-23-174-161.sslip.io
 198-46-177-82.sslip.io
 198-46-188-153.sslip.io
-198.200.42.102.sslip.io
 19851117.xyz
 19890205.uk
 19890604.best
@@ -527,13 +524,11 @@
 20.89.225.121.sslip.io
 20.ip-158-69-220.net
 2001hgq.cc.cd
-20020126.xyz
 20020610.xyz
 2002521.xyz
 20031116.xyz
 20040722.xyz
 20050428.xyz
-2005315.xyz
 201110.xyz
 20130515.xyz
 20141119.xyz
@@ -1203,7 +1198,6 @@
 47jsy.com
 48.103.230.23.sslip.io
 48000000.xyz
-485494.xyz
 489.7-com.cn
 49-51-49-31.sslip.io
 493034402.xyz
@@ -1820,7 +1814,6 @@
 a-18cf160f0f1c.45-61-172-190.sslip.io
 a-chu.uk
 a.066223.xyz
-a.0ai.qzz.io
 a.187711.xyz
 a.19671966.xyz
 a.2339999.xyz
@@ -1829,7 +1822,6 @@ a.36ccc.cc
 a.47.243.48.71.nip.io
 a.93djs.com
 a.99cy.edu.kg
-a.aifree.qzz.io
 a.aihaoa.top
 a.amdjez.com
 a.aw766.eu.org
@@ -1909,7 +1901,6 @@ aa.912815.xyz
 aa.ellalab.top
 aa.jiqinet.cn
 aa.uqo.io
-aa.yytt.eu.cc
 aa1.xoypps.com
 aa2.xoypps.com
 aa2026.top
@@ -2065,7 +2056,6 @@ adminapi.tegra24.ru
 adminc2.clickepro.com
 adminer.anggwpus.com
 adminer.srv-vh.zakazkovylist.cz
-admission.rnarlnmu.ac.in
 adoai.me
 adtabuobvv.duckdns.org
 advancedsolver.com
@@ -2993,7 +2983,6 @@ aifandai.shop
 aiferry.fun
 aiflyaway.tech
 aifox.dev
-aifree.qzz.io
 aify.asia
 aig.flowtech.credit
 aig.oo.sb
@@ -3217,7 +3206,6 @@ amcpzz.com
 amdjez.com
 amdtokens.cc
 amenofisch.dev
-america2gemini.bingchuanchaoyou.bbroot.com
 amiao.uk
 aming.me
 ammy.dpdns.org
@@ -5188,7 +5176,6 @@ apigw.hoanggiaai.codes
 apigzt.xyz
 apihezi.top
 apihgfk.zhaisir.com
-apihive.cn
 apihk.yunacelisse.space
 apihub.club
 apihub.totru.cn
@@ -5711,7 +5698,6 @@ artex.funuon.online
 artex.fuxinggz.xyz
 artex.gdocea.xyz
 artex.genflow.id
-artex.ginernet.com
 artex.givati.xyz
 artex.glcheng.fun
 artex.gmiqbal.my.id
@@ -5942,7 +5928,6 @@ artex.softlabs-dev.cloud
 artex.softwaresekolah.io
 artex.solcomusic.online
 artex.soldoutafrica.com
-artex.solopress.com
 artex.spidmax.win
 artex.srv1102669.hstgr.cloud
 artex.srv1510058.hstgr.cloud
@@ -6226,7 +6211,6 @@ autodiscover.tidalrelay.com
 autoregtool.xyz
 autoteam.aiapi-sssy.cloud
 auuuuuua.top
-auv615t6qn8doeacryiby5vn.neuroroute.codebasics.io
 auvvip.xyz
 avanctus.com
 avi3.cn
@@ -6344,7 +6328,6 @@ baohm.online
 baon-telegram.com.cn
 baota.vs-u.com
 bapi-frontend.pages.dev
-bapi.apijian.com
 bapi.pro
 barcode.glan.ch
 barleywild.com
@@ -6448,7 +6431,6 @@ binance.wecode7.com
 binarytranslator.pro
 bincl.top
 bing-coud.shop
-bingchuanchaoyou.bbroot.com
 bingdao-pay.duckdns.org
 bingerai.uk
 bingoran.xyz
@@ -6984,7 +6966,6 @@ chen-telegram.com.cn
 chen259.top
 chen9377.sbs
 chen9377.top
-chenbang.rivien.uk
 chenbin.life
 chencool.cn
 chengfan.group
@@ -8100,7 +8081,6 @@ dripgrows.com
 drive.yukifuhane.cn.eu.org
 driveai.top
 drmcai.com
-droggo.engineer
 droneport.store
 ds1995d.asia
 dsbox.co
@@ -8682,7 +8662,6 @@ fyzure.fyi
 fzl.skyqiqi.top
 g.chat.airoe.cn
 g.iagi.cc.cd
-g.pienv.com
 g.sixx.kdns.fr
 g.stzo.cn
 g.td
@@ -8699,9 +8678,7 @@ g19gw.fuckcc.icu
 g1gw.fuckcc.icu
 g20gw.fuckcc.icu
 g20s.fkaug.me
-g2a.rockchin.top
 g2v8p4.58986368.xyz
-g3.sj4.485494.xyz
 g3gw.fuckcc.icu
 g49wsdi.duckdns.org
 g4gw.fuckcc.icu
@@ -8776,7 +8753,6 @@ gc.stzo.cn
 gc.unono.cc
 gccxy.com
 gcfzqjiyrz.duckdns.org
-gcming.com
 gd.yiyuanjc.top
 gddeyu.com.cn
 gdevworker.online
@@ -8792,27 +8768,15 @@ geezart.com
 gem1n1.vip
 gemgpt.aitester.uk
 gemiapi.com
-gemini.198.200.42.102.sslip.io
 gemini.ai.epoch0.org
 gemini.ayske.cn
 gemini.chiy.net
-gemini.droggo.engineer
 gemini.hjerp.store
 gemini.kuro222.cloud
 gemini.linghui.help
 gemini.livencreate.com
-gemini.makur.top
-gemini.meidayaapi.com
 gemini.xhhbapi.space
-gemini.xwteam.host
-gemini.yixhh.cn
 gemini1.siphot.shop
-gemini2api.20020126.xyz
-gemini2api.2005315.xyz
-gemini2api.jietongit.com
-gemini2api.node.np-platform.com
-gemini2api.vesamontis.com
-gemini2api.xbarai.com
 genflow.id
 geng-telegram.com.cn
 geng.us.ci
@@ -8837,7 +8801,6 @@ gettozero.top
 gettriagelayer.com
 getveltrixa.com
 gfast.shop
-gfm.gcming.com
 gfo5tf.duckdns.org
 gg-bond.xyz
 ggbox.top
@@ -8861,7 +8824,6 @@ ghost.artku.my.id
 ghost02.com
 giao.hellokugou.cloudns.org
 gift-api.xyz
-ginernet.com
 gipvslkvjy.duckdns.org
 git.closeai.studio
 git.hhapi.cc
@@ -8899,7 +8861,6 @@ globalpedlar.com
 globalrouter.shop
 gloomyfish.com
 gm.12sign.vip
-gm.apihive.cn
 gm.jiezhui.top
 gmapi.cfd
 gmhc.gongju.pw
@@ -9779,7 +9740,6 @@ jankin2018.dpdns.org
 januszhu.cn
 japan.bingchuanchaoyou.bbroot.com
 japan.bookreviews.ink
-japan2gemini.bingchuanchaoyou.bbroot.com
 japanestocks.buzz
 jarfield0805.bm1.xiaokld.com
 jasgy520.de5.net
@@ -9848,7 +9808,6 @@ jiaxin.by0406fz.top
 jiaxindeng.xyz
 jiechic.org
 jienigui.doufu.dpdns.org
-jietongit.com
 jiexue.top
 jifeng.sugaer.dpdns.org
 jifenguk02.gaochen1.top
@@ -10383,7 +10342,6 @@ ldonil.stopcoding.uk
 ldz.starbits.ltd
 le-yo.com
 learnboom.top
-learncompass.top
 lectra.perawatku.app
 ledge.best
 leef.work
@@ -10963,7 +10921,6 @@ makeblueprint.top
 makercalc.com.br
 maki.tail1df0b7.ts.net
 makisekristin.dpdns.org
-makur.top
 malgrim.cyou
 maligo.top
 mall.kjffp.com
@@ -11075,7 +11032,6 @@ megas.yuanysd.com
 megayahyah.fun
 meghnad.online
 megumisoft.top
-meidayaapi.com
 meili.majalahpdf.my.id
 meinvx.com
 meishayongai.com
@@ -11664,7 +11620,6 @@ node.606162.xyz
 node.aiqwert.com
 node.findtutor.pp.ua
 node.honghua.me
-node.np-platform.com
 node.ozilpanel.ozilganteng.my.id
 node.ozilseever7.ozilganteng.my.id
 node.re
@@ -11728,7 +11683,6 @@ novi.yongdh.top
 novirove.store
 nowayzzz1.dpdns.org
 nox061211.space
-np-platform.com
 npcih.com
 npcsmc.com
 npm.668899.space
@@ -12397,7 +12351,6 @@ pool.ddyun.cloud
 pool.fuckapi.cloud
 pool.modelboxs.com
 pool.nexai.codes
-pool.relayapi.app
 pool.requmi.com
 pool.tokengame.net
 pool.tokenroute.cc.cd
@@ -12774,7 +12727,6 @@ relay.utimi.com
 relay.viyeuxa.us
 relay.zhaoer.vip
 relay.zxtcode.com
-relayapi.app
 relaymint.online
 relaypilotlab.com
 relayport17.asia
@@ -12856,7 +12808,6 @@ robota.co.id
 robotudy.dpdns.org
 rock.de5nett.de5.net
 rockaiva.com
-rockchin.top
 rocket.wlhg2k.com
 rockvps1k.cc.cd
 rocky007.de5.net
@@ -13500,7 +13451,6 @@ siyouai.org
 siyu-ai.top
 siyuan52.millie-bangs.cn
 sj.api2.yb2app.top
-sj4.485494.xyz
 sjapi.net
 sjc-sub.dsochic.uk
 sjcsjccc.top
@@ -13621,7 +13571,6 @@ sole.hyperv.cc
 solinker.com
 solivilo.com
 soloclew.cn
-solopress.com
 solowalk.top
 soltuai.com
 somedays.life
@@ -17206,7 +17155,6 @@ v2202104146166150122.powersrv.de
 v2ray.hundun.ink
 v3.161886.xyz
 v4.codesome.cn
-v5.yixhh.cn
 v788nsq.duckdns.org
 v7nqx.pages.dev
 v9mzbn.duckdns.org
@@ -17248,7 +17196,6 @@ vervejersey.com
 vervesupply-customapro.cfd
 verydeepai.kdns.fr
 veryfew.xyz
-vesamontis.com
 veyrix-ai.com
 vfilm.simjob.net
 vfmoney.net
@@ -17641,7 +17588,6 @@ wlstart.com
 wm.plentyy.top
 wmcloud.bbroot.com
 wmineming.com
-wmm1.zeabur.app
 wmm357.lol
 wnhp-api.3q.hair
 wnwfla.7-com.cn
@@ -17834,7 +17780,6 @@ xaut.services
 xavierhubs.com
 xavierxia.cloud
 xazz.top
-xbarai.com
 xbbin.pro
 xbuff.site
 xbzz.cloud
@@ -18126,7 +18071,6 @@ xw18.asia
 xwfhpjztpw.duckdns.org
 xwledu.cn
 xwlx.eu.org
-xwteam.host
 xx.1deep.de5.net
 xx.clickepro.com
 xxarcueid.top
@@ -18269,7 +18213,6 @@ yiqihezu.com
 yiring.com
 yiwanpi.art
 yiweike.com.cn
-yixhh.cn
 yixin.ai
 yiyi999.top
 yiyo.one
@@ -18449,7 +18392,6 @@ yyluluyy.com
 yyslsy.cn
 yyspsc.com
 yyt.s-flag.com
-yytt.eu.cc
 yyvps.duckdns.org
 yyxhspeed.xyz
 yyy.a22g.cc

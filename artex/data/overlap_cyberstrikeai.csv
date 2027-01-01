@@ -143,6 +143,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 78.157.221.227,maltrail,8787,maltrail,51872,low,no,no,2026-12-29,2026-12-29,22 443,pqc,2026-12-29
 81.70.164.167,maltrail|shodan|threatbook|threatdefence,8443 8787 9443,maltrail|shodan|threatdefence,8080,high,yes,no,2026-12-29,2026-12-29,22 25 80 4002 8080 8443 8888 9100 9443 18081 18086 18096 18101 18105 18107 18108 18111 18113 18181 18182 18443,ai aof cloud eol-product open-dir pqc self-signed starttls,2026-12-29
 82.29.53.243,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,80 5000 5001,eol-product,2026-12-29
+82.115.18.199,shodan,,maltrail|shodan,8080,medium,unknown,no,2027-01-01,2027-01-01,80 631,,2027-01-01
 82.156.18.189,maltrail|threatbook|threatdefence,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 443,cloud eol-product pqc,2026-12-29
 82.156.154.10,maltrail|threatdefence,8787,maltrail|threatdefence,8080,high,yes,no,2026-12-29,2026-12-29,22 80 443 8080 8787 9002,cloud,2026-12-29
 82.156.236.187,maltrail|shodan|threatbook|threatdefence,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 5000 6379 8443 8800 9090 18789,ai cloud pqc,2026-12-29
@@ -226,7 +227,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 91.224.92.152,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22,,2026-12-29
 91.224.92.154,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,22 80,,2026-12-29
 91.224.92.155,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22 443 8443,pqc,2026-12-29
-91.224.92.156,maltrail|threatbook,80 443 8787,maltrail|shodan,8888,high,no,no,2026-12-29,2026-12-29,80 443 3389 8787,ai aof eol-product,2026-12-29
+91.224.92.156,maltrail|shodan|threatbook,80 443 8787,maltrail|shodan,8888,high,no,no,2026-12-29,2026-12-29,80 443 3389 8787,ai aof eol-product,2026-12-29
 91.224.92.157,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22,,2026-12-29
 91.224.92.158,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
 91.224.92.159,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
@@ -335,7 +336,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 103.118.244.142,shodan,,shodan,,low,unknown,no,2026-12-29,2026-12-29,8080 8787,ai aof,2026-12-29
 103.118.247.231,maltrail,8787,shodan,,low,unknown,no,2026-12-29,2026-12-29,8080,,2026-12-29
 103.124.106.141,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22 2053,pqc,2026-12-29
-103.143.81.207,maltrail|shodan,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,631 8787,ai aof,2026-12-29
+103.143.81.207,maltrail|shodan|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,631 8787,ai aof,2026-12-29
 103.146.230.66,maltrail|threatbook,8787 8902,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 443 500 992 1194 1701 4500 5555,pqc vpn,2026-12-29
 103.163.47.128,maltrail,8787,maltrail|threatdefence,8080 8081,medium,no,no,2026-12-29,2026-12-29,22 6379 10250,devops pqc,2026-12-29
 103.185.249.199,maltrail,8787,maltrail,8080,low,yes,no,2026-12-29,2026-12-29,80 443 8080 8787 9100,eol-product self-signed,2026-12-29
@@ -350,6 +351,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 103.233.255.116,shodan,,maltrail|shodan,8080,medium,unknown,no,2026-12-29,2026-12-29,8080 8787,ai aof,2026-12-29
 103.233.255.206,shodan,,maltrail|shodan,8080,medium,unknown,no,2026-12-29,2026-12-29,8080 8787,ai aof,2026-12-29
 103.236.97.123,maltrail,8787,maltrail,18080,low,no,no,2026-12-29,2026-12-29,22 500 4500 8787 8788,pqc vpn,2026-12-29
+103.237.92.233,shodan,,maltrail|shodan,8080,medium,unknown,no,2027-01-01,2027-01-01,22 80 888,,2027-01-01
 104.207.65.196,maltrail,8787,maltrail,8899,low,no,no,2026-12-29,2026-12-29,80 443,,2026-12-29
 104.233.154.144,maltrail,8787,maltrail,56788,low,no,no,2026-12-29,2026-12-29,8080,,2026-12-29
 104.248.89.83,maltrail|shodan|threatbook,443 8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,22 81 88 443 1080 8000 8080 8317 8787,ai aof cloud mptcp open-dir pqc self-signed,2026-12-29
@@ -389,7 +391,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 111.231.19.95,maltrail|shodan|threatbook|threatdefence,8787,maltrail|threatdefence,443,high,no,no,2026-12-29,2026-12-29,22 80 1099 6379 8083 8787 8899 18081 27017 50050,ai database eol-product,2026-12-29
 113.20.0.225,maltrail|shodan|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 8787,ai aof pqc,2026-12-29
 113.44.7.112,maltrail|threatbook,8787,maltrail,8087,medium,no,no,2026-12-29,2026-12-29,80 5010 8000 8181,open-dir,2026-12-29
-114.66.23.31,maltrail|shodan|threatbook|threatdefence,8787,maltrail|shodan|threatdefence,8080,high,yes,no,2026-12-29,2026-12-29,22 111 3389 8000 8080 8787 8899 9090,ai aof self-signed,2026-12-29
+114.66.23.31,maltrail|shodan|threatbook|threatdefence,8080 8787,maltrail|shodan|threatdefence,8080,high,yes,no,2026-12-29,2026-12-29,22 111 3389 8000 8080 8787 8899 9090,ai aof self-signed,2026-12-29
 115.159.62.89,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-29
 115.159.72.181,maltrail|shodan|threatbook,8787,maltrail,8080,medium,yes,no,2026-12-29,2026-12-29,22 8080 8787,ai aof cloud pqc self-signed,2026-12-29
 115.191.40.71,maltrail|shodan|threatbook|threatdefence,8787 18443,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 8787 18443,ai aof pqc,2026-12-29
@@ -409,6 +411,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 118.107.47.11,maltrail|shodan,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 3000 5901 8090 8787 8888,ai aof pqc,2026-12-30
 118.107.47.13,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22 80 443,pqc,2026-12-30
 118.107.47.17,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,22 80 443 888,pqc,2026-12-30
+118.178.184.175,threatbook,8090,maltrail,18443,low,no,no,2027-01-01,2027-01-01,22 80 1080 1883 8888,,2027-01-01
 118.195.142.234,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-30
 118.195.177.22,maltrail,8080,shodan,,low,unknown,no,2026-12-29,2026-12-29,21 22 3389 4500 7001 8005 8009 8011 8020 8029 8039 8081,ai aof pqc self-signed starttls vpn,2026-12-30
 119.45.105.71,maltrail|threatdefence,8787,maltrail,18080,medium,no,no,2026-12-29,2026-12-29,22,pqc,2026-12-30
@@ -420,7 +423,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 121.43.122.132,maltrail|shodan|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,,,2026-12-30
 121.229.202.119,threatbook,9006,maltrail,8080,low,no,no,2026-12-29,2026-12-29,80 443 8080 8083 8084 8086 8520 9008 9009 9090 10001 10003 10004 10005 10006 10008 10093 18081,,2026-12-30
 122.10.68.213,maltrail|shodan|threatbook,8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,8080 8787 8788,ai aof proxy,2026-12-30
-122.10.68.238,maltrail|shodan|threatbook,8787,maltrail,8080,medium,yes,no,2026-12-29,2026-12-29,8080 8787 8788,ai aof pqc proxy self-signed,2026-12-30
+122.10.68.238,maltrail|shodan|threatbook,8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,8080 8787 8788,ai aof pqc proxy self-signed,2026-12-30
 122.51.44.181,maltrail|shodan|threatbook|threatdefence,8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,22 80 443 8080 8787,ai cloud pqc self-signed,2026-12-30
 123.60.31.88,maltrail,8080 8787,shodan,,low,unknown,no,2026-12-29,2026-12-29,22 80 443 3100 3389 8080 8081 8090 8443 8787 9443,ai aof http3 pqc self-signed,2026-12-30
 124.71.204.40,maltrail|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,,,2026-12-30
@@ -585,7 +588,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 186.241.66.135,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,80,,2026-12-30
 186.241.66.242,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,open-dir,2026-12-30
 186.241.106.28,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,,,2026-12-30
-186.244.231.24,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,80 443 3306 7777 8080 8081 9999 33060,database,2026-12-30
+186.244.231.24,maltrail|threatbook,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,80 443 3306 7777 8080 8081 9999 33060,database,2026-12-30
 189.24.67.11,maltrail,8787,maltrail,5933,low,no,no,2026-12-29,2026-12-29,22 80 443,pqc,2026-12-30
 189.105.68.190,maltrail|threatbook|threatdefence,80 443,maltrail,9443,medium,no,no,2026-12-29,2026-12-29,,,2026-12-30
 191.124.5.20,maltrail,8787,maltrail,8080,low,no,no,2026-12-29,2026-12-29,,,2026-12-30
