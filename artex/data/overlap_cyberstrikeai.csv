@@ -71,6 +71,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 43.156.80.203,maltrail|threatbook|threatdefence,8787,maltrail,8080 8443,medium,no,no,2026-12-29,2026-12-29,22 80,eol-product,2026-12-29
 43.157.48.108,maltrail|threatbook|threatdefence,8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 8888,pqc proxy,2026-12-29
 43.159.170.69,maltrail,8787,maltrail,39741,low,no,no,2026-12-29,2026-12-29,22,pqc,2026-12-29
+43.160.208.209,threatbook,8089,maltrail,8080,low,no,no,2027-01-02,2027-01-02,22 443 8080 8088 8443,pqc,2027-01-02
 43.163.206.17,maltrail,8787,maltrail,8899,low,no,no,2026-12-29,2026-12-29,135 137 445 3389 5985,self-signed,2026-12-29
 43.166.239.166,maltrail|shodan|threatbook|threatdefence,443 8787,maltrail|shodan|threatdefence,8080 8899,high,yes,no,2026-12-29,2026-12-29,22 80 443 4433 8443 8787 8899,ai aof eol-product pqc self-signed,2026-12-29
 43.225.57.251,maltrail|shodan,9080,maltrail|shodan,8443,high,yes,no,2026-12-29,2026-12-29,22 8080 8443 9080 9443,ai eol-product pqc self-signed,2026-12-29
@@ -227,7 +228,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 91.224.92.152,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22,,2026-12-29
 91.224.92.154,maltrail|threatbook,8787,maltrail,8888,medium,no,no,2026-12-29,2026-12-29,22 80,,2026-12-29
 91.224.92.155,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22 443 8443,pqc,2026-12-29
-91.224.92.156,maltrail|shodan|threatbook,80 443 8787,maltrail|shodan,8888,high,no,no,2026-12-29,2026-12-29,80 443 3389 8787,ai aof eol-product,2026-12-29
+91.224.92.156,maltrail|shodan|threatbook,80 443 8443 8787,maltrail|shodan,8888,high,no,no,2026-12-29,2026-12-29,80 443 3389 8787,ai aof eol-product,2026-12-29
 91.224.92.157,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,22,,2026-12-29
 91.224.92.158,maltrail,8787,maltrail,8888,low,no,no,2026-12-29,2026-12-29,80,,2026-12-29
 91.224.92.159,maltrail,8787,maltrail|shodan,8888,medium,no,no,2026-12-29,2026-12-29,443,ai,2026-12-29
@@ -499,6 +500,7 @@ ip,artex_sources,artex_ports,cs_sources,cs_ports,corroboration,both_ports_open,h
 154.44.26.72,maltrail|threatbook|threatdefence,80 8787,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 3000 8083 8889,ai pqc,2026-12-30
 154.81.166.35,maltrail,8787,maltrail|threatdefence,8080,medium,no,no,2026-12-29,2026-12-29,,,2026-12-30
 154.84.19.185,shodan,,maltrail,8080,low,unknown,no,2026-12-29,2026-12-29,22 80 443,ai aof pqc self-signed,2026-12-30
+154.94.229.2,shodan,,shodan,,low,unknown,no,2027-01-02,2027-01-02,22 80 8787,ai aof eol-product pqc,2027-01-02
 154.211.92.219,shodan|threatbook|threatdefence,80 443,maltrail,8080,medium,no,no,2026-12-29,2026-12-29,22 80 443,eol-product,2026-12-30
 154.219.103.173,maltrail|shodan|threatbook,8787,maltrail|shodan,8080,high,yes,no,2026-12-29,2026-12-29,22 80 443 1080 2222 5006 8080 8081 8099 8188 8787 8791 8902 9999 18086,ai aof open-dir pqc self-signed,2026-12-30
 154.219.104.208,maltrail|shodan,8787,shodan,,medium,unknown,no,2026-12-29,2026-12-29,22 8000 8010 8080 8787,ai aof pqc,2026-12-30
